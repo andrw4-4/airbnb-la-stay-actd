@@ -1,0 +1,13 @@
+# Llaves y secretos
+*.pem
+.env
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/

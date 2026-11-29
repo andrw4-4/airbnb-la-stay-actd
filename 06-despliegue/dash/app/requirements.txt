@@ -1,0 +1,6 @@
+dash>=3.3,<4.0
+plotly>=6.0,<7.0
+pandas==2.2.3
+requests>=2.32,<3.0
+gunicorn>=23.0,<28.0
+loguru>=0.7,<1.0

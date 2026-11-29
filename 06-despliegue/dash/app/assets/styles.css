@@ -1,0 +1,6 @@
+body { font-family: "Segoe UI", Roboto, Arial, sans-serif; margin: 0; background: #f6f7f9; color: #1f2933; }
+.contenedor { max-width: 1200px; margin: 0 auto; padding: 16px 24px; }
+.encabezado h1 { margin: 8px 0 4px; }
+.encabezado p { margin: 0 0 8px; color: #52606d; }
+.estado { font-size: 0.85rem; color: #52606d; margin-bottom: 12px; }
+.tarjeta { background: white; border-radius: 8px; padding: 16px 20px; margin-top: 16px; box-shadow: 0 1px 3px rgba(0,0,0,0.08); }
