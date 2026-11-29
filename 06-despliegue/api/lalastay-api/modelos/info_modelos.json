@@ -1,0 +1,1468 @@
+{
+ "version": "1.1",
+ "base_features": [
+  "accommodates",
+  "bedrooms",
+  "bathrooms",
+  "bathroom_shared",
+  "amenities_count",
+  "quote_nights",
+  "latitude",
+  "longitude",
+  "am_kitchen",
+  "am_workspace",
+  "am_coffee_maker",
+  "am_air_conditioning",
+  "am_heating",
+  "am_fireplace",
+  "am_dryer",
+  "am_dishwasher",
+  "am_bathtub",
+  "am_pool",
+  "am_hot_tub",
+  "am_patio_balcony",
+  "am_backyard",
+  "am_bbq_grill",
+  "am_outdoor_dining",
+  "am_fire_pit",
+  "am_garden",
+  "am_ev_charger",
+  "am_self_check_in",
+  "am_gym",
+  "am_sound_system",
+  "am_beach_access",
+  "am_mountain_view",
+  "am_city_view",
+  "am_crib",
+  "am_pets_allowed",
+  "am_long_term_stays",
+  "neighbourhood_model",
+  "property_type_model"
+ ],
+ "categoricas": [
+  "neighbourhood_model",
+  "property_type_model"
+ ],
+ "numericas": [
+  "accommodates",
+  "bedrooms",
+  "bathrooms",
+  "bathroom_shared",
+  "amenities_count",
+  "quote_nights",
+  "latitude",
+  "longitude",
+  "am_kitchen",
+  "am_workspace",
+  "am_coffee_maker",
+  "am_air_conditioning",
+  "am_heating",
+  "am_fireplace",
+  "am_dryer",
+  "am_dishwasher",
+  "am_bathtub",
+  "am_pool",
+  "am_hot_tub",
+  "am_patio_balcony",
+  "am_backyard",
+  "am_bbq_grill",
+  "am_outdoor_dining",
+  "am_fire_pit",
+  "am_garden",
+  "am_ev_charger",
+  "am_self_check_in",
+  "am_gym",
+  "am_sound_system",
+  "am_beach_access",
+  "am_mountain_view",
+  "am_city_view",
+  "am_crib",
+  "am_pets_allowed",
+  "am_long_term_stays"
+ ],
+ "precio": {
+  "log_mean": 5.666671038929777,
+  "log_std": 0.6335527995408473
+ },
+ "ridge": {
+  "objetivo": "log",
+  "alpha": 1.0
+ },
+ "nota": {
+  "media": 4.8737620993762105,
+  "desviacion": 0.15113032278049404
+ },
+ "top": {
+  "definicion": "T1",
+  "umbral": 0.5,
+  "nota_minima": 4.95
+ },
+ "alertas": {
+  "limite_bajo": 0.9,
+  "limite_alto": 1.1,
+  "min_comparables": 10,
+  "min_comparables_tec": 5,
+  "clases": [
+   "Opportunity to Charge More",
+   "Competitive",
+   "Too High"
+  ],
+  "tec_mediana_global": 280.0,
+  "columnas_tec": [
+   "neighbourhood_model",
+   "property_type_model",
+   "bedrooms",
+   "accommodates"
+  ]
+ },
+ "tipos_completos": [
+  "Entire home",
+  "Entire guesthouse",
+  "Entire rental unit",
+  "Entire guest suite"
+ ],
+ "mediana_ciudad": 282.5,
+ "room_type_por_tipo": {
+  "Camper/RV": "Entire home/apt",
+  "Entire bungalow": "Entire home/apt",
+  "Entire condo": "Entire home/apt",
+  "Entire cottage": "Entire home/apt",
+  "Entire guest suite": "Entire home/apt",
+  "Entire guesthouse": "Entire home/apt",
+  "Entire home": "Entire home/apt",
+  "Entire loft": "Entire home/apt",
+  "Entire rental unit": "Entire home/apt",
+  "Entire townhouse": "Entire home/apt",
+  "Entire villa": "Entire home/apt",
+  "Private room in condo": "Private room",
+  "Private room in guest suite": "Private room",
+  "Private room in home": "Private room",
+  "Private room in rental unit": "Private room",
+  "Private room in townhouse": "Private room",
+  "Room in hotel": "Private room",
+  "Shared room": "Shared room",
+  "Tiny home": "Entire home/apt",
+  "Unique entire place": "Entire home/apt",
+  "Unique private room": "Private room"
+ },
+ "amenidades_cambiables": [
+  "am_workspace",
+  "am_coffee_maker",
+  "am_air_conditioning",
+  "am_heating",
+  "am_dryer",
+  "am_dishwasher",
+  "am_bbq_grill",
+  "am_outdoor_dining",
+  "am_fire_pit",
+  "am_ev_charger",
+  "am_self_check_in",
+  "am_sound_system",
+  "am_crib",
+  "am_pets_allowed",
+  "am_long_term_stays"
+ ],
+ "nombres_servicio": {
+  "am_kitchen": "Cocina",
+  "am_workspace": "Espacio de trabajo",
+  "am_coffee_maker": "Cafetera",
+  "am_air_conditioning": "Aire acondicionado",
+  "am_heating": "Calefacción",
+  "am_fireplace": "Chimenea",
+  "am_dryer": "Secadora",
+  "am_dishwasher": "Lavavajillas",
+  "am_bathtub": "Tina",
+  "am_pool": "Piscina",
+  "am_hot_tub": "Jacuzzi",
+  "am_patio_balcony": "Patio o balcón",
+  "am_backyard": "Jardín trasero",
+  "am_bbq_grill": "Parrilla BBQ",
+  "am_outdoor_dining": "Comedor exterior",
+  "am_fire_pit": "Fogata",
+  "am_garden": "Jardín",
+  "am_ev_charger": "Cargador eléctrico",
+  "am_self_check_in": "Auto check-in",
+  "am_gym": "Gimnasio",
+  "am_sound_system": "Equipo de sonido",
+  "am_beach_access": "Acceso a playa",
+  "am_mountain_view": "Vista a montañas",
+  "am_city_view": "Vista a la ciudad",
+  "am_crib": "Cuna",
+  "am_pets_allowed": "Se admiten mascotas",
+  "am_long_term_stays": "Estadías largas"
+ },
+ "categorias": {
+  "neighbourhood_model": [
+   "Acton",
+   "Adams-Normandie",
+   "Agoura Hills",
+   "Agua Dulce",
+   "Alhambra",
+   "Alondra Park",
+   "Altadena",
+   "Arcadia",
+   "Arlington Heights",
+   "Athens",
+   "Atwater Village",
+   "Avalon",
+   "Azusa",
+   "Baldwin Hills/Crenshaw",
+   "Baldwin Park",
+   "Bel-Air",
+   "Bell",
+   "Bellflower",
+   "Beverly Crest",
+   "Beverly Grove",
+   "Beverly Hills",
+   "Boyle Heights",
+   "Brentwood",
+   "Broadway-Manchester",
+   "Burbank",
+   "Calabasas",
+   "Canoga Park",
+   "Carson",
+   "Carthay",
+   "Castaic",
+   "Castaic Canyons",
+   "Central-Alameda",
+   "Century City",
+   "Cerritos",
+   "Charter Oak",
+   "Chatsworth",
+   "Chesterfield Square",
+   "Cheviot Hills",
+   "Chinatown",
+   "Claremont",
+   "Commerce",
+   "Compton",
+   "Covina",
+   "Culver City",
+   "Cypress Park",
+   "Del Aire",
+   "Del Rey",
+   "Diamond Bar",
+   "Downey",
+   "Downtown",
+   "Duarte",
+   "Eagle Rock",
+   "East Hollywood",
+   "East Los Angeles",
+   "East Pasadena",
+   "East San Gabriel",
+   "Echo Park",
+   "El Monte",
+   "El Segundo",
+   "El Sereno",
+   "Elysian Valley",
+   "Encino",
+   "Exposition Park",
+   "Fairfax",
+   "Florence-Firestone",
+   "Gardena",
+   "Glassell Park",
+   "Glendale",
+   "Glendora",
+   "Gramercy Park",
+   "Granada Hills",
+   "Hacienda Heights",
+   "Hancock Park",
+   "Harbor City",
+   "Harbor Gateway",
+   "Harvard Heights",
+   "Hawthorne",
+   "Hermosa Beach",
+   "Highland Park",
+   "Historic South-Central",
+   "Hollywood",
+   "Hollywood Hills",
+   "Hollywood Hills West",
+   "Hyde Park",
+   "Inglewood",
+   "Jefferson Park",
+   "Koreatown",
+   "La Canada Flintridge",
+   "La Crescenta-Montrose",
+   "La Mirada",
+   "La Puente",
+   "La Verne",
+   "Ladera Heights",
+   "Lake Balboa",
+   "Lakewood",
+   "Lancaster",
+   "Larchmont",
+   "Lawndale",
+   "Leimert Park",
+   "Lennox",
+   "Lincoln Heights",
+   "Lomita",
+   "Long Beach",
+   "Los Feliz",
+   "Lynwood",
+   "Malibu",
+   "Manchester Square",
+   "Manhattan Beach",
+   "Mar Vista",
+   "Marina del Rey",
+   "Mayflower Village",
+   "Mid-City",
+   "Mid-Wilshire",
+   "Mission Hills",
+   "Monrovia",
+   "Montebello",
+   "Montecito Heights",
+   "Monterey Park",
+   "Mount Washington",
+   "North Hills",
+   "North Hollywood",
+   "Northridge",
+   "Northwest Palmdale",
+   "Norwalk",
+   "Pacific Palisades",
+   "Pacoima",
+   "Palmdale",
+   "Palms",
+   "Palos Verdes Estates",
+   "Panorama City",
+   "Paramount",
+   "Pasadena",
+   "Pico Rivera",
+   "Pico-Robertson",
+   "Pico-Union",
+   "Playa Vista",
+   "Playa del Rey",
+   "Pomona",
+   "Porter Ranch",
+   "Quartz Hill",
+   "Rancho Palos Verdes",
+   "Rancho Park",
+   "Redondo Beach",
+   "Reseda",
+   "Rolling Hills Estates",
+   "Rosemead",
+   "Rowland Heights",
+   "San Dimas",
+   "San Fernando",
+   "San Gabriel",
+   "San Pasqual",
+   "San Pedro",
+   "Santa Clarita",
+   "Santa Monica",
+   "Sawtelle",
+   "Shadow Hills",
+   "Sherman Oaks",
+   "Sierra Madre",
+   "Signal Hill",
+   "Silver Lake",
+   "South El Monte",
+   "South Gate",
+   "South Pasadena",
+   "South San Gabriel",
+   "South Whittier",
+   "Southeast Antelope Valley",
+   "Stevenson Ranch",
+   "Studio City",
+   "Sun Valley",
+   "Sylmar",
+   "Tarzana",
+   "Temple City",
+   "Toluca Lake",
+   "Topanga",
+   "Torrance",
+   "Tujunga",
+   "Tujunga Canyons",
+   "Unincorporated Santa Monica Mountains",
+   "Unincorporated Santa Susana Mountains",
+   "University Park",
+   "Valinda",
+   "Valley Glen",
+   "Valley Village",
+   "Van Nuys",
+   "Venice",
+   "Vermont Knolls",
+   "Vermont Square",
+   "Vermont Vista",
+   "Vermont-Slauson",
+   "Vernon",
+   "Veterans Administration",
+   "View Park-Windsor Hills",
+   "Walnut",
+   "West Adams",
+   "West Carson",
+   "West Covina",
+   "West Hills",
+   "West Hollywood",
+   "West Los Angeles",
+   "West Whittier-Los Nietos",
+   "Westchester",
+   "Westlake",
+   "Westmont",
+   "Westwood",
+   "Whittier",
+   "Willowbrook",
+   "Wilmington",
+   "Windsor Square",
+   "Winnetka",
+   "Woodland Hills"
+  ],
+  "property_type_model": [
+   "Camper/RV",
+   "Entire bungalow",
+   "Entire condo",
+   "Entire cottage",
+   "Entire guest suite",
+   "Entire guesthouse",
+   "Entire home",
+   "Entire loft",
+   "Entire rental unit",
+   "Entire townhouse",
+   "Entire villa",
+   "Private room in condo",
+   "Private room in guest suite",
+   "Private room in home",
+   "Private room in rental unit",
+   "Private room in townhouse",
+   "Room in hotel",
+   "Shared room",
+   "Tiny home",
+   "Unique entire place",
+   "Unique private room"
+  ]
+ },
+ "vecindarios": {
+  "Acton": {
+   "latitude": 34.51209,
+   "longitude": -118.21078
+  },
+  "Adams-Normandie": {
+   "latitude": 34.02823,
+   "longitude": -118.3031
+  },
+  "Agoura Hills": {
+   "latitude": 34.1477,
+   "longitude": -118.78837
+  },
+  "Agua Dulce": {
+   "latitude": 34.51532,
+   "longitude": -118.34453
+  },
+  "Alhambra": {
+   "latitude": 34.08399,
+   "longitude": -118.13673
+  },
+  "Alondra Park": {
+   "latitude": 33.89165,
+   "longitude": -118.33665
+  },
+  "Altadena": {
+   "latitude": 34.18513,
+   "longitude": -118.14789
+  },
+  "Arcadia": {
+   "latitude": 34.12977,
+   "longitude": -118.03419
+  },
+  "Arlington Heights": {
+   "latitude": 34.04584,
+   "longitude": -118.32156
+  },
+  "Athens": {
+   "latitude": 33.92403,
+   "longitude": -118.30565
+  },
+  "Atwater Village": {
+   "latitude": 34.11912,
+   "longitude": -118.26293
+  },
+  "Avalon": {
+   "latitude": 33.34643,
+   "longitude": -118.3293
+  },
+  "Azusa": {
+   "latitude": 34.12706,
+   "longitude": -117.9047
+  },
+  "Baldwin Hills/Crenshaw": {
+   "latitude": 34.00986,
+   "longitude": -118.35136
+  },
+  "Baldwin Park": {
+   "latitude": 34.07788,
+   "longitude": -117.96979
+  },
+  "Bel-Air": {
+   "latitude": 34.09452,
+   "longitude": -118.4468
+  },
+  "Bell": {
+   "latitude": 33.97341,
+   "longitude": -118.18015
+  },
+  "Bellflower": {
+   "latitude": 33.88549,
+   "longitude": -118.13236
+  },
+  "Beverly Crest": {
+   "latitude": 34.09887,
+   "longitude": -118.4362
+  },
+  "Beverly Grove": {
+   "latitude": 34.07718,
+   "longitude": -118.36977
+  },
+  "Beverly Hills": {
+   "latitude": 34.06614,
+   "longitude": -118.39137
+  },
+  "Boyle Heights": {
+   "latitude": 34.04717,
+   "longitude": -118.20453
+  },
+  "Brentwood": {
+   "latitude": 34.07063,
+   "longitude": -118.48072
+  },
+  "Broadway-Manchester": {
+   "latitude": 33.93733,
+   "longitude": -118.26978
+  },
+  "Burbank": {
+   "latitude": 34.17385,
+   "longitude": -118.33284
+  },
+  "Calabasas": {
+   "latitude": 34.14917,
+   "longitude": -118.64711
+  },
+  "Canoga Park": {
+   "latitude": 34.20872,
+   "longitude": -118.60225
+  },
+  "Carson": {
+   "latitude": 33.83535,
+   "longitude": -118.26713
+  },
+  "Carthay": {
+   "latitude": 34.06026,
+   "longitude": -118.3695
+  },
+  "Castaic": {
+   "latitude": 34.47044,
+   "longitude": -118.6422
+  },
+  "Castaic Canyons": {
+   "latitude": 34.46959,
+   "longitude": -118.47114
+  },
+  "Central-Alameda": {
+   "latitude": 34.01202,
+   "longitude": -118.25548
+  },
+  "Century City": {
+   "latitude": 34.05551,
+   "longitude": -118.42059
+  },
+  "Cerritos": {
+   "latitude": 33.85336,
+   "longitude": -118.0756
+  },
+  "Charter Oak": {
+   "latitude": 34.10231,
+   "longitude": -117.86687
+  },
+  "Chatsworth": {
+   "latitude": 34.25152,
+   "longitude": -118.59842
+  },
+  "Chesterfield Square": {
+   "latitude": 33.97864,
+   "longitude": -118.31342
+  },
+  "Cheviot Hills": {
+   "latitude": 34.04039,
+   "longitude": -118.40302
+  },
+  "Chinatown": {
+   "latitude": 34.06749,
+   "longitude": -118.23846
+  },
+  "Claremont": {
+   "latitude": 34.10423,
+   "longitude": -117.72088
+  },
+  "Commerce": {
+   "latitude": 34.00668,
+   "longitude": -118.15103
+  },
+  "Compton": {
+   "latitude": 33.8999,
+   "longitude": -118.246
+  },
+  "Covina": {
+   "latitude": 34.09182,
+   "longitude": -117.88036
+  },
+  "Culver City": {
+   "latitude": 34.01022,
+   "longitude": -118.3991
+  },
+  "Cypress Park": {
+   "latitude": 34.0958,
+   "longitude": -118.2286
+  },
+  "Del Aire": {
+   "latitude": 33.91687,
+   "longitude": -118.3675
+  },
+  "Del Rey": {
+   "latitude": 33.99134,
+   "longitude": -118.42688
+  },
+  "Diamond Bar": {
+   "latitude": 33.9972,
+   "longitude": -117.82964
+  },
+  "Downey": {
+   "latitude": 33.93909,
+   "longitude": -118.1343
+  },
+  "Downtown": {
+   "latitude": 34.04161,
+   "longitude": -118.257
+  },
+  "Duarte": {
+   "latitude": 34.13259,
+   "longitude": -117.97731
+  },
+  "Eagle Rock": {
+   "latitude": 34.13441,
+   "longitude": -118.20884
+  },
+  "East Hollywood": {
+   "latitude": 34.08678,
+   "longitude": -118.29622
+  },
+  "East Los Angeles": {
+   "latitude": 34.04483,
+   "longitude": -118.17734
+  },
+  "East Pasadena": {
+   "latitude": 34.14229,
+   "longitude": -118.07668
+  },
+  "East San Gabriel": {
+   "latitude": 34.11968,
+   "longitude": -118.08104
+  },
+  "Echo Park": {
+   "latitude": 34.08572,
+   "longitude": -118.25405
+  },
+  "El Monte": {
+   "latitude": 34.07526,
+   "longitude": -118.02979
+  },
+  "El Segundo": {
+   "latitude": 33.9244,
+   "longitude": -118.41484
+  },
+  "El Sereno": {
+   "latitude": 34.08324,
+   "longitude": -118.17251
+  },
+  "Elysian Valley": {
+   "latitude": 34.1004,
+   "longitude": -118.24471
+  },
+  "Encino": {
+   "latitude": 34.16296,
+   "longitude": -118.50956
+  },
+  "Exposition Park": {
+   "latitude": 34.01413,
+   "longitude": -118.31384
+  },
+  "Fairfax": {
+   "latitude": 34.07698,
+   "longitude": -118.35139
+  },
+  "Florence-Firestone": {
+   "latitude": 33.98099,
+   "longitude": -118.24579
+  },
+  "Gardena": {
+   "latitude": 33.90096,
+   "longitude": -118.31673
+  },
+  "Glassell Park": {
+   "latitude": 34.11113,
+   "longitude": -118.23316
+  },
+  "Glendale": {
+   "latitude": 34.15083,
+   "longitude": -118.25298
+  },
+  "Glendora": {
+   "latitude": 34.13534,
+   "longitude": -117.85192
+  },
+  "Gramercy Park": {
+   "latitude": 33.94834,
+   "longitude": -118.3076
+  },
+  "Granada Hills": {
+   "latitude": 34.2707,
+   "longitude": -118.49246
+  },
+  "Hacienda Heights": {
+   "latitude": 33.99407,
+   "longitude": -117.95956
+  },
+  "Hancock Park": {
+   "latitude": 34.0808,
+   "longitude": -118.33862
+  },
+  "Harbor City": {
+   "latitude": 33.78898,
+   "longitude": -118.30309
+  },
+  "Harbor Gateway": {
+   "latitude": 33.85694,
+   "longitude": -118.29596
+  },
+  "Harvard Heights": {
+   "latitude": 34.04273,
+   "longitude": -118.30606
+  },
+  "Hawthorne": {
+   "latitude": 33.91629,
+   "longitude": -118.35455
+  },
+  "Hermosa Beach": {
+   "latitude": 33.86362,
+   "longitude": -118.39929
+  },
+  "Highland Park": {
+   "latitude": 34.12016,
+   "longitude": -118.19244
+  },
+  "Historic South-Central": {
+   "latitude": 34.00537,
+   "longitude": -118.27702
+  },
+  "Hollywood": {
+   "latitude": 34.09495,
+   "longitude": -118.3428
+  },
+  "Hollywood Hills": {
+   "latitude": 34.1167,
+   "longitude": -118.33062
+  },
+  "Hollywood Hills West": {
+   "latitude": 34.10562,
+   "longitude": -118.3724
+  },
+  "Hyde Park": {
+   "latitude": 33.98482,
+   "longitude": -118.3339
+  },
+  "Inglewood": {
+   "latitude": 33.9553,
+   "longitude": -118.34682
+  },
+  "Jefferson Park": {
+   "latitude": 34.02935,
+   "longitude": -118.32281
+  },
+  "Koreatown": {
+   "latitude": 34.06308,
+   "longitude": -118.30651
+  },
+  "La Canada Flintridge": {
+   "latitude": 34.20135,
+   "longitude": -118.2009
+  },
+  "La Crescenta-Montrose": {
+   "latitude": 34.22915,
+   "longitude": -118.24128
+  },
+  "La Mirada": {
+   "latitude": 33.90873,
+   "longitude": -118.00501
+  },
+  "La Puente": {
+   "latitude": 34.02609,
+   "longitude": -117.94916
+  },
+  "La Verne": {
+   "latitude": 34.10065,
+   "longitude": -117.76559
+  },
+  "Ladera Heights": {
+   "latitude": 33.98477,
+   "longitude": -118.37199
+  },
+  "Lake Balboa": {
+   "latitude": 34.19745,
+   "longitude": -118.50072
+  },
+  "Lakewood": {
+   "latitude": 33.84197,
+   "longitude": -118.13929
+  },
+  "Lancaster": {
+   "latitude": 34.68477,
+   "longitude": -118.1667
+  },
+  "Larchmont": {
+   "latitude": 34.0809,
+   "longitude": -118.31668
+  },
+  "Lawndale": {
+   "latitude": 33.88705,
+   "longitude": -118.35434
+  },
+  "Leimert Park": {
+   "latitude": 34.01404,
+   "longitude": -118.32637
+  },
+  "Lennox": {
+   "latitude": 33.93865,
+   "longitude": -118.358
+  },
+  "Lincoln Heights": {
+   "latitude": 34.08074,
+   "longitude": -118.20562
+  },
+  "Lomita": {
+   "latitude": 33.79046,
+   "longitude": -118.31778
+  },
+  "Long Beach": {
+   "latitude": 33.77063,
+   "longitude": -118.15705
+  },
+  "Los Feliz": {
+   "latitude": 34.10355,
+   "longitude": -118.27966
+  },
+  "Lynwood": {
+   "latitude": 33.92234,
+   "longitude": -118.20509
+  },
+  "Malibu": {
+   "latitude": 34.03678,
+   "longitude": -118.7443
+  },
+  "Manchester Square": {
+   "latitude": 33.96678,
+   "longitude": -118.31042
+  },
+  "Manhattan Beach": {
+   "latitude": 33.89839,
+   "longitude": -118.41694
+  },
+  "Mar Vista": {
+   "latitude": 34.00421,
+   "longitude": -118.43452
+  },
+  "Marina del Rey": {
+   "latitude": 33.97934,
+   "longitude": -118.45355
+  },
+  "Mayflower Village": {
+   "latitude": 34.116,
+   "longitude": -118.00827
+  },
+  "Mid-City": {
+   "latitude": 34.04103,
+   "longitude": -118.36679
+  },
+  "Mid-Wilshire": {
+   "latitude": 34.05424,
+   "longitude": -118.3543
+  },
+  "Mission Hills": {
+   "latitude": 34.26375,
+   "longitude": -118.45977
+  },
+  "Monrovia": {
+   "latitude": 34.14497,
+   "longitude": -118.00617
+  },
+  "Montebello": {
+   "latitude": 34.01578,
+   "longitude": -118.11594
+  },
+  "Montecito Heights": {
+   "latitude": 34.08882,
+   "longitude": -118.1958
+  },
+  "Monterey Park": {
+   "latitude": 34.05653,
+   "longitude": -118.13326
+  },
+  "Mount Washington": {
+   "latitude": 34.10301,
+   "longitude": -118.21766
+  },
+  "North Hills": {
+   "latitude": 34.24342,
+   "longitude": -118.48838
+  },
+  "North Hollywood": {
+   "latitude": 34.17566,
+   "longitude": -118.37287
+  },
+  "Northridge": {
+   "latitude": 34.23544,
+   "longitude": -118.52506
+  },
+  "Northwest Palmdale": {
+   "latitude": 34.62398,
+   "longitude": -118.17444
+  },
+  "Norwalk": {
+   "latitude": 33.90365,
+   "longitude": -118.08612
+  },
+  "Pacific Palisades": {
+   "latitude": 34.04082,
+   "longitude": -118.54839
+  },
+  "Pacoima": {
+   "latitude": 34.26738,
+   "longitude": -118.40599
+  },
+  "Palmdale": {
+   "latitude": 34.58498,
+   "longitude": -118.14178
+  },
+  "Palms": {
+   "latitude": 34.02576,
+   "longitude": -118.41509
+  },
+  "Palos Verdes Estates": {
+   "latitude": 33.76407,
+   "longitude": -118.40616
+  },
+  "Panorama City": {
+   "latitude": 34.24047,
+   "longitude": -118.45246
+  },
+  "Paramount": {
+   "latitude": 33.89156,
+   "longitude": -118.1554
+  },
+  "Pasadena": {
+   "latitude": 34.15618,
+   "longitude": -118.13561
+  },
+  "Pico Rivera": {
+   "latitude": 33.97763,
+   "longitude": -118.0925
+  },
+  "Pico-Robertson": {
+   "latitude": 34.05653,
+   "longitude": -118.38226
+  },
+  "Pico-Union": {
+   "latitude": 34.04923,
+   "longitude": -118.28583
+  },
+  "Playa Vista": {
+   "latitude": 33.98242,
+   "longitude": -118.41368
+  },
+  "Playa del Rey": {
+   "latitude": 33.95513,
+   "longitude": -118.44356
+  },
+  "Pomona": {
+   "latitude": 34.07253,
+   "longitude": -117.75051
+  },
+  "Porter Ranch": {
+   "latitude": 34.27534,
+   "longitude": -118.54087
+  },
+  "Quartz Hill": {
+   "latitude": 34.6513,
+   "longitude": -118.22518
+  },
+  "Rancho Palos Verdes": {
+   "latitude": 33.73915,
+   "longitude": -118.39684
+  },
+  "Rancho Park": {
+   "latitude": 34.03423,
+   "longitude": -118.42288
+  },
+  "Redondo Beach": {
+   "latitude": 33.84322,
+   "longitude": -118.383
+  },
+  "Reseda": {
+   "latitude": 34.20162,
+   "longitude": -118.52906
+  },
+  "Rolling Hills Estates": {
+   "latitude": 33.77529,
+   "longitude": -118.35993
+  },
+  "Rosemead": {
+   "latitude": 34.06528,
+   "longitude": -118.08877
+  },
+  "Rowland Heights": {
+   "latitude": 33.98211,
+   "longitude": -117.89792
+  },
+  "San Dimas": {
+   "latitude": 34.10486,
+   "longitude": -117.81865
+  },
+  "San Fernando": {
+   "latitude": 34.2845,
+   "longitude": -118.44255
+  },
+  "San Gabriel": {
+   "latitude": 34.08196,
+   "longitude": -118.09748
+  },
+  "San Pasqual": {
+   "latitude": 34.13985,
+   "longitude": -118.10395
+  },
+  "San Pedro": {
+   "latitude": 33.72395,
+   "longitude": -118.30141
+  },
+  "Santa Clarita": {
+   "latitude": 34.42032,
+   "longitude": -118.5232
+  },
+  "Santa Monica": {
+   "latitude": 34.01652,
+   "longitude": -118.48354
+  },
+  "Sawtelle": {
+   "latitude": 34.03109,
+   "longitude": -118.44888
+  },
+  "Shadow Hills": {
+   "latitude": 34.23676,
+   "longitude": -118.33563
+  },
+  "Sherman Oaks": {
+   "latitude": 34.15635,
+   "longitude": -118.43773
+  },
+  "Sierra Madre": {
+   "latitude": 34.16699,
+   "longitude": -118.05249
+  },
+  "Signal Hill": {
+   "latitude": 33.79439,
+   "longitude": -118.16513
+  },
+  "Silver Lake": {
+   "latitude": 34.09188,
+   "longitude": -118.27106
+  },
+  "South El Monte": {
+   "latitude": 34.05249,
+   "longitude": -118.03894
+  },
+  "South Gate": {
+   "latitude": 33.94401,
+   "longitude": -118.20596
+  },
+  "South Pasadena": {
+   "latitude": 34.1126,
+   "longitude": -118.15584
+  },
+  "South San Gabriel": {
+   "latitude": 34.04988,
+   "longitude": -118.09785
+  },
+  "South Whittier": {
+   "latitude": 33.93796,
+   "longitude": -118.0263
+  },
+  "Southeast Antelope Valley": {
+   "latitude": 34.54284,
+   "longitude": -117.94034
+  },
+  "Stevenson Ranch": {
+   "latitude": 34.38877,
+   "longitude": -118.57666
+  },
+  "Studio City": {
+   "latitude": 34.14128,
+   "longitude": -118.38628
+  },
+  "Sun Valley": {
+   "latitude": 34.21497,
+   "longitude": -118.37709
+  },
+  "Sylmar": {
+   "latitude": 34.30594,
+   "longitude": -118.43584
+  },
+  "Tarzana": {
+   "latitude": 34.16739,
+   "longitude": -118.55186
+  },
+  "Temple City": {
+   "latitude": 34.10885,
+   "longitude": -118.07032
+  },
+  "Toluca Lake": {
+   "latitude": 34.15415,
+   "longitude": -118.36112
+  },
+  "Topanga": {
+   "latitude": 34.09684,
+   "longitude": -118.60083
+  },
+  "Torrance": {
+   "latitude": 33.83182,
+   "longitude": -118.3456
+  },
+  "Tujunga": {
+   "latitude": 34.24978,
+   "longitude": -118.28094
+  },
+  "Tujunga Canyons": {
+   "latitude": 34.43587,
+   "longitude": -118.31527
+  },
+  "Unincorporated Santa Monica Mountains": {
+   "latitude": 34.08152,
+   "longitude": -118.76508
+  },
+  "Unincorporated Santa Susana Mountains": {
+   "latitude": 34.279,
+   "longitude": -118.60267
+  },
+  "University Park": {
+   "latitude": 34.03678,
+   "longitude": -118.28047
+  },
+  "Valinda": {
+   "latitude": 34.03474,
+   "longitude": -117.93258
+  },
+  "Valley Glen": {
+   "latitude": 34.18162,
+   "longitude": -118.42316
+  },
+  "Valley Village": {
+   "latitude": 34.16836,
+   "longitude": -118.39682
+  },
+  "Van Nuys": {
+   "latitude": 34.19125,
+   "longitude": -118.46047
+  },
+  "Venice": {
+   "latitude": 33.99012,
+   "longitude": -118.46355
+  },
+  "Vermont Knolls": {
+   "latitude": 33.96606,
+   "longitude": -118.29232
+  },
+  "Vermont Square": {
+   "latitude": 33.99732,
+   "longitude": -118.30052
+  },
+  "Vermont Vista": {
+   "latitude": 33.94286,
+   "longitude": -118.28608
+  },
+  "Vermont-Slauson": {
+   "latitude": 33.98278,
+   "longitude": -118.30088
+  },
+  "Vernon": {
+   "latitude": 34.00585,
+   "longitude": -118.232
+  },
+  "Veterans Administration": {
+   "latitude": 34.05671,
+   "longitude": -118.45289
+  },
+  "View Park-Windsor Hills": {
+   "latitude": 33.99492,
+   "longitude": -118.34267
+  },
+  "Walnut": {
+   "latitude": 34.02955,
+   "longitude": -117.84864
+  },
+  "West Adams": {
+   "latitude": 34.03052,
+   "longitude": -118.34612
+  },
+  "West Carson": {
+   "latitude": 33.82738,
+   "longitude": -118.29448
+  },
+  "West Covina": {
+   "latitude": 34.05836,
+   "longitude": -117.90563
+  },
+  "West Hills": {
+   "latitude": 34.21597,
+   "longitude": -118.62256
+  },
+  "West Hollywood": {
+   "latitude": 34.09131,
+   "longitude": -118.3575
+  },
+  "West Los Angeles": {
+   "latitude": 34.04569,
+   "longitude": -118.42808
+  },
+  "West Whittier-Los Nietos": {
+   "latitude": 33.9825,
+   "longitude": -118.06118
+  },
+  "Westchester": {
+   "latitude": 33.96318,
+   "longitude": -118.39172
+  },
+  "Westlake": {
+   "latitude": 34.06477,
+   "longitude": -118.26983
+  },
+  "Westmont": {
+   "latitude": 33.9395,
+   "longitude": -118.30859
+  },
+  "Westwood": {
+   "latitude": 34.06817,
+   "longitude": -118.44338
+  },
+  "Whittier": {
+   "latitude": 33.97231,
+   "longitude": -118.03678
+  },
+  "Willowbrook": {
+   "latitude": 33.90873,
+   "longitude": -118.26938
+  },
+  "Wilmington": {
+   "latitude": 33.77964,
+   "longitude": -118.27508
+  },
+  "Windsor Square": {
+   "latitude": 34.07271,
+   "longitude": -118.32092
+  },
+  "Winnetka": {
+   "latitude": 34.20745,
+   "longitude": -118.56948
+  },
+  "Woodland Hills": {
+   "latitude": 34.16966,
+   "longitude": -118.59987
+  }
+ },
+ "valores_por_defecto": {
+  "accommodates": 4.0,
+  "bedrooms": 1.0,
+  "bathrooms": 1.0,
+  "bathroom_shared": 0.0,
+  "amenities_count": 47.0,
+  "quote_nights": 2.0,
+  "latitude": 34.0466875,
+  "longitude": -118.32401,
+  "am_kitchen": 1.0,
+  "am_workspace": 1.0,
+  "am_coffee_maker": 1.0,
+  "am_air_conditioning": 1.0,
+  "am_heating": 1.0,
+  "am_fireplace": 0.0,
+  "am_dryer": 1.0,
+  "am_dishwasher": 0.0,
+  "am_bathtub": 0.0,
+  "am_pool": 0.0,
+  "am_hot_tub": 0.0,
+  "am_patio_balcony": 1.0,
+  "am_backyard": 0.0,
+  "am_bbq_grill": 0.0,
+  "am_outdoor_dining": 1.0,
+  "am_fire_pit": 0.0,
+  "am_garden": 0.0,
+  "am_ev_charger": 0.0,
+  "am_self_check_in": 1.0,
+  "am_gym": 0.0,
+  "am_sound_system": 0.0,
+  "am_beach_access": 0.0,
+  "am_mountain_view": 0.0,
+  "am_city_view": 0.0,
+  "am_crib": 0.0,
+  "am_pets_allowed": 0.0,
+  "am_long_term_stays": 0.0,
+  "neighbourhood_model": "Long Beach",
+  "property_type_model": "Entire home"
+ },
+ "rangos": {
+  "accommodates": {
+   "min": 1.0,
+   "max": 16.0
+  },
+  "bedrooms": {
+   "min": 0.0,
+   "max": 8.0
+  },
+  "bathrooms": {
+   "min": 0.0,
+   "max": 11.0
+  },
+  "bathroom_shared": {
+   "min": 0.0,
+   "max": 1.0
+  },
+  "amenities_count": {
+   "min": 0.0,
+   "max": 112.0
+  },
+  "quote_nights": {
+   "min": 1.0,
+   "max": 27.0
+  },
+  "latitude": {
+   "min": 33.3394979,
+   "max": 34.79785658475512
+  },
+  "longitude": {
+   "min": -118.90766,
+   "max": -117.661151
+  },
+  "am_kitchen": {
+   "min": 0.0,
+   "max": 1.0
+  },
+  "am_workspace": {
+   "min": 0.0,
+   "max": 1.0
+  },
+  "am_coffee_maker": {
+   "min": 0.0,
+   "max": 1.0
+  },
+  "am_air_conditioning": {
+   "min": 0.0,
+   "max": 1.0
+  },
+  "am_heating": {
+   "min": 0.0,
+   "max": 1.0
+  },
+  "am_fireplace": {
+   "min": 0.0,
+   "max": 1.0
+  },
+  "am_dryer": {
+   "min": 0.0,
+   "max": 1.0
+  },
+  "am_dishwasher": {
+   "min": 0.0,
+   "max": 1.0
+  },
+  "am_bathtub": {
+   "min": 0.0,
+   "max": 1.0
+  },
+  "am_pool": {
+   "min": 0.0,
+   "max": 1.0
+  },
+  "am_hot_tub": {
+   "min": 0.0,
+   "max": 1.0
+  },
+  "am_patio_balcony": {
+   "min": 0.0,
+   "max": 1.0
+  },
+  "am_backyard": {
+   "min": 0.0,
+   "max": 1.0
+  },
+  "am_bbq_grill": {
+   "min": 0.0,
+   "max": 1.0
+  },
+  "am_outdoor_dining": {
+   "min": 0.0,
+   "max": 1.0
+  },
+  "am_fire_pit": {
+   "min": 0.0,
+   "max": 1.0
+  },
+  "am_garden": {
+   "min": 0.0,
+   "max": 1.0
+  },
+  "am_ev_charger": {
+   "min": 0.0,
+   "max": 1.0
+  },
+  "am_self_check_in": {
+   "min": 0.0,
+   "max": 1.0
+  },
+  "am_gym": {
+   "min": 0.0,
+   "max": 1.0
+  },
+  "am_sound_system": {
+   "min": 0.0,
+   "max": 1.0
+  },
+  "am_beach_access": {
+   "min": 0.0,
+   "max": 1.0
+  },
+  "am_mountain_view": {
+   "min": 0.0,
+   "max": 1.0
+  },
+  "am_city_view": {
+   "min": 0.0,
+   "max": 1.0
+  },
+  "am_crib": {
+   "min": 0.0,
+   "max": 1.0
+  },
+  "am_pets_allowed": {
+   "min": 0.0,
+   "max": 1.0
+  },
+  "am_long_term_stays": {
+   "min": 0.0,
+   "max": 1.0
+  }
+ },
+ "metricas": {
+  "precio_red": {
+   "R²": 0.742415520331503,
+   "MAE ($)": 81.00658397362874,
+   "RMSE ($)": 127.97179509229167
+  },
+  "precio_ridge": {
+   "R²": 0.7065591588214721,
+   "MAE ($)": 83.59345869604849,
+   "RMSE ($)": 136.5886760777715
+  },
+  "top_auc_red": 0.691661094660426,
+  "top_auc_logistica": 0.6890082407801388
+ }
+}

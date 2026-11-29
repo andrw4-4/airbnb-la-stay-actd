@@ -1,0 +1,1101 @@
+precio_real,pred_tec_original,pred_ridge,pred_red,tipo,ocupacion,alerta_tec,comparables_tec,alerta_kmeans,comparables_kmeans
+302.67,395.661,339.001,355.914,Entire home,36,Competitive,False,Opportunity to Charge More,True
+538.67,499.689,430.901,435.809,Entire condo,18,Too High,False,Too High,True
+60.14,60.031,70.637,57.915,Private room in home,140,Opportunity to Charge More,False,Opportunity to Charge More,True
+633.5,687.973,628.398,559.903,Entire home,102,Too High,True,Too High,True
+197.0,94.804,152.934,148.463,Entire rental unit,6,Competitive,False,Too High,True
+363.5,646.336,620.212,596.017,Entire home,255,Opportunity to Charge More,True,Opportunity to Charge More,True
+513.93,647.215,649.334,664.532,Entire home,204,Opportunity to Charge More,True,Opportunity to Charge More,True
+219.12,387.158,396.496,377.629,Entire home,78,Opportunity to Charge More,False,Opportunity to Charge More,True
+258.0,327.572,298.175,309.385,Entire rental unit,255,Competitive,True,Too High,True
+57.0,-1.898,75.204,78.975,Private room in home,42,Opportunity to Charge More,False,Opportunity to Charge More,True
+1234.5,866.625,847.312,782.466,Entire home,12,Too High,True,Too High,True
+80.0,-40.193,61.735,60.777,Private room in home,24,Opportunity to Charge More,False,Too High,True
+1000.0,168.312,181.527,237.663,Room in hotel,36,Too High,False,Too High,True
+585.0,403.932,393.037,454.541,Entire home,210,Too High,False,Too High,True
+216.83,233.248,186.133,196.075,Private room in home,78,Opportunity to Charge More,False,Too High,True
+211.0,325.282,280.402,306.013,Entire home,108,Opportunity to Charge More,False,Opportunity to Charge More,True
+245.5,487.551,343.875,318.476,Entire rental unit,234,Opportunity to Charge More,False,Competitive,False
+356.28,410.266,335.7,330.329,Entire townhouse,120,Too High,False,Competitive,True
+128.57,227.737,176.134,156.35,Entire guest suite,192,Opportunity to Charge More,False,Opportunity to Charge More,True
+221.5,209.466,218.641,215.225,Entire guesthouse,60,Opportunity to Charge More,False,Competitive,True
+395.0,534.411,444.341,502.915,Entire home,18,Too High,True,Competitive,True
+226.0,284.466,261.434,246.148,Entire home,234,Opportunity to Charge More,False,Opportunity to Charge More,True
+244.41,197.565,205.268,224.731,Entire guesthouse,255,Opportunity to Charge More,False,Competitive,True
+104.8,15.54,110.216,144.98,Private room in home,12,Opportunity to Charge More,False,Opportunity to Charge More,True
+576.7,406.044,390.738,406.55,Entire cottage,216,Too High,False,Too High,False
+657.0,795.377,947.271,722.48,Entire home,255,Too High,False,Opportunity to Charge More,True
+284.0,316.045,298.494,327.908,Entire guesthouse,255,Opportunity to Charge More,False,Too High,True
+255.25,267.729,287.544,312.484,Entire condo,255,Competitive,False,Opportunity to Charge More,True
+405.0,359.541,338.178,339.813,Entire home,132,Too High,False,Too High,True
+256.95,239.474,250.048,287.557,Entire condo,234,Opportunity to Charge More,False,Too High,True
+1260.67,645.772,620.123,569.242,Entire home,72,Too High,False,Too High,True
+365.0,335.491,262.838,245.24,Unique entire place,30,Competitive,False,Too High,True
+176.57,374.141,302.727,326.261,Entire condo,112,Opportunity to Charge More,False,Opportunity to Charge More,True
+311.0,422.621,397.362,382.144,Entire home,222,Too High,False,Opportunity to Charge More,True
+318.75,387.383,327.071,340.856,Entire home,138,Too High,True,Too High,True
+776.0,643.582,609.582,593.956,Entire home,204,Too High,False,Too High,True
+98.5,99.705,176.595,181.564,Entire guesthouse,72,Opportunity to Charge More,False,Opportunity to Charge More,True
+167.0,253.031,241.376,213.653,Unique entire place,255,Opportunity to Charge More,False,Opportunity to Charge More,True
+102.0,98.16,126.119,142.294,Private room in home,255,Opportunity to Charge More,False,Opportunity to Charge More,True
+388.95,462.732,434.425,392.627,Entire home,216,Too High,False,Opportunity to Charge More,True
+812.0,506.737,437.19,435.936,Entire home,12,Too High,True,Too High,True
+173.67,74.277,102.583,119.793,Private room in rental unit,162,Opportunity to Charge More,False,Competitive,True
+226.0,301.391,294.571,287.839,Entire home,126,Competitive,False,Opportunity to Charge More,True
+283.75,304.658,236.966,277.397,Entire home,128,Too High,False,Opportunity to Charge More,True
+268.86,310.358,309.371,298.894,Entire condo,84,Competitive,False,Competitive,True
+251.0,374.324,304.712,314.008,Entire home,126,Too High,False,Opportunity to Charge More,True
+324.0,249.204,269.889,310.145,Entire rental unit,162,Too High,True,Too High,True
+254.5,461.748,401.931,447.452,Entire guesthouse,60,Opportunity to Charge More,False,Competitive,True
+243.1,145.904,155.018,143.885,Entire guesthouse,20,Too High,False,Too High,True
+174.0,131.25,132.524,138.08,Room in hotel,126,Too High,False,Too High,True
+310.0,367.081,324.467,324.17,Entire home,30,Competitive,True,Opportunity to Charge More,True
+644.6,803.027,726.128,755.459,Entire home,10,Opportunity to Charge More,False,Too High,True
+170.0,101.194,158.917,169.287,Entire home,36,Opportunity to Charge More,False,Opportunity to Charge More,False
+461.0,317.094,262.375,279.12,Entire home,255,Too High,False,Too High,True
+301.27,323.668,313.869,270.952,Entire guesthouse,174,Competitive,True,Too High,True
+653.0,741.064,844.785,725.082,Entire home,162,Too High,False,Opportunity to Charge More,True
+93.5,37.125,74.254,72.516,Private room in home,8,Opportunity to Charge More,False,Opportunity to Charge More,True
+148.0,267.654,234.557,225.338,Entire rental unit,255,Opportunity to Charge More,False,Opportunity to Charge More,False
+178.67,264.663,261.081,256.672,Entire home,132,Opportunity to Charge More,False,Opportunity to Charge More,True
+199.71,205.469,233.66,256.593,Entire rental unit,255,Opportunity to Charge More,True,Opportunity to Charge More,True
+314.0,320.619,259.13,273.561,Entire home,72,Too High,False,Competitive,True
+540.0,510.682,477.285,411.128,Entire townhouse,102,Too High,False,Too High,True
+1023.0,848.467,847.144,763.333,Entire villa,144,Too High,False,Too High,False
+562.5,477.9,443.842,492.056,Entire townhouse,120,Too High,False,Too High,True
+528.0,716.929,630.591,680.931,Entire home,216,Opportunity to Charge More,False,Too High,True
+377.33,395.667,404.506,437.432,Entire home,210,Too High,False,Competitive,True
+925.0,625.678,615.894,635.028,Entire home,6,Too High,True,Too High,True
+433.0,472.631,392.832,430.782,Entire home,72,Too High,False,Competitive,True
+481.0,674.817,631.098,647.113,Entire rental unit,36,Too High,False,Competitive,False
+263.0,227.222,183.768,209.162,Entire guesthouse,192,Too High,False,Too High,True
+138.87,143.846,166.675,183.025,Private room in rental unit,6,Opportunity to Charge More,False,Opportunity to Charge More,True
+253.0,276.286,243.227,233.815,Entire guesthouse,18,Opportunity to Charge More,False,Competitive,True
+158.0,161.854,196.728,219.513,Entire rental unit,54,Opportunity to Charge More,False,Opportunity to Charge More,True
+156.67,156.214,183.799,202.335,Entire guesthouse,96,Opportunity to Charge More,False,Opportunity to Charge More,True
+1029.33,996.896,1157.178,1032.466,Entire home,72,Too High,False,Too High,True
+61.45,-10.63,85.681,79.98,Private room in condo,40,Opportunity to Charge More,False,Opportunity to Charge More,True
+615.5,664.434,626.779,581.95,Entire home,144,Competitive,True,Too High,True
+1305.64,731.039,669.635,622.686,Entire home,255,Too High,True,Too High,True
+52.2,3.755,83.879,78.483,Private room in home,132,Opportunity to Charge More,False,Opportunity to Charge More,True
+239.0,324.771,287.544,269.801,Entire guesthouse,186,Competitive,True,Competitive,True
+271.5,41.854,116.248,136.034,Private room in home,12,Too High,False,Too High,True
+275.0,288.236,298.543,310.082,Entire home,174,Too High,False,Competitive,True
+1081.75,905.152,936.55,824.031,Entire home,64,Competitive,True,Too High,True
+667.75,844.343,952.193,866.597,Entire home,255,Opportunity to Charge More,True,Opportunity to Charge More,True
+318.44,383.039,303.527,333.597,Entire home,196,Opportunity to Charge More,False,Opportunity to Charge More,True
+176.0,306.397,258.513,233.193,Entire guesthouse,132,Opportunity to Charge More,False,Too High,True
+944.33,813.335,827.232,854.952,Entire home,234,Too High,True,Too High,True
+354.98,497.151,487.21,424.495,Entire home,120,Opportunity to Charge More,True,Opportunity to Charge More,True
+45.0,-17.659,78.742,79.162,Private room in home,112,Opportunity to Charge More,False,Opportunity to Charge More,True
+66.13,16.488,115.425,117.815,Entire guesthouse,252,Opportunity to Charge More,False,Opportunity to Charge More,True
+1145.67,803.031,803.863,685.765,Entire home,156,Too High,False,Too High,True
+144.0,242.575,238.554,246.702,Entire guesthouse,255,Opportunity to Charge More,True,Opportunity to Charge More,True
+162.0,124.827,163.747,181.155,Entire rental unit,255,Competitive,False,Opportunity to Charge More,True
+240.5,394.293,400.476,386.599,Entire home,255,Opportunity to Charge More,False,Opportunity to Charge More,True
+475.4,493.46,468.602,504.274,Entire home,102,Too High,False,Competitive,True
+143.0,232.197,210.73,198.079,Entire guest suite,138,Opportunity to Charge More,False,Opportunity to Charge More,True
+642.5,398.966,371.466,351.382,Entire guesthouse,6,Too High,False,Too High,False
+543.5,714.018,820.476,648.341,Entire home,174,Too High,False,Opportunity to Charge More,True
+348.67,347.043,293.127,306.426,Entire guesthouse,54,Too High,False,Competitive,True
+631.33,715.051,660.487,656.532,Entire home,18,Too High,False,Opportunity to Charge More,True
+542.25,579.822,505.256,522.925,Entire home,72,Competitive,True,Too High,True
+343.0,440.65,442.44,404.731,Entire townhouse,36,Too High,False,Opportunity to Charge More,False
+165.67,95.801,159.349,145.759,Entire rental unit,132,Opportunity to Charge More,False,Opportunity to Charge More,True
+151.0,229.623,171.108,166.843,Private room in home,96,Too High,True,Competitive,True
+404.0,403.511,353.562,379.482,Entire home,255,Too High,False,Too High,True
+239.85,377.813,304.693,330.819,Entire home,255,Too High,True,Opportunity to Charge More,True
+275.0,329.57,301.968,328.201,Entire guesthouse,210,Competitive,False,Too High,True
+354.0,366.512,332.413,346.356,Entire home,120,Opportunity to Charge More,False,Opportunity to Charge More,True
+540.5,656.693,690.098,636.678,Entire home,48,Too High,False,Competitive,True
+287.0,198.234,196.05,200.437,Entire guesthouse,54,Too High,False,Too High,True
+160.0,113.869,147.946,149.147,Camper/RV,168,Opportunity to Charge More,False,Opportunity to Charge More,True
+406.99,513.709,507.64,476.008,Unique entire place,156,Too High,False,Competitive,True
+267.0,261.595,228.813,215.848,Entire guesthouse,204,Competitive,True,Competitive,True
+407.93,590.99,524.342,449.234,Entire home,96,Too High,False,Competitive,True
+885.0,544.441,522.642,575.315,Entire home,24,Too High,False,Too High,True
+115.0,177.633,120.833,119.854,Private room in home,12,Competitive,True,Opportunity to Charge More,True
+411.67,465.617,471.831,462.437,Entire home,54,Competitive,False,Competitive,True
+310.0,272.52,235.4,247.539,Entire guest suite,174,Opportunity to Charge More,False,Too High,True
+104.0,64.213,109.024,127.2,Private room in home,186,Opportunity to Charge More,False,Competitive,True
+253.0,335.563,244.461,225.107,Entire home,98,Competitive,False,Competitive,True
+526.0,572.711,521.344,598.554,Entire home,108,Too High,False,Competitive,True
+350.0,235.631,239.97,249.662,Entire guesthouse,24,Opportunity to Charge More,False,Too High,True
+626.67,612.329,598.2,608.527,Entire home,24,Too High,False,Too High,True
+156.5,63.662,156.362,208.783,Entire rental unit,150,Opportunity to Charge More,False,Opportunity to Charge More,True
+1009.0,1256.031,1619.304,1215.122,Entire home,132,Too High,False,Too High,True
+475.67,252.317,271.833,261.69,Entire home,144,Too High,False,Too High,True
+243.75,396.764,322.691,308.419,Entire home,72,Competitive,False,Opportunity to Charge More,True
+536.0,574.466,510.76,544.658,Entire home,186,Too High,False,Competitive,True
+158.0,215.615,172.177,158.15,Private room in home,255,Opportunity to Charge More,False,Opportunity to Charge More,True
+328.5,556.229,446.462,478.198,Entire home,246,Too High,False,Opportunity to Charge More,True
+246.5,280.205,272.549,271.429,Entire condo,36,Competitive,False,Too High,True
+213.69,212.796,226.708,217.696,Entire home,252,Opportunity to Charge More,False,Opportunity to Charge More,True
+259.0,328.107,299.069,316.382,Entire home,192,Too High,False,Opportunity to Charge More,True
+364.5,383.935,266.891,298.39,Entire home,36,Too High,False,Competitive,True
+159.2,161.359,177.703,183.268,Entire guesthouse,144,Opportunity to Charge More,False,Opportunity to Charge More,True
+793.33,633.809,615.7,605.777,Entire home,12,Too High,False,Competitive,True
+287.6,316.593,283.689,269.426,Entire home,255,Too High,False,Competitive,True
+200.58,232.986,238.947,250.218,Entire rental unit,255,Opportunity to Charge More,True,Opportunity to Charge More,True
+251.0,204.393,237.178,259.716,Entire rental unit,102,Opportunity to Charge More,False,Competitive,True
+436.85,463.507,429.991,370.383,Entire guesthouse,192,Too High,False,Too High,True
+180.0,99.259,113.399,128.749,Unique private room,144,Competitive,False,Too High,True
+500.0,481.13,436.057,415.888,Entire home,24,Too High,False,Too High,True
+275.0,365.543,332.665,330.068,Entire home,90,Competitive,False,Opportunity to Charge More,True
+361.92,517.069,371.002,425.527,Entire home,30,Too High,False,Opportunity to Charge More,True
+1114.0,897.329,1120.934,932.507,Entire home,198,Too High,False,Too High,True
+84.0,167.902,138.148,135.81,Private room in home,90,Opportunity to Charge More,False,Opportunity to Charge More,True
+560.0,490.689,465.914,508.333,Entire home,192,Too High,False,Too High,True
+214.0,256.109,260.287,303.786,Entire rental unit,132,Opportunity to Charge More,True,Opportunity to Charge More,True
+413.0,315.604,291.972,311.847,Entire guesthouse,255,Too High,True,Too High,True
+140.5,389.288,273.819,335.757,Private room in home,108,Opportunity to Charge More,False,Opportunity to Charge More,False
+373.33,344.241,341.106,330.792,Entire loft,174,Too High,False,Too High,True
+188.5,233.316,234.41,215.882,Entire home,198,Opportunity to Charge More,False,Opportunity to Charge More,True
+258.0,247.298,275.555,299.76,Entire rental unit,36,Opportunity to Charge More,False,Competitive,True
+242.82,325.08,258.174,300.212,Entire guest suite,255,Opportunity to Charge More,True,Competitive,True
+329.06,339.643,342.117,340.451,Entire townhouse,60,Too High,False,Competitive,True
+119.67,179.547,165.366,156.256,Private room in guest suite,255,Opportunity to Charge More,False,Competitive,True
+318.0,259.122,263.904,297.466,Entire rental unit,36,Too High,False,Too High,True
+262.5,207.165,207.623,183.899,Entire guesthouse,54,Competitive,False,Too High,True
+202.67,299.698,257.061,290.504,Entire home,138,Opportunity to Charge More,False,Opportunity to Charge More,True
+574.0,506.684,458.59,471.528,Entire home,150,Too High,False,Too High,True
+335.0,442.084,411.689,428.734,Entire home,255,Opportunity to Charge More,True,Opportunity to Charge More,True
+227.0,219.442,225.659,244.665,Entire home,255,Opportunity to Charge More,True,Opportunity to Charge More,True
+318.04,371.869,378.891,412.509,Entire home,255,Too High,False,Opportunity to Charge More,True
+181.24,236.135,232.497,239.858,Entire home,120,Too High,False,Opportunity to Charge More,True
+210.0,281.435,265.746,264.242,Entire home,108,Competitive,False,Opportunity to Charge More,True
+170.0,275.41,202.863,208.099,Private room in townhouse,255,Opportunity to Charge More,False,Competitive,True
+238.0,246.252,259.875,313.492,Entire condo,255,Opportunity to Charge More,False,Opportunity to Charge More,True
+135.5,140.552,159.673,164.689,Entire guest suite,216,Too High,False,Opportunity to Charge More,True
+268.0,216.074,235.487,213.39,Entire home,42,Too High,False,Competitive,True
+163.0,195.436,206.158,208.768,Entire guesthouse,168,Opportunity to Charge More,False,Opportunity to Charge More,True
+156.0,197.893,207.457,210.932,Entire rental unit,150,Opportunity to Charge More,True,Opportunity to Charge More,True
+270.33,276.249,264.454,254.504,Entire home,18,Too High,False,Competitive,True
+450.0,550.929,479.239,479.092,Entire rental unit,96,Opportunity to Charge More,False,Too High,True
+794.5,630.516,576.971,516.509,Entire townhouse,48,Too High,False,Too High,True
+372.3,488.988,445.516,441.811,Entire home,168,Opportunity to Charge More,False,Opportunity to Charge More,True
+71.0,18.582,77.527,83.177,Private room in condo,174,Opportunity to Charge More,False,Opportunity to Charge More,True
+383.6,532.985,442.531,441.013,Entire rental unit,168,Too High,False,Too High,True
+206.0,244.839,178.082,209.632,Tiny home,204,Competitive,False,Opportunity to Charge More,True
+1061.5,893.912,804.514,795.871,Entire home,72,Too High,False,Too High,True
+423.0,558.272,554.234,526.794,Entire rental unit,204,Too High,False,Too High,True
+298.0,303.609,313.112,326.966,Entire rental unit,255,Competitive,True,Competitive,True
+838.5,678.452,634.086,619.352,Entire home,24,Too High,False,Too High,True
+70.0,174.33,106.36,121.086,Private room in home,12,Opportunity to Charge More,False,Opportunity to Charge More,True
+499.0,461.321,429.057,503.695,Entire home,132,Competitive,True,Too High,True
+258.0,369.199,362.627,363.589,Entire home,18,Opportunity to Charge More,False,Opportunity to Charge More,True
+401.0,391.249,361.733,360.509,Entire guesthouse,162,Competitive,False,Too High,True
+349.0,370.985,391.485,343.672,Entire rental unit,168,Competitive,False,Competitive,True
+239.0,146.171,184.551,188.197,Entire cottage,138,Too High,False,Too High,True
+511.0,435.282,364.282,308.804,Entire guesthouse,36,Competitive,False,Too High,True
+293.5,182.02,205.077,208.228,Entire home,138,Competitive,False,Too High,True
+80.14,23.884,85.529,108.618,Private room in home,98,Opportunity to Charge More,False,Opportunity to Charge More,True
+138.78,296.2,244.044,220.565,Entire home,72,Opportunity to Charge More,False,Opportunity to Charge More,True
+613.0,409.029,273.407,253.314,Private room in home,66,Too High,False,Too High,True
+404.0,418.761,356.822,355.159,Entire home,255,Too High,False,Competitive,True
+211.6,373.953,279.776,299.227,Entire home,90,Too High,False,Opportunity to Charge More,True
+233.5,222.506,206.643,211.071,Entire cottage,162,Too High,False,Too High,True
+254.0,259.079,256.784,254.957,Entire home,168,Too High,True,Competitive,True
+699.87,746.317,665.733,616.056,Entire home,42,Too High,False,Competitive,True
+305.5,534.916,473.055,479.825,Entire home,192,Competitive,False,Opportunity to Charge More,True
+151.31,214.199,204.865,211.586,Entire guesthouse,255,Opportunity to Charge More,False,Opportunity to Charge More,True
+258.29,492.031,346.012,417.361,Entire home,98,Too High,False,Opportunity to Charge More,True
+166.0,173.025,196.811,201.066,Entire home,174,Opportunity to Charge More,False,Opportunity to Charge More,True
+525.5,484.814,429.149,521.649,Entire home,126,Too High,False,Too High,True
+504.5,693.044,737.956,718.53,Entire home,24,Competitive,False,Opportunity to Charge More,True
+158.67,287.884,189.46,210.122,Private room in home,24,Opportunity to Charge More,False,Competitive,True
+597.67,688.565,730.574,618.72,Entire home,30,Competitive,False,Opportunity to Charge More,True
+373.48,397.654,351.404,354.095,Entire home,24,Too High,False,Too High,True
+1007.33,563.984,499.647,500.072,Entire home,12,Too High,True,Too High,True
+229.0,350.31,320.151,335.42,Entire home,186,Competitive,False,Opportunity to Charge More,True
+221.32,159.465,189.475,183.203,Entire home,96,Competitive,False,Too High,True
+335.5,459.87,476.149,387.88,Entire home,126,Too High,False,Opportunity to Charge More,True
+215.0,160.653,175.215,173.913,Entire guest suite,255,Competitive,False,Too High,True
+329.0,373.038,336.133,328.336,Unique entire place,255,Opportunity to Charge More,False,Too High,True
+358.89,281.265,275.043,230.393,Entire bungalow,102,Competitive,False,Too High,True
+214.5,206.052,216.565,216.584,Entire guesthouse,78,Opportunity to Charge More,False,Too High,True
+278.46,346.126,344.316,359.501,Entire home,90,Too High,False,Competitive,True
+194.0,229.228,239.407,268.608,Entire home,108,Opportunity to Charge More,False,Opportunity to Charge More,True
+478.42,596.963,601.149,514.366,Entire home,114,Too High,False,Opportunity to Charge More,True
+394.0,391.755,364.78,357.682,Entire home,228,Opportunity to Charge More,False,Too High,True
+675.25,637.298,629.553,620.055,Entire home,144,Too High,False,Too High,True
+263.5,330.956,203.858,201.971,Private room in home,60,Competitive,True,Too High,True
+317.1,436.701,417.199,423.8,Entire home,6,Too High,False,Opportunity to Charge More,True
+288.0,274.299,265.556,277.279,Entire home,42,Too High,False,Competitive,True
+115.14,152.181,136.012,139.407,Entire guesthouse,28,Competitive,False,Opportunity to Charge More,True
+190.0,204.962,209.045,205.127,Entire loft,12,Opportunity to Charge More,False,Too High,True
+178.33,360.801,278.101,254.011,Entire home,30,Opportunity to Charge More,False,Opportunity to Charge More,True
+278.33,331.809,281.627,317.061,Entire home,150,Too High,False,Opportunity to Charge More,True
+450.0,580.853,516.205,474.133,Entire home,144,Too High,False,Competitive,True
+206.9,267.909,228.213,268.643,Entire guesthouse,255,Competitive,False,Opportunity to Charge More,True
+166.0,174.206,177.625,195.895,Entire guesthouse,255,Competitive,False,Opportunity to Charge More,True
+194.0,75.636,105.532,102.017,Private room in home,60,Too High,False,Too High,True
+206.0,279.824,213.949,263.015,Private room in home,24,Competitive,False,Too High,True
+170.83,291.542,295.474,339.147,Entire rental unit,255,Opportunity to Charge More,True,Opportunity to Charge More,True
+211.28,270.635,237.923,243.486,Entire guest suite,192,Competitive,True,Competitive,True
+93.6,114.454,127.558,130.771,Private room in home,255,Opportunity to Charge More,True,Opportunity to Charge More,True
+139.8,196.433,219.574,240.306,Entire rental unit,156,Opportunity to Charge More,True,Opportunity to Charge More,True
+488.0,490.038,364.697,302.339,Entire rental unit,90,Opportunity to Charge More,False,Too High,False
+230.9,251.128,266.798,281.788,Entire guesthouse,255,Opportunity to Charge More,False,Competitive,True
+173.64,200.518,217.496,262.692,Entire condo,252,Opportunity to Charge More,True,Opportunity to Charge More,True
+361.0,336.668,290.805,276.926,Entire loft,42,Opportunity to Charge More,False,Too High,True
+209.43,212.228,224.628,235.487,Entire guesthouse,156,Opportunity to Charge More,False,Competitive,True
+204.25,190.924,202.73,186.883,Entire guesthouse,56,Opportunity to Charge More,False,Opportunity to Charge More,True
+641.0,568.009,538.117,537.813,Entire home,30,Too High,False,Too High,True
+589.5,638.083,490.841,522.919,Entire home,54,Too High,False,Too High,True
+481.5,648.134,569.547,523.466,Entire home,255,Competitive,False,Too High,True
+220.5,385.85,354.842,357.718,Entire home,160,Opportunity to Charge More,True,Opportunity to Charge More,True
+404.5,363.078,335.427,329.923,Entire rental unit,144,Too High,False,Too High,True
+223.0,240.581,255.257,280.495,Entire home,255,Competitive,False,Opportunity to Charge More,True
+860.0,811.378,851.796,801.692,Entire home,198,Too High,True,Too High,True
+212.5,223.244,205.877,213.277,Private room in rental unit,102,Too High,True,Too High,True
+157.75,130.185,157.82,159.993,Entire guesthouse,144,Competitive,False,Opportunity to Charge More,True
+535.0,763.608,774.592,675.438,Entire condo,255,Competitive,True,Opportunity to Charge More,True
+169.94,181.968,197.342,190.76,Entire home,255,Opportunity to Charge More,False,Opportunity to Charge More,True
+221.0,240.394,200.394,219.151,Unique private room,114,Opportunity to Charge More,False,Too High,True
+83.0,49.542,94.447,97.232,Private room in rental unit,12,Opportunity to Charge More,False,Opportunity to Charge More,True
+505.0,467.697,353.075,353.02,Entire guest suite,60,Competitive,False,Too High,False
+131.75,159.751,150.989,165.952,Private room in condo,232,Opportunity to Charge More,False,Opportunity to Charge More,True
+391.07,498.932,460.795,502.842,Entire home,204,Opportunity to Charge More,False,Opportunity to Charge More,True
+747.0,837.567,968.765,855.554,Entire home,246,Too High,False,Too High,True
+814.5,997.072,1133.883,968.888,Entire home,12,Too High,False,Too High,True
+528.32,472.301,440.929,417.346,Entire home,255,Too High,False,Competitive,True
+428.0,298.589,297.577,340.383,Entire home,6,Competitive,False,Too High,True
+444.0,497.321,422.167,435.222,Entire home,255,Competitive,True,Competitive,True
+270.06,175.418,202.669,197.214,Entire rental unit,255,Opportunity to Charge More,False,Competitive,True
+303.39,416.998,325.008,343.672,Entire home,102,Too High,False,Opportunity to Charge More,True
+189.93,72.863,126.489,124.598,Entire home,162,Competitive,False,Opportunity to Charge More,True
+599.0,458.216,415.696,454.261,Entire home,18,Too High,False,Too High,True
+390.0,687.458,640.658,578.029,Entire home,120,Too High,False,Opportunity to Charge More,True
+114.0,129.987,159.424,140.171,Entire rental unit,136,Opportunity to Charge More,False,Opportunity to Charge More,True
+200.0,230.901,232.1,224.549,Entire home,255,Opportunity to Charge More,False,Opportunity to Charge More,True
+165.0,109.868,126.646,137.582,Private room in home,240,Opportunity to Charge More,False,Too High,True
+80.5,192.084,125.992,177.914,Private room in home,42,Opportunity to Charge More,False,Opportunity to Charge More,True
+384.5,424.147,362.467,425.126,Entire rental unit,255,Too High,False,Too High,True
+650.0,531.23,432.427,517.355,Entire home,255,Too High,False,Too High,True
+368.4,334.948,287.674,295.957,Entire home,255,Too High,False,Too High,True
+345.0,402.901,403.265,348.667,Entire home,36,Too High,False,Opportunity to Charge More,True
+470.0,499.377,422.412,424.999,Entire home,24,Too High,True,Competitive,True
+311.1,176.455,233.593,282.369,Entire cottage,246,Opportunity to Charge More,False,Too High,True
+143.5,153.56,141.714,140.374,Private room in home,6,Competitive,True,Too High,True
+126.45,189.421,197.661,205.138,Entire condo,36,Opportunity to Charge More,False,Competitive,True
+1372.33,1082.667,1192.252,1056.057,Entire home,60,Too High,False,Too High,True
+229.5,270.637,219.385,268.41,Entire rental unit,112,Competitive,False,Opportunity to Charge More,True
+254.4,355.294,355.811,323.81,Entire home,60,Opportunity to Charge More,True,Opportunity to Charge More,True
+117.5,204.154,151.993,159.887,Private room in condo,234,Opportunity to Charge More,False,Opportunity to Charge More,False
+485.0,545.66,423.038,475.483,Entire home,84,Too High,False,Competitive,True
+1193.8,874.632,932.952,910.67,Entire home,30,Too High,True,Too High,True
+339.0,1033.533,884.916,741.72,Entire home,240,Opportunity to Charge More,False,Opportunity to Charge More,True
+322.0,280.728,288.063,292.384,Entire home,255,Too High,False,Opportunity to Charge More,True
+90.0,119.59,117.974,136.47,Private room in home,252,Opportunity to Charge More,False,Opportunity to Charge More,True
+667.55,879.627,1003.518,755.081,Entire home,255,Too High,False,Competitive,True
+298.8,232.859,214.44,223.501,Private room in rental unit,90,Too High,True,Too High,True
+59.0,160.989,140.746,119.082,Private room in home,18,Opportunity to Charge More,False,Opportunity to Charge More,True
+257.84,264.921,263.506,259.247,Entire home,60,Too High,False,Competitive,True
+180.0,237.002,167.346,187.376,Private room in condo,255,Competitive,True,Competitive,True
+307.5,361.99,293.006,268.983,Entire home,12,Competitive,True,Opportunity to Charge More,True
+168.0,303.327,248.297,216.452,Tiny home,18,Opportunity to Charge More,True,Opportunity to Charge More,True
+194.0,262.744,246.933,257.838,Entire guesthouse,54,Opportunity to Charge More,False,Competitive,True
+926.0,651.583,719.167,624.007,Entire home,72,Too High,False,Too High,True
+517.0,529.127,422.479,413.254,Entire home,126,Too High,False,Competitive,True
+404.0,314.602,304.582,247.454,Entire guesthouse,180,Too High,True,Too High,True
+314.0,423.769,335.246,357.921,Entire home,144,Competitive,True,Opportunity to Charge More,True
+797.0,565.263,482.83,481.837,Entire home,18,Too High,False,Too High,True
+102.0,144.125,135.08,130.686,Private room in home,120,Opportunity to Charge More,True,Opportunity to Charge More,True
+194.0,159.879,197.448,205.213,Entire rental unit,234,Opportunity to Charge More,False,Opportunity to Charge More,True
+618.5,777.681,816.966,786.721,Entire home,132,Too High,False,Opportunity to Charge More,True
+326.8,367.222,391.986,343.672,Entire rental unit,255,Too High,False,Competitive,True
+321.0,385.977,320.885,355.151,Entire home,60,Too High,False,Opportunity to Charge More,True
+404.0,307.019,375.674,356.855,Entire townhouse,255,Too High,False,Too High,True
+823.0,674.455,714.113,627.739,Entire home,138,Too High,False,Too High,True
+226.67,419.699,298.918,277.824,Entire rental unit,84,Opportunity to Charge More,False,Competitive,True
+218.73,349.322,305.074,283.719,Entire rental unit,30,Competitive,True,Opportunity to Charge More,True
+239.79,153.369,193.914,218.203,Entire rental unit,66,Too High,False,Opportunity to Charge More,True
+436.0,398.837,334.49,331.301,Entire home,255,Too High,True,Too High,True
+249.55,287.276,226.096,197.189,Entire home,52,Competitive,False,Competitive,True
+235.0,315.181,277.024,253.675,Entire guesthouse,255,Competitive,True,Opportunity to Charge More,True
+289.5,304.688,295.798,317.204,Entire rental unit,114,Competitive,False,Competitive,True
+628.02,831.744,944.502,707.076,Entire rental unit,255,Too High,False,Too High,False
+295.5,149.64,142.184,153.3,Private room in home,108,Too High,False,Too High,False
+140.0,171.665,148.776,160.74,Room in hotel,18,Opportunity to Charge More,False,Opportunity to Charge More,True
+149.0,140.472,153.317,154.244,Entire guest suite,252,Competitive,False,Competitive,True
+155.0,170.179,180.592,179.155,Entire guest suite,198,Opportunity to Charge More,True,Opportunity to Charge More,True
+544.0,516.178,482.516,504.773,Entire bungalow,30,Too High,False,Competitive,False
+991.0,742.84,629.186,626.605,Entire home,54,Too High,False,Too High,True
+322.0,271.413,291.814,296.309,Entire home,78,Opportunity to Charge More,False,Opportunity to Charge More,True
+454.0,368.915,360.433,371.784,Entire home,66,Competitive,False,Too High,True
+509.25,497.341,327.92,420.179,Entire home,24,Too High,False,Too High,True
+279.67,337.718,331.912,349.83,Entire home,72,Opportunity to Charge More,True,Competitive,True
+276.0,202.582,217.974,212.487,Entire home,54,Too High,False,Too High,True
+186.5,152.807,174.677,179.539,Entire guesthouse,150,Competitive,False,Competitive,True
+211.5,201.636,237.088,250.053,Entire rental unit,204,Competitive,True,Competitive,True
+392.33,642.023,643.538,529.348,Entire home,60,Competitive,False,Opportunity to Charge More,True
+451.33,614.324,573.69,587.67,Entire home,108,Too High,False,Opportunity to Charge More,True
+186.14,92.269,138.596,145.71,Unique private room,28,Opportunity to Charge More,False,Competitive,False
+425.67,647.345,656.54,541.414,Entire home,48,Too High,False,Opportunity to Charge More,True
+595.67,520.449,483.867,481.39,Entire home,60,Too High,False,Opportunity to Charge More,True
+199.0,155.921,140.908,168.689,Private room in home,48,Opportunity to Charge More,False,Too High,True
+296.29,510.335,449.984,465.176,Entire home,112,Opportunity to Charge More,False,Opportunity to Charge More,True
+284.05,307.296,321.371,315.384,Entire guesthouse,246,Competitive,False,Too High,True
+312.0,276.259,260.511,282.898,Entire rental unit,78,Too High,True,Too High,True
+176.7,101.15,159.713,183.914,Unique private room,126,Opportunity to Charge More,False,Too High,True
+109.0,16.014,101.352,97.625,Private room in rental unit,6,Opportunity to Charge More,False,Opportunity to Charge More,True
+117.58,112.885,146.432,157.288,Entire guest suite,255,Opportunity to Charge More,False,Opportunity to Charge More,True
+316.0,398.437,300.056,277.271,Private room in guest suite,90,Opportunity to Charge More,False,Too High,True
+90.1,63.497,119.77,120.741,Entire guesthouse,12,Opportunity to Charge More,False,Opportunity to Charge More,True
+349.0,49.641,80.673,81.726,Private room in home,6,Too High,False,Too High,True
+304.0,382.602,332.613,315.463,Entire home,174,Too High,False,Opportunity to Charge More,True
+602.94,612.638,611.553,541.313,Entire condo,132,Too High,False,Too High,False
+704.97,772.428,675.324,779.628,Entire villa,132,Too High,False,Too High,True
+351.0,482.139,482.778,478.203,Entire home,66,Opportunity to Charge More,True,Opportunity to Charge More,True
+156.0,158.739,143.315,148.188,Private room in home,210,Opportunity to Charge More,False,Competitive,True
+258.67,168.327,195.488,179.259,Entire home,30,Too High,False,Too High,True
+365.0,299.217,299.931,281.527,Entire home,78,Too High,False,Too High,True
+143.0,118.566,168.051,173.192,Entire guesthouse,255,Opportunity to Charge More,False,Opportunity to Charge More,True
+142.8,153.422,135.987,143.533,Private room in townhouse,255,Opportunity to Charge More,False,Opportunity to Charge More,True
+378.24,431.88,361.398,351.702,Entire home,138,Too High,False,Competitive,True
+121.0,-5.51,128.547,214.581,Entire guest suite,120,Opportunity to Charge More,False,Opportunity to Charge More,True
+218.5,251.235,213.866,195.452,Entire guest suite,18,Opportunity to Charge More,False,Competitive,True
+108.5,77.237,89.974,106.888,Private room in home,210,Opportunity to Charge More,False,Opportunity to Charge More,True
+489.0,479.805,452.192,435.407,Entire rental unit,108,Too High,False,Too High,True
+222.0,157.661,191.291,195.966,Entire home,96,Competitive,False,Too High,True
+159.43,222.123,212.667,206.772,Entire condo,140,Opportunity to Charge More,True,Opportunity to Charge More,True
+375.0,458.243,369.001,376.365,Entire rental unit,24,Too High,False,Competitive,True
+1377.0,1117.025,1100.154,882.215,Entire villa,132,Too High,False,Too High,True
+723.3,783.932,941.731,754.888,Entire home,168,Too High,False,Competitive,True
+266.25,230.55,206.306,208.744,Entire guest suite,112,Opportunity to Charge More,False,Too High,True
+442.67,539.629,515.54,425.671,Entire guesthouse,216,Too High,False,Opportunity to Charge More,False
+259.0,155.966,175.421,197.943,Entire guesthouse,156,Too High,True,Competitive,True
+302.5,401.54,341.287,346.213,Entire home,240,Opportunity to Charge More,True,Opportunity to Charge More,True
+112.5,109.217,130.223,144.097,Private room in rental unit,12,Opportunity to Charge More,False,Competitive,True
+140.5,98.021,141.163,149.027,Entire guesthouse,255,Opportunity to Charge More,False,Opportunity to Charge More,True
+628.0,486.893,491.548,408.97,Entire rental unit,42,Too High,False,Too High,False
+654.27,518.911,482.665,469.356,Entire home,144,Too High,False,Too High,True
+48.7,-63.174,54.342,54.49,Private room in home,40,Opportunity to Charge More,False,Opportunity to Charge More,True
+91.8,75.913,100.572,103.079,Private room in home,198,Too High,True,Opportunity to Charge More,True
+149.0,150.729,187.084,205.932,Entire guesthouse,255,Opportunity to Charge More,False,Opportunity to Charge More,True
+341.0,266.312,240.172,224.599,Entire home,54,Too High,True,Too High,True
+195.4,332.875,293.573,247.367,Entire home,20,Opportunity to Charge More,False,Opportunity to Charge More,True
+180.0,129.083,137.049,136.972,Private room in home,198,Too High,True,Too High,True
+660.5,664.746,666.589,607.813,Entire condo,72,Competitive,False,Opportunity to Charge More,True
+191.0,232.206,189.572,162.647,Entire guest suite,255,Opportunity to Charge More,False,Opportunity to Charge More,True
+322.55,519.051,462.984,451.73,Entire home,126,Competitive,False,Opportunity to Charge More,True
+128.0,164.071,155.895,147.065,Private room in home,255,Competitive,True,Opportunity to Charge More,True
+286.0,411.013,363.757,372.472,Entire guest suite,78,Too High,True,Too High,True
+301.0,249.492,250.562,244.882,Entire rental unit,255,Competitive,False,Too High,True
+141.0,225.25,236.135,240.554,Entire rental unit,36,Opportunity to Charge More,False,Opportunity to Charge More,True
+85.58,15.988,97.895,101.066,Private room in rental unit,255,Opportunity to Charge More,False,Opportunity to Charge More,True
+511.0,311.883,310.661,273.011,Entire rental unit,84,Too High,True,Too High,True
+108.33,149.053,156.443,154.596,Private room in guest suite,228,Opportunity to Charge More,False,Competitive,True
+92.34,57.593,95.268,101.678,Private room in rental unit,12,Opportunity to Charge More,False,Opportunity to Charge More,True
+217.0,153.194,178.787,190.356,Entire guesthouse,180,Opportunity to Charge More,False,Too High,True
+179.0,197.237,226.983,215.401,Entire home,246,Opportunity to Charge More,False,Competitive,True
+361.96,315.253,274.981,290.3,Entire townhouse,66,Too High,False,Too High,True
+286.5,377.327,337.342,321.403,Entire bungalow,222,Opportunity to Charge More,False,Competitive,True
+270.67,424.945,362.652,361.576,Entire home,144,Opportunity to Charge More,True,Opportunity to Charge More,True
+133.0,179.235,187.899,160.176,Entire guest suite,255,Opportunity to Charge More,False,Opportunity to Charge More,True
+581.09,506.181,482.222,472.322,Entire home,222,Too High,False,Too High,True
+818.5,985.287,1070.578,876.422,Entire home,198,Competitive,False,Too High,True
+347.06,445.303,451.52,414.888,Entire home,144,Opportunity to Charge More,True,Opportunity to Charge More,True
+148.0,108.442,116.007,123.079,Private room in home,186,Too High,True,Too High,True
+156.0,123.973,106.416,114.934,Private room in home,6,Too High,True,Too High,True
+205.5,221.696,231.738,237.681,Entire home,72,Competitive,False,Opportunity to Charge More,True
+86.0,129.704,133.831,127.526,Private room in home,6,Opportunity to Charge More,True,Opportunity to Charge More,True
+766.67,506.733,501.461,472.617,Entire home,6,Too High,False,Too High,True
+44.07,0.862,55.784,64.523,Private room in home,90,Opportunity to Charge More,True,Opportunity to Charge More,True
+240.5,225.772,212.01,217.203,Entire guesthouse,255,Competitive,True,Competitive,True
+450.0,528.951,364.808,359.38,Entire home,42,Too High,False,Too High,True
+271.0,226.746,252.252,274.671,Entire condo,255,Competitive,True,Competitive,True
+499.83,642.141,668.67,566.104,Entire home,192,Too High,False,Competitive,True
+155.0,122.744,170.532,160.431,Entire guest suite,246,Opportunity to Charge More,False,Competitive,True
+301.5,317.02,272.326,262.49,Entire home,78,Opportunity to Charge More,False,Competitive,True
+278.0,305.884,277.076,260.934,Unique entire place,255,Competitive,False,Competitive,True
+150.1,299.729,263.267,283.666,Entire guesthouse,180,Opportunity to Charge More,False,Opportunity to Charge More,True
+239.2,363.887,313.556,338.003,Entire home,186,Too High,False,Opportunity to Charge More,True
+372.0,317.71,280.677,245.645,Entire guest suite,90,Too High,True,Too High,True
+290.0,433.05,378.18,426.025,Entire home,198,Opportunity to Charge More,False,Opportunity to Charge More,True
+179.0,133.345,160.39,165.005,Entire guesthouse,162,Competitive,False,Opportunity to Charge More,True
+196.88,129.02,167.398,172.439,Entire guesthouse,132,Opportunity to Charge More,False,Opportunity to Charge More,True
+209.0,313.791,245.082,231.583,Entire guesthouse,234,Too High,True,Opportunity to Charge More,True
+191.67,176.817,188.547,186.093,Entire guest suite,66,Competitive,False,Opportunity to Charge More,False
+450.5,354.405,246.841,290.265,Private room in home,120,Too High,False,Too High,False
+181.5,229.847,224.996,213.786,Entire guesthouse,255,Opportunity to Charge More,False,Opportunity to Charge More,True
+382.5,520.96,474.692,420.703,Entire rental unit,66,Too High,False,Too High,True
+195.5,169.774,191.49,226.84,Entire guest suite,162,Competitive,False,Opportunity to Charge More,True
+296.0,560.292,498.006,451.674,Entire home,60,Competitive,False,Opportunity to Charge More,True
+361.0,339.027,354.759,382.109,Entire bungalow,255,Too High,False,Too High,True
+351.5,358.155,348.679,354.812,Entire home,18,Too High,False,Opportunity to Charge More,True
+399.0,493.905,464.028,472.294,Entire rental unit,102,Too High,False,Too High,True
+302.0,496.942,419.286,485.551,Entire home,255,Too High,False,Opportunity to Charge More,True
+278.53,375.876,336.932,388.244,Entire home,228,Too High,False,Opportunity to Charge More,True
+403.5,283.016,297.6,307.084,Entire rental unit,255,Too High,False,Too High,True
+281.9,263.767,250.62,254.832,Entire home,114,Too High,False,Competitive,True
+609.0,611.416,623.518,556.676,Entire home,234,Competitive,True,Too High,True
+776.23,638.5,588.436,585.27,Entire home,174,Too High,False,Too High,True
+74.0,94.145,107.393,114.522,Private room in home,18,Competitive,True,Opportunity to Charge More,True
+194.0,147.129,132.993,132.515,Private room in home,66,Too High,True,Too High,True
+148.0,145.286,165.032,177.75,Room in hotel,18,Opportunity to Charge More,False,Too High,True
+189.6,139.984,149.653,156.09,Private room in home,36,Opportunity to Charge More,False,Competitive,True
+245.0,274.739,291.846,304.419,Entire rental unit,180,Opportunity to Charge More,False,Competitive,True
+417.5,490.403,390.212,368.86,Entire rental unit,174,Opportunity to Charge More,False,Too High,True
+144.8,102.189,154.906,160.483,Entire guest suite,162,Opportunity to Charge More,False,Competitive,True
+212.0,200.754,202.311,197.499,Entire guesthouse,144,Competitive,False,Competitive,True
+108.0,83.609,117.718,114.89,Private room in home,78,Opportunity to Charge More,False,Too High,True
+254.0,268.893,256.463,267.065,Entire guesthouse,168,Competitive,True,Competitive,True
+172.5,136.402,178.391,172.269,Entire rental unit,255,Competitive,True,Opportunity to Charge More,True
+159.0,353.002,281.962,288.274,Entire guesthouse,255,Opportunity to Charge More,True,Opportunity to Charge More,True
+123.0,46.678,87.389,98.362,Private room in home,174,Too High,True,Opportunity to Charge More,True
+190.0,98.644,153.006,187.589,Entire guest suite,96,Opportunity to Charge More,False,Opportunity to Charge More,True
+385.61,370.637,334.107,317.595,Entire home,112,Too High,True,Too High,True
+234.0,276.028,267.754,292.453,Entire rental unit,255,Opportunity to Charge More,False,Opportunity to Charge More,True
+432.0,412.642,363.315,375.98,Entire condo,78,Too High,False,Competitive,True
+533.45,370.802,345.521,343.672,Entire home,20,Too High,False,Too High,True
+329.0,359.804,329.155,344.882,Entire home,168,Opportunity to Charge More,False,Competitive,True
+166.5,162.324,197.693,197.569,Entire cottage,132,Opportunity to Charge More,False,Opportunity to Charge More,False
+195.0,177.338,187.454,190.12,Entire guesthouse,252,Competitive,False,Competitive,True
+368.0,473.094,426.214,414.87,Entire rental unit,42,Too High,False,Competitive,True
+432.33,526.562,456.863,455.484,Entire home,96,Too High,False,Opportunity to Charge More,True
+173.0,179.947,203.167,231.319,Entire condo,180,Opportunity to Charge More,True,Opportunity to Charge More,True
+886.0,852.686,1068.504,740.14,Entire home,138,Too High,False,Too High,True
+228.0,145.003,189.268,190.219,Entire rental unit,204,Competitive,False,Competitive,True
+366.0,248.153,245.387,263.476,Entire rental unit,204,Too High,True,Too High,True
+157.0,188.314,186.395,181.197,Entire guesthouse,180,Opportunity to Charge More,True,Opportunity to Charge More,True
+155.5,291.713,263.525,273.068,Unique entire place,255,Opportunity to Charge More,False,Opportunity to Charge More,True
+177.5,174.455,181.774,191.203,Entire guesthouse,150,Too High,True,Opportunity to Charge More,True
+200.0,270.732,286.35,300.99,Entire rental unit,18,Opportunity to Charge More,False,Opportunity to Charge More,True
+144.0,95.719,108.798,103.473,Private room in home,12,Opportunity to Charge More,False,Too High,True
+246.5,269.319,288.252,298.598,Entire guest suite,198,Opportunity to Charge More,False,Opportunity to Charge More,False
+93.79,109.568,110.185,115.085,Private room in home,255,Opportunity to Charge More,True,Opportunity to Charge More,True
+409.68,497.826,433.274,424.419,Entire home,30,Too High,False,Opportunity to Charge More,True
+442.28,688.053,707.628,660.567,Entire home,36,Opportunity to Charge More,False,Opportunity to Charge More,True
+936.0,911.97,960.914,871.492,Entire home,210,Opportunity to Charge More,True,Too High,True
+385.5,454.109,309.704,357.419,Entire townhouse,54,Too High,False,Too High,True
+504.0,499.142,442.111,463.24,Entire townhouse,18,Too High,False,Too High,True
+972.5,828.432,850.763,713.392,Entire home,90,Too High,False,Too High,True
+756.0,619.756,484.846,582.815,Entire home,120,Too High,True,Too High,True
+1110.5,1083.405,1176.826,1019.532,Entire guest suite,6,Too High,False,Too High,False
+224.0,284.227,237.863,294.108,Entire guest suite,96,Opportunity to Charge More,True,Competitive,True
+740.5,765.576,700.694,647.329,Entire home,72,Too High,False,Too High,True
+400.0,458.319,337.684,389.777,Entire home,6,Too High,False,Competitive,True
+780.0,589.483,509.465,545.892,Entire home,10,Too High,False,Too High,True
+218.0,216.753,215.15,213.278,Entire rental unit,255,Competitive,True,Competitive,True
+860.0,663.946,599.405,661.692,Entire home,12,Too High,True,Too High,True
+139.0,184.703,182.093,176.855,Entire guesthouse,168,Opportunity to Charge More,False,Opportunity to Charge More,True
+157.0,176.839,176.069,160.6,Entire home,12,Opportunity to Charge More,False,Competitive,True
+202.67,263.277,171.566,184.865,Private room in home,168,Opportunity to Charge More,False,Too High,True
+203.0,158.345,177.02,182.412,Entire guesthouse,168,Opportunity to Charge More,False,Opportunity to Charge More,True
+277.5,214.724,223.105,240.959,Entire home,216,Too High,False,Opportunity to Charge More,True
+382.0,442.705,440.752,369.456,Entire home,255,Too High,False,Too High,True
+122.5,146.758,158.943,151.58,Entire guest suite,66,Opportunity to Charge More,False,Opportunity to Charge More,True
+277.0,165.832,217.388,301.442,Entire bungalow,120,Opportunity to Charge More,False,Competitive,True
+336.5,335.422,336.181,368.607,Entire home,246,Competitive,True,Opportunity to Charge More,True
+132.0,217.29,180.649,197.218,Private room in home,255,Opportunity to Charge More,False,Opportunity to Charge More,True
+404.85,526.533,436.946,448.947,Entire home,54,Too High,False,Opportunity to Charge More,True
+383.59,454.844,417.267,406.864,Entire home,234,Opportunity to Charge More,False,Opportunity to Charge More,True
+242.5,263.324,291.07,337.049,Entire home,204,Opportunity to Charge More,False,Competitive,True
+325.5,265.542,249.197,236.275,Entire guest suite,96,Too High,True,Too High,True
+198.0,119.866,137.795,133.668,Private room in home,114,Opportunity to Charge More,False,Too High,True
+300.0,351.096,297.431,320.359,Entire rental unit,6,Competitive,False,Opportunity to Charge More,True
+321.73,560.705,559.237,492.937,Entire home,54,Too High,False,Opportunity to Charge More,True
+454.1,404.361,355.496,348.82,Entire home,246,Too High,False,Too High,True
+178.5,292.572,249.951,302.288,Entire home,255,Competitive,False,Opportunity to Charge More,True
+214.0,141.127,213.222,247.781,Entire condo,255,Opportunity to Charge More,False,Opportunity to Charge More,True
+154.0,170.029,199.986,200.939,Entire guesthouse,255,Opportunity to Charge More,False,Opportunity to Charge More,True
+564.0,458.003,406.71,382.826,Entire rental unit,24,Too High,True,Too High,True
+218.0,170.506,185.19,180.38,Entire guest suite,162,Competitive,False,Competitive,True
+311.0,285.794,307.975,336.935,Entire rental unit,150,Too High,False,Too High,True
+399.2,631.94,544.529,539.862,Entire home,6,Too High,False,Opportunity to Charge More,True
+123.67,208.595,164.441,158.039,Private room in condo,12,Opportunity to Charge More,False,Opportunity to Charge More,True
+614.34,597.028,508.608,519.803,Entire rental unit,12,Too High,False,Too High,True
+389.82,419.641,354.476,346.95,Entire home,88,Opportunity to Charge More,True,Competitive,True
+268.0,295.207,279.393,279.288,Entire home,108,Too High,False,Opportunity to Charge More,True
+1044.0,944.833,979.273,919.824,Entire home,30,Too High,True,Too High,True
+267.0,325.171,263.562,237.738,Entire bungalow,108,Too High,False,Opportunity to Charge More,False
+300.0,321.518,293.421,338.556,Entire condo,66,Competitive,False,Opportunity to Charge More,True
+496.0,288.244,275.785,248.808,Entire guest suite,255,Competitive,False,Too High,True
+228.0,193.303,216.075,212.837,Entire home,198,Competitive,False,Opportunity to Charge More,True
+285.4,413.621,370.033,375.43,Entire guesthouse,222,Competitive,False,Competitive,False
+499.0,360.306,363.298,383.912,Entire home,84,Too High,False,Competitive,True
+889.6,617.758,601.831,604.09,Entire home,70,Too High,False,Too High,True
+230.0,175.746,227.049,241.554,Entire rental unit,255,Opportunity to Charge More,False,Opportunity to Charge More,True
+321.67,588.027,475.495,453.139,Entire guest suite,252,Too High,False,Opportunity to Charge More,False
+463.0,318.882,280.413,293.321,Entire home,90,Too High,False,Too High,True
+448.5,493.324,427.74,444.098,Entire home,246,Too High,False,Competitive,True
+350.0,371.876,348.195,372.841,Entire rental unit,132,Too High,False,Opportunity to Charge More,True
+315.5,331.75,225.636,210.384,Private room in home,6,Opportunity to Charge More,False,Too High,True
+210.0,273.369,263.893,278.385,Entire rental unit,36,Opportunity to Charge More,False,Opportunity to Charge More,False
+109.0,159.968,119.377,126.219,Private room in home,18,Opportunity to Charge More,False,Opportunity to Charge More,False
+267.0,236.648,241.955,252.007,Entire home,150,Too High,True,Too High,True
+249.0,266.675,281.927,298.61,Entire guesthouse,255,Opportunity to Charge More,False,Competitive,True
+195.0,178.794,193.452,185.919,Entire guesthouse,162,Competitive,False,Competitive,True
+257.67,201.371,215.929,232.767,Entire guesthouse,54,Competitive,False,Too High,True
+290.0,74.735,122.839,128.013,Unique private room,12,Opportunity to Charge More,False,Too High,True
+540.0,231.456,198.006,224.133,Entire guesthouse,6,Too High,False,Too High,True
+693.0,357.13,316.36,369.492,Entire cottage,66,Too High,False,Competitive,True
+381.0,374.767,407.426,369.939,Entire rental unit,36,Too High,False,Too High,True
+202.0,238.705,207.425,198.769,Tiny home,12,Opportunity to Charge More,False,Competitive,True
+210.22,185.393,213.196,237.67,Entire home,192,Opportunity to Charge More,False,Opportunity to Charge More,True
+286.0,296.511,294.716,307.285,Entire home,252,Competitive,True,Opportunity to Charge More,True
+393.53,449.467,437.973,446.744,Entire home,255,Too High,False,Opportunity to Charge More,True
+250.0,251.687,246.999,251.04,Entire guesthouse,255,Opportunity to Charge More,False,Too High,True
+301.5,410.625,364.433,362.951,Entire home,120,Too High,False,Opportunity to Charge More,True
+468.4,540.764,501.729,483.754,Entire rental unit,126,Too High,False,Opportunity to Charge More,True
+212.0,319.859,275.053,263.894,Entire home,255,Competitive,True,Competitive,True
+660.67,852.394,820.905,661.386,Entire home,36,Too High,False,Too High,True
+924.5,895.504,1190.855,955.423,Entire home,90,Too High,False,Too High,True
+85.0,36.469,88.081,89.192,Private room in home,6,Too High,True,Too High,True
+384.0,551.049,507.865,491.777,Entire home,36,Too High,False,Competitive,True
+600.0,304.343,212.198,233.661,Unique private room,96,Too High,False,Too High,True
+136.0,210.876,177.214,187.418,Private room in home,252,Opportunity to Charge More,False,Opportunity to Charge More,True
+238.0,231.913,245.727,277.278,Entire rental unit,60,Competitive,False,Opportunity to Charge More,False
+424.0,388.245,378.284,390.305,Entire townhouse,6,Too High,False,Competitive,True
+244.0,506.115,394.429,466.889,Entire rental unit,255,Opportunity to Charge More,False,Competitive,True
+402.0,281.058,305.317,326.676,Entire rental unit,162,Too High,True,Too High,True
+155.0,281.636,241.015,244.089,Entire guesthouse,255,Opportunity to Charge More,False,Opportunity to Charge More,True
+710.05,469.905,391.92,469.769,Entire home,40,Too High,False,Too High,True
+444.5,493.535,426.972,371.24,Entire condo,54,Opportunity to Charge More,False,Too High,False
+330.0,266.739,299.716,316.749,Entire townhouse,114,Too High,False,Competitive,True
+167.8,162.123,176.203,180.585,Entire guest suite,180,Opportunity to Charge More,False,Competitive,True
+198.5,317.004,202.117,187.348,Private room in townhouse,210,Competitive,False,Too High,True
+1030.0,955.22,1208.577,856.096,Entire home,255,Too High,False,Too High,True
+164.0,208.502,156.444,133.435,Private room in condo,255,Opportunity to Charge More,False,Opportunity to Charge More,True
+271.5,227.448,233.102,279.474,Entire guesthouse,228,Competitive,False,Competitive,True
+144.6,136.479,184.873,185.178,Entire condo,210,Opportunity to Charge More,True,Opportunity to Charge More,True
+127.5,239.122,181.632,181.115,Private room in home,255,Opportunity to Charge More,False,Opportunity to Charge More,True
+695.0,283.121,305.179,293.677,Entire home,72,Too High,False,Too High,True
+396.0,439.045,443.82,432.286,Entire rental unit,108,Too High,False,Too High,True
+243.33,534.659,432.079,512.33,Unique entire place,114,Opportunity to Charge More,False,Opportunity to Charge More,True
+1513.0,896.849,842.676,791.265,Entire villa,72,Too High,False,Too High,False
+202.33,162.222,177.667,181.882,Entire guest suite,144,Competitive,False,Too High,True
+1084.5,635.371,529.819,572.062,Entire home,12,Too High,False,Too High,True
+304.0,222.547,227.945,205.546,Entire home,150,Opportunity to Charge More,False,Too High,True
+343.0,397.344,382.042,431.106,Entire rental unit,42,Too High,True,Too High,True
+272.0,171.794,196.074,209.064,Entire guesthouse,156,Too High,False,Too High,True
+285.0,265.714,222.983,207.359,Entire guest suite,102,Opportunity to Charge More,False,Too High,True
+190.0,254.054,144.065,150.597,Private room in home,6,Too High,True,Too High,True
+195.0,168.159,191.516,221.632,Entire guesthouse,156,Competitive,False,Opportunity to Charge More,True
+947.5,728.791,726.438,694.539,Entire home,48,Too High,False,Too High,True
+255.25,284.475,267.731,266.879,Entire home,186,Too High,False,Competitive,True
+376.0,528.115,439.854,457.323,Entire home,36,Opportunity to Charge More,False,Opportunity to Charge More,True
+78.1,38.315,101.931,97.365,Private room in home,12,Opportunity to Charge More,False,Competitive,True
+295.5,252.958,256.062,294.589,Entire guesthouse,216,Competitive,True,Too High,True
+128.33,63.351,118.965,130.631,Private room in home,255,Opportunity to Charge More,False,Opportunity to Charge More,True
+287.0,414.736,308.764,340.396,Entire home,192,Competitive,False,Competitive,True
+723.0,470.035,408.971,448.945,Entire home,12,Too High,False,Too High,True
+233.5,181.592,226.161,231.637,Entire guesthouse,174,Too High,False,Too High,True
+164.4,138.483,99.898,100.611,Private room in home,30,Opportunity to Charge More,False,Too High,True
+45.0,58.178,96.549,95.227,Private room in home,12,Opportunity to Charge More,False,Opportunity to Charge More,True
+316.0,352.467,290.784,310.361,Entire home,48,Competitive,True,Opportunity to Charge More,True
+203.15,270.21,225.689,211.941,Entire home,12,Opportunity to Charge More,False,Opportunity to Charge More,True
+418.67,315.638,267.851,295.657,Entire rental unit,222,Too High,False,Competitive,True
+388.0,510.851,451.296,443.624,Entire home,90,Too High,False,Competitive,True
+244.5,308.194,303.951,293.895,Entire home,168,Opportunity to Charge More,True,Opportunity to Charge More,True
+230.0,299.443,258.329,251.17,Entire home,126,Competitive,False,Opportunity to Charge More,True
+235.5,257.966,245.957,246.675,Entire guest suite,174,Opportunity to Charge More,False,Competitive,True
+198.33,189.72,199.05,192.25,Entire guesthouse,252,Competitive,True,Opportunity to Charge More,True
+786.0,901.11,873.131,840.922,Entire home,30,Opportunity to Charge More,True,Too High,True
+294.0,376.202,320.431,308.729,Entire home,174,Too High,False,Opportunity to Charge More,True
+159.5,252.947,210.806,227.709,Entire home,48,Opportunity to Charge More,False,Opportunity to Charge More,True
+395.0,551.716,436.282,404.986,Entire home,198,Too High,False,Opportunity to Charge More,True
+466.0,517.495,451.341,465.442,Entire home,36,Too High,False,Opportunity to Charge More,True
+249.5,334.176,322.716,301.665,Entire home,255,Competitive,False,Opportunity to Charge More,True
+530.0,217.612,205.989,232.68,Room in hotel,6,Too High,False,Too High,True
+363.0,402.559,337.808,307.648,Entire home,150,Too High,False,Competitive,True
+64.0,132.442,103.448,110.202,Private room in home,255,Opportunity to Charge More,False,Opportunity to Charge More,True
+272.0,290.313,270.84,262.756,Entire home,72,Competitive,False,Competitive,True
+235.0,216.339,204.829,205.72,Entire guesthouse,138,Too High,False,Opportunity to Charge More,True
+666.0,444.793,431.396,493.774,Entire home,72,Too High,False,Too High,True
+137.0,306.579,253.912,247.302,Entire guest suite,108,Opportunity to Charge More,False,Opportunity to Charge More,True
+1365.0,1240.627,1887.435,1343.964,Entire home,18,Too High,False,Too High,True
+133.5,157.981,175.859,187.699,Entire rental unit,132,Opportunity to Charge More,False,Opportunity to Charge More,True
+253.0,255.934,287.666,332.522,Entire home,60,Competitive,False,Opportunity to Charge More,True
+363.0,292.822,273.004,284.182,Entire guesthouse,255,Too High,True,Too High,True
+256.0,213.745,222.158,205.523,Entire guesthouse,156,Too High,True,Too High,True
+238.0,207.739,217.421,230.672,Entire rental unit,174,Opportunity to Charge More,False,Opportunity to Charge More,True
+312.0,271.77,268.685,271.958,Entire rental unit,174,Competitive,False,Too High,True
+917.0,765.33,634.828,681.969,Entire townhouse,6,Too High,False,Too High,True
+361.21,526.475,428.846,415.409,Entire home,6,Too High,False,Competitive,True
+748.67,654.554,584.063,621.576,Entire home,150,Too High,True,Too High,True
+351.1,275.577,260.617,283.356,Entire rental unit,162,Too High,False,Opportunity to Charge More,True
+272.33,327.786,299.421,286.027,Entire home,36,Competitive,False,Competitive,True
+230.0,487.931,384.319,445.504,Room in hotel,255,Too High,False,Too High,False
+347.5,289.225,278.494,326.643,Entire guesthouse,54,Competitive,False,Too High,True
+212.0,210.876,192.3,169.834,Private room in rental unit,138,Too High,True,Too High,True
+342.0,389.994,314.105,329.738,Entire home,48,Too High,False,Competitive,True
+337.33,255.112,264.893,291.419,Entire rental unit,252,Too High,True,Too High,True
+254.0,423.3,327.703,327.793,Entire guesthouse,36,Opportunity to Charge More,True,Competitive,True
+400.0,499.935,439.834,473.255,Entire home,234,Too High,False,Competitive,True
+275.5,419.571,333.862,327.409,Entire guest suite,228,Opportunity to Charge More,False,Too High,True
+1012.33,822.95,820.665,732.065,Entire home,42,Opportunity to Charge More,True,Too High,True
+801.0,1007.528,1487.193,1001.052,Entire home,255,Too High,False,Too High,False
+306.1,341.344,280.965,290.18,Entire guesthouse,24,Too High,False,Opportunity to Charge More,True
+457.0,436.631,454.023,404.825,Entire rental unit,102,Competitive,True,Too High,True
+168.67,129.738,161.026,162.658,Entire guesthouse,18,Opportunity to Charge More,False,Opportunity to Charge More,True
+203.33,179.386,195.752,201.815,Entire guesthouse,246,Competitive,True,Opportunity to Charge More,True
+246.25,323.247,319.188,312.897,Entire rental unit,222,Competitive,True,Competitive,True
+357.5,465.554,439.513,451.542,Entire home,255,Competitive,False,Opportunity to Charge More,True
+257.0,334.972,285.053,278.076,Entire guesthouse,255,Opportunity to Charge More,False,Competitive,True
+133.0,64.949,121.137,148.602,Private room in home,180,Too High,True,Opportunity to Charge More,True
+723.5,394.46,343.315,351.757,Entire rental unit,6,Too High,True,Too High,True
+483.0,598.344,519.304,507.045,Entire home,30,Opportunity to Charge More,True,Too High,True
+195.0,209.071,152.218,165.39,Private room in home,42,Opportunity to Charge More,False,Too High,True
+109.0,122.491,124.975,147.451,Private room in home,255,Opportunity to Charge More,True,Competitive,True
+544.0,670.804,671.227,656.77,Entire bungalow,18,Too High,False,Competitive,False
+427.33,463.097,415.372,407.158,Entire home,84,Too High,False,Too High,True
+516.96,435.766,411.387,405.376,Entire rental unit,144,Too High,False,Too High,True
+248.0,168.536,194.913,220.216,Entire guesthouse,198,Too High,True,Competitive,True
+242.0,171.385,187.632,222.923,Entire guesthouse,102,Competitive,False,Too High,True
+607.0,469.352,451.639,413.166,Entire rental unit,78,Too High,True,Too High,True
+368.74,377.822,329.407,313.059,Entire home,54,Competitive,False,Opportunity to Charge More,True
+659.0,808.952,852.816,794.617,Entire home,198,Too High,False,Competitive,True
+235.0,272.884,272.257,282.491,Entire rental unit,42,Opportunity to Charge More,True,Opportunity to Charge More,True
+287.5,335.266,296.584,320.514,Entire home,60,Competitive,False,Opportunity to Charge More,True
+181.5,214.269,222.091,265.662,Entire guesthouse,255,Opportunity to Charge More,False,Opportunity to Charge More,True
+77.5,139.262,100.32,83.306,Private room in home,6,Opportunity to Charge More,False,Opportunity to Charge More,True
+477.5,318.775,297.763,300.712,Entire loft,72,Competitive,False,Too High,True
+440.5,581.074,524.029,498.547,Entire condo,96,Opportunity to Charge More,False,Too High,False
+479.0,362.516,380.866,402.028,Unique entire place,150,Too High,False,Competitive,True
+314.0,238.493,244.786,218.527,Entire home,30,Too High,False,Too High,True
+138.0,196.877,175.975,183.591,Private room in guest suite,144,Opportunity to Charge More,False,Opportunity to Charge More,True
+212.39,212.782,210.381,196.6,Entire home,255,Competitive,False,Competitive,True
+227.5,190.677,172.668,169.111,Unique private room,192,Opportunity to Charge More,False,Too High,True
+317.53,388.83,341.606,354.373,Entire bungalow,216,Competitive,False,Competitive,True
+250.0,263.511,242.575,237.018,Entire guesthouse,255,Competitive,False,Too High,True
+116.0,136.338,164.748,160.434,Entire guesthouse,186,Opportunity to Charge More,False,Opportunity to Charge More,True
+244.6,580.705,364.621,339.587,Entire villa,80,Competitive,False,Competitive,True
+63.0,31.809,80.73,72.963,Private room in home,72,Opportunity to Charge More,True,Opportunity to Charge More,True
+494.75,474.015,402.92,398.774,Entire townhouse,108,Too High,False,Too High,True
+245.0,231.263,237.282,229.238,Entire home,138,Competitive,False,Competitive,True
+263.22,229.691,230.771,216.963,Entire guesthouse,255,Too High,False,Too High,True
+957.5,805.568,863.336,825.952,Entire home,48,Too High,False,Too High,True
+588.46,531.56,555.009,553.393,Entire home,60,Too High,False,Competitive,True
+455.43,332.8,326.106,333.328,Entire rental unit,66,Too High,False,Too High,True
+88.0,119.069,127.937,116.587,Unique private room,24,Opportunity to Charge More,False,Competitive,True
+701.0,638.678,654.749,592.25,Entire home,132,Too High,False,Competitive,True
+166.0,211.541,231.495,229.072,Entire guesthouse,255,Opportunity to Charge More,False,Opportunity to Charge More,True
+433.5,659.476,645.366,559.821,Entire home,216,Opportunity to Charge More,True,Opportunity to Charge More,True
+252.8,191.415,228.979,170.245,Entire home,6,Opportunity to Charge More,False,Too High,True
+400.26,479.153,488.855,463.592,Entire home,222,Competitive,False,Opportunity to Charge More,True
+463.0,686.852,670.176,686.014,Entire home,132,Competitive,False,Opportunity to Charge More,True
+283.5,167.574,194.494,217.232,Entire home,204,Too High,False,Too High,True
+497.0,394.362,305.305,347.71,Entire home,18,Too High,False,Too High,True
+66.0,37.604,105.617,103.063,Private room in rental unit,186,Opportunity to Charge More,False,Opportunity to Charge More,True
+208.0,173.247,199.855,220.095,Entire guesthouse,132,Competitive,False,Opportunity to Charge More,True
+401.33,543.39,475.475,449.365,Entire rental unit,162,Opportunity to Charge More,True,Competitive,True
+336.67,322.992,300.667,274.712,Entire home,255,Competitive,False,Too High,True
+170.0,167.513,147.047,150.504,Private room in home,120,Opportunity to Charge More,False,Competitive,True
+735.5,609.558,535.198,552.281,Entire home,255,Too High,False,Too High,True
+169.5,78.07,143.88,146.972,Entire guesthouse,12,Opportunity to Charge More,False,Competitive,True
+702.5,715.624,824.55,622.909,Entire home,255,Too High,False,Competitive,True
+211.5,186.507,197.341,197.118,Entire guesthouse,174,Opportunity to Charge More,False,Competitive,True
+116.5,131.017,201.518,253.297,Entire rental unit,120,Opportunity to Charge More,False,Opportunity to Charge More,True
+394.0,319.872,313.57,343.672,Entire home,255,Too High,False,Too High,True
+616.67,452.963,366.324,445.414,Entire home,54,Too High,False,Too High,True
+277.0,216.292,232.54,271.216,Entire rental unit,255,Competitive,True,Too High,True
+269.67,295.51,276.883,279.68,Entire guesthouse,78,Competitive,True,Competitive,True
+91.0,45.421,82.994,90.075,Private room in home,8,Opportunity to Charge More,False,Opportunity to Charge More,True
+211.0,287.042,257.99,266.304,Entire guesthouse,126,Too High,True,Opportunity to Charge More,True
+387.52,444.475,385.207,375.696,Entire guesthouse,198,Too High,False,Too High,True
+647.12,785.947,731.25,702.87,Entire home,50,Opportunity to Charge More,True,Opportunity to Charge More,True
+203.0,214.732,223.142,227.998,Entire home,12,Opportunity to Charge More,False,Opportunity to Charge More,True
+104.0,95.442,132.679,141.793,Private room in home,198,Competitive,True,Opportunity to Charge More,True
+470.0,450.248,429.048,449.24,Entire home,100,Competitive,False,Competitive,True
+347.5,339.651,294.792,287.607,Entire guesthouse,30,Opportunity to Charge More,False,Too High,True
+198.0,266.214,259.633,260.076,Entire home,84,Opportunity to Charge More,False,Competitive,True
+307.0,229.017,225.899,236.329,Entire rental unit,12,Too High,True,Too High,True
+311.0,299.129,281.376,305.751,Entire home,66,Too High,False,Competitive,True
+299.5,420.382,308.176,385.437,Entire home,174,Too High,False,Opportunity to Charge More,True
+162.0,201.359,165.947,175.907,Unique private room,210,Opportunity to Charge More,False,Opportunity to Charge More,False
+258.0,221.681,228.606,231.648,Entire guesthouse,132,Competitive,False,Too High,True
+283.74,332.485,389.142,373.596,Entire townhouse,255,Opportunity to Charge More,False,Competitive,True
+485.5,579.54,503.466,568.916,Entire home,12,Too High,False,Competitive,True
+256.0,446.567,354.864,344.748,Entire rental unit,78,Opportunity to Charge More,False,Competitive,True
+310.0,253.403,243.754,255.199,Entire rental unit,108,Too High,True,Too High,True
+1516.67,1191.575,1325.285,1176.124,Entire villa,6,Too High,False,Too High,False
+85.0,117.126,119.562,126.603,Private room in home,255,Opportunity to Charge More,True,Opportunity to Charge More,True
+255.5,323.349,314.931,303.597,Entire home,126,Opportunity to Charge More,True,Opportunity to Charge More,True
+535.79,846.856,883.209,747.147,Entire home,174,Too High,False,Opportunity to Charge More,True
+206.75,156.629,178.952,190.748,Entire rental unit,16,Competitive,True,Opportunity to Charge More,True
+204.75,166.667,200.051,229.286,Entire rental unit,42,Opportunity to Charge More,True,Opportunity to Charge More,True
+173.5,284.857,214.634,199.885,Entire guest suite,42,Opportunity to Charge More,False,Opportunity to Charge More,False
+284.28,471.51,396.058,400.037,Entire rental unit,255,Opportunity to Charge More,False,Too High,True
+1306.0,809.431,838.615,776.976,Entire home,186,Too High,False,Too High,False
+516.79,430.518,375.096,362.353,Entire home,42,Too High,True,Too High,True
+143.0,109.894,123.57,146.417,Private room in home,54,Opportunity to Charge More,False,Too High,True
+271.87,296.743,279.597,258.784,Entire home,255,Competitive,False,Competitive,True
+868.67,558.232,503.483,482.307,Entire home,36,Too High,False,Too High,True
+148.6,-13.269,66.866,72.81,Private room in home,10,Opportunity to Charge More,False,Too High,True
+399.5,425.496,419.554,426.146,Entire townhouse,90,Too High,False,Competitive,True
+477.0,480.272,457.193,502.412,Entire home,24,Too High,False,Opportunity to Charge More,True
+222.0,355.53,294.78,246.616,Entire guesthouse,102,Opportunity to Charge More,True,Opportunity to Charge More,True
+132.0,118.448,114.019,110.47,Private room in home,78,Opportunity to Charge More,False,Too High,True
+297.0,386.442,340.348,307.235,Entire rental unit,144,Too High,False,Too High,True
+553.5,626.948,650.493,572.746,Entire home,180,Too High,False,Competitive,True
+221.66,297.187,257.945,222.891,Entire home,66,Opportunity to Charge More,False,Opportunity to Charge More,True
+116.0,153.813,170.393,148.084,Entire guest suite,108,Opportunity to Charge More,False,Opportunity to Charge More,True
+795.6,625.559,649.426,604.665,Entire home,174,Too High,True,Too High,True
+217.0,229.356,215.332,280.334,Entire condo,130,Competitive,False,Opportunity to Charge More,True
+67.33,111.359,99.773,102.619,Private room in home,18,Opportunity to Charge More,True,Opportunity to Charge More,True
+599.5,557.074,540.363,574.51,Entire home,246,Too High,True,Too High,True
+208.11,294.386,271.043,290.873,Entire guest suite,255,Opportunity to Charge More,False,Competitive,True
+550.5,430.952,401.392,403.347,Entire home,255,Too High,True,Competitive,True
+242.0,226.431,235.967,229.785,Entire home,255,Competitive,False,Too High,True
+218.76,181.121,159.178,155.973,Private room in home,255,Opportunity to Charge More,False,Too High,True
+909.33,490.443,433.777,508.313,Entire home,12,Too High,False,Too High,True
+83.0,146.971,119.739,121.128,Private room in condo,96,Opportunity to Charge More,False,Opportunity to Charge More,True
+139.0,68.191,117.262,127.066,Private room in home,132,Opportunity to Charge More,False,Opportunity to Charge More,True
+484.5,594.759,490.791,531.602,Entire home,78,Too High,False,Competitive,True
+459.2,422.491,431.84,461.214,Entire home,36,Too High,False,Too High,True
+236.67,266.919,282.545,249.403,Entire home,108,Opportunity to Charge More,False,Opportunity to Charge More,True
+75.0,107.543,106.077,102.632,Private room in home,48,Too High,True,Competitive,True
+271.5,361.769,359.497,362.602,Entire townhouse,255,Competitive,False,Opportunity to Charge More,True
+216.0,306.182,284.919,266.186,Entire guesthouse,192,Competitive,False,Opportunity to Charge More,True
+336.5,470.491,431.116,399.872,Entire home,255,Opportunity to Charge More,True,Opportunity to Charge More,True
+330.0,449.636,405.924,400.357,Entire home,60,Too High,False,Opportunity to Charge More,True
+416.5,412.923,393.205,432.779,Entire home,12,Too High,False,Competitive,True
+345.5,470.539,383.614,422.383,Unique entire place,252,Competitive,False,Too High,True
+269.0,361.034,336.84,324.367,Entire home,132,Too High,True,Competitive,True
+190.0,198.802,155.903,143.48,Private room in home,48,Opportunity to Charge More,False,Too High,True
+202.67,238.77,232.434,219.178,Entire guesthouse,186,Opportunity to Charge More,False,Opportunity to Charge More,True
+772.0,704.136,470.089,621.108,Entire villa,90,Too High,False,Too High,True
+646.0,538.674,415.849,469.088,Entire home,54,Too High,False,Too High,True
+1041.67,993.642,1008.621,885.456,Entire home,12,Too High,False,Too High,True
+431.5,545.927,520.448,586.28,Entire home,126,Too High,False,Opportunity to Charge More,True
+115.5,139.279,131.411,145.245,Private room in home,255,Opportunity to Charge More,True,Opportunity to Charge More,True
+325.88,418.435,381.047,394.864,Entire home,108,Too High,False,Opportunity to Charge More,True
+399.41,455.568,429.645,421.28,Entire townhouse,216,Too High,False,Competitive,True
+390.0,471.265,426.868,468.734,Entire bungalow,102,Opportunity to Charge More,False,Too High,True
+91.0,37.68,92.198,94.616,Private room in townhouse,6,Opportunity to Charge More,False,Too High,True
+314.0,335.359,290.524,295.1,Entire home,84,Too High,False,Too High,True
+798.82,754.558,757.728,639.095,Entire home,216,Too High,False,Too High,True
+855.0,940.809,1048.773,886.706,Entire home,6,Too High,False,Too High,True
+493.33,727.426,643.818,649.722,Entire home,12,Opportunity to Charge More,True,Too High,True
+83.0,70.751,86.634,103.358,Private room in home,36,Opportunity to Charge More,False,Competitive,True
+146.3,137.057,175.331,215.534,Entire guest suite,255,Opportunity to Charge More,False,Opportunity to Charge More,True
+506.11,654.107,583.862,599.004,Entire home,120,Too High,False,Too High,True
+255.0,363.177,364.65,346.843,Entire home,72,Opportunity to Charge More,True,Opportunity to Charge More,True
+411.0,673.828,615.612,638.257,Entire home,96,Competitive,False,Opportunity to Charge More,True
+255.0,472.922,356.155,315.523,Entire guesthouse,102,Opportunity to Charge More,False,Competitive,True
+515.0,613.478,644.357,578.831,Entire home,42,Competitive,False,Competitive,True
+215.0,204.867,207.008,196.662,Entire guesthouse,255,Too High,False,Too High,True
+242.5,170.735,216.139,225.296,Entire guesthouse,255,Opportunity to Charge More,False,Too High,True
+95.67,116.104,160.736,156.197,Entire guest suite,78,Opportunity to Charge More,False,Opportunity to Charge More,True
+180.0,168.181,188.98,200.99,Entire guesthouse,255,Opportunity to Charge More,False,Competitive,True
+387.5,370.734,297.403,295.11,Entire condo,8,Too High,False,Competitive,True
+370.38,303.841,326.659,348.081,Entire bungalow,192,Too High,False,Competitive,True
+348.07,436.765,351.611,313.626,Entire condo,72,Opportunity to Charge More,False,Competitive,True
+248.5,379.262,309.482,335.8,Entire townhouse,126,Competitive,False,Opportunity to Charge More,True
+229.0,339.049,294.792,255.579,Entire rental unit,168,Too High,True,Competitive,True
+644.0,686.637,638.635,613.271,Entire rental unit,255,Too High,True,Too High,False
+401.1,617.555,468.944,528.016,Entire home,12,Opportunity to Charge More,True,Competitive,True
+198.0,268.462,236.423,245.296,Entire guest suite,96,Opportunity to Charge More,False,Opportunity to Charge More,True
+156.0,92.923,104.755,118.498,Private room in home,42,Opportunity to Charge More,False,Too High,True
+117.86,14.125,111.268,138.228,Entire condo,168,Opportunity to Charge More,False,Opportunity to Charge More,True
+653.0,427.607,380.026,421.896,Entire home,78,Too High,False,Too High,True
+211.65,294.351,278.705,313.076,Entire rental unit,255,Opportunity to Charge More,True,Opportunity to Charge More,True
+266.37,396.1,375.657,353.545,Entire rental unit,255,Competitive,True,Competitive,True
+136.0,196.992,194.709,191.739,Entire guest suite,126,Opportunity to Charge More,False,Opportunity to Charge More,True
+234.0,280.806,298.65,316.579,Entire rental unit,42,Opportunity to Charge More,False,Competitive,True
+719.86,796.895,707.86,713.383,Entire home,14,Too High,False,Too High,True
+156.0,203.577,216.631,221.131,Entire guesthouse,255,Opportunity to Charge More,False,Opportunity to Charge More,True
+121.0,114.14,129.734,143.853,Private room in home,234,Opportunity to Charge More,True,Competitive,True
+198.0,234.847,201.153,176.307,Entire guest suite,210,Opportunity to Charge More,False,Competitive,True
+227.33,192.781,202.064,203.49,Entire bungalow,24,Too High,False,Opportunity to Charge More,False
+209.0,88.057,160.848,151.317,Entire guest suite,174,Opportunity to Charge More,False,Too High,True
+136.0,205.292,182.891,173.058,Room in hotel,162,Opportunity to Charge More,False,Too High,True
+265.0,259.758,277.383,316.703,Entire rental unit,60,Competitive,True,Competitive,True
+526.5,471.178,462.397,476.464,Entire home,126,Competitive,True,Too High,True
+150.97,161.873,187.709,192.191,Entire guesthouse,50,Opportunity to Charge More,False,Opportunity to Charge More,True
+432.4,430.351,427.716,400.652,Entire townhouse,66,Too High,False,Opportunity to Charge More,False
+144.77,47.655,123.145,133.32,Entire guest suite,255,Opportunity to Charge More,False,Opportunity to Charge More,True
+318.0,297.829,281.549,308.588,Entire rental unit,126,Too High,False,Too High,True
+436.84,625.636,656.567,539.855,Entire home,174,Opportunity to Charge More,False,Opportunity to Charge More,True
+106.0,45.199,83.496,89.272,Private room in home,72,Opportunity to Charge More,False,Competitive,True
+350.5,356.943,378.929,365.057,Entire townhouse,240,Opportunity to Charge More,False,Too High,True
+935.77,690.377,715.706,684.071,Entire home,120,Too High,True,Too High,True
+148.43,462.773,338.141,333.807,Entire rental unit,112,Opportunity to Charge More,False,Opportunity to Charge More,True
+330.0,451.979,408.212,399.181,Entire home,30,Too High,False,Opportunity to Charge More,True
+1481.0,1340.557,1921.158,1391.922,Entire villa,246,Too High,False,Too High,False
+573.0,552.051,553.199,510.281,Entire home,90,Too High,False,Opportunity to Charge More,True
+359.55,348.721,326.257,351.443,Entire home,66,Too High,False,Opportunity to Charge More,True
+113.0,292.992,176.717,177.66,Private room in home,66,Opportunity to Charge More,False,Opportunity to Charge More,True
+1502.5,622.18,606.448,661.647,Entire home,24,Too High,True,Too High,True
+189.0,225.274,225.323,250.445,Entire guesthouse,210,Opportunity to Charge More,False,Opportunity to Charge More,True
+95.0,212.787,128.719,144.198,Private room in home,18,Opportunity to Charge More,True,Opportunity to Charge More,True
+436.4,493.357,419.759,436.164,Entire home,90,Too High,False,Too High,True
+224.0,280.489,234.963,234.49,Entire guesthouse,150,Too High,False,Opportunity to Charge More,False
+195.0,194.207,170.286,182.089,Private room in home,255,Too High,True,Too High,True
+611.0,518.763,454.177,437.739,Entire home,48,Too High,False,Too High,True
+554.67,539.917,486.442,468.752,Entire home,162,Too High,True,Too High,True
+133.0,180.246,189.129,183.995,Entire guesthouse,255,Opportunity to Charge More,False,Opportunity to Charge More,True
+355.0,395.623,362.165,309.11,Entire rental unit,240,Too High,True,Too High,True
+163.74,239.104,239.262,216.391,Entire home,48,Opportunity to Charge More,True,Opportunity to Charge More,True
+1146.0,883.83,911.512,810.714,Entire home,90,Competitive,True,Too High,True
+263.86,408.821,323.325,380.081,Unique entire place,42,Competitive,False,Opportunity to Charge More,False
+281.0,204.938,162.444,133.697,Camper/RV,72,Competitive,False,Too High,True
+352.35,484.739,462.1,489.969,Entire home,60,Opportunity to Charge More,True,Opportunity to Charge More,True
+408.0,500.755,469.218,473.704,Entire home,114,Too High,False,Competitive,True
+331.0,194.616,232.485,233.086,Unique entire place,255,Too High,False,Too High,True
+721.33,787.929,804.745,691.795,Entire home,156,Too High,False,Too High,True
+590.0,640.714,565.034,560.771,Entire home,36,Opportunity to Charge More,True,Too High,True
+226.5,269.221,235.294,299.416,Entire rental unit,162,Opportunity to Charge More,False,Opportunity to Charge More,True
+237.5,214.371,197.946,212.44,Entire guesthouse,36,Too High,False,Competitive,True
+187.41,309.251,219.814,260.08,Unique private room,255,Opportunity to Charge More,False,Too High,True
+465.0,376.8,349.413,339.617,Entire home,6,Competitive,False,Competitive,True
+239.28,341.189,334.543,354.891,Entire home,255,Opportunity to Charge More,False,Opportunity to Charge More,True
+152.53,82.711,128.024,165.346,Private room in home,255,Opportunity to Charge More,False,Too High,True
+207.0,340.115,320.122,316.238,Unique entire place,30,Opportunity to Charge More,False,Opportunity to Charge More,True
+969.5,645.548,540.086,518.183,Entire home,60,Too High,False,Too High,True
+201.5,158.666,189.685,199.813,Entire rental unit,60,Too High,True,Opportunity to Charge More,True
+380.26,396.606,325.963,341.291,Entire home,255,Opportunity to Charge More,False,Too High,True
+355.33,264.059,266.111,267.789,Entire rental unit,222,Too High,True,Too High,True
+288.5,184.801,210.178,243.433,Entire guesthouse,198,Too High,False,Too High,True
+272.5,235.875,256.036,281.525,Entire rental unit,192,Competitive,False,Opportunity to Charge More,True
+343.0,420.332,412.711,394.872,Entire rental unit,255,Opportunity to Charge More,False,Competitive,True
+209.0,307.593,268.317,245.837,Entire guesthouse,255,Opportunity to Charge More,True,Opportunity to Charge More,True
+406.0,337.842,366.377,406.145,Entire home,192,Competitive,False,Too High,True
+189.5,305.664,270.462,315.054,Entire condo,90,Opportunity to Charge More,True,Opportunity to Charge More,True
+279.0,396.908,296.954,289.51,Entire home,6,Too High,False,Opportunity to Charge More,True
+384.0,280.799,265.187,277.721,Entire guesthouse,30,Competitive,False,Too High,True
+224.0,167.664,198.416,237.327,Entire guest suite,186,Opportunity to Charge More,False,Competitive,True
+128.5,90.82,133.03,159.158,Entire guesthouse,186,Opportunity to Charge More,False,Opportunity to Charge More,True
+287.0,322.774,328.39,339.553,Entire rental unit,255,Competitive,True,Competitive,True
+178.0,235.457,205.778,199.489,Entire guesthouse,255,Opportunity to Charge More,False,Competitive,True
+332.5,317.297,334.774,341.68,Entire home,108,Too High,False,Opportunity to Charge More,True
+269.5,269.635,279.287,309.916,Entire rental unit,60,Opportunity to Charge More,False,Opportunity to Charge More,True
+427.0,677.854,637.875,594.971,Entire home,150,Opportunity to Charge More,True,Opportunity to Charge More,True
+973.5,770.323,891.693,749.304,Entire home,36,Too High,False,Too High,True
+476.0,287.873,261.141,256.659,Entire home,20,Too High,False,Competitive,True
+971.73,968.764,1129.674,833.983,Entire home,84,Too High,False,Too High,True
+264.67,311.818,305.945,311.364,Entire cottage,255,Opportunity to Charge More,False,Competitive,True
+185.0,229.445,261.6,268.756,Entire rental unit,255,Opportunity to Charge More,False,Opportunity to Charge More,True
+141.0,242.993,237.214,231.612,Entire home,255,Opportunity to Charge More,False,Opportunity to Charge More,True
+1646.5,855.251,1136.269,847.938,Entire home,54,Too High,False,Too High,True
+1027.0,800.74,912.782,767.068,Entire home,102,Too High,False,Too High,True
+231.0,233.749,255.94,247.462,Entire home,174,Competitive,False,Too High,True
+270.5,226.586,227.232,248.592,Entire home,228,Too High,False,Opportunity to Charge More,True
+230.5,391.745,330.457,343.672,Entire home,168,Too High,False,Opportunity to Charge More,True
+338.0,242.333,223.931,231.825,Entire guesthouse,6,Too High,False,Too High,True
+200.5,205.311,223.319,208.406,Entire home,255,Opportunity to Charge More,False,Opportunity to Charge More,True
+801.5,453.185,387.195,445.461,Entire townhouse,24,Too High,False,Too High,True
+175.5,93.582,107.234,109.22,Private room in home,24,Competitive,False,Too High,True
+151.0,94.39,127.08,141.468,Private room in home,66,Opportunity to Charge More,False,Opportunity to Charge More,True
+420.4,526.926,458.705,471.35,Entire home,90,Opportunity to Charge More,True,Opportunity to Charge More,True
+110.5,180.584,178.558,150.678,Entire home,216,Opportunity to Charge More,False,Opportunity to Charge More,True
+257.5,222.444,194.986,180.903,Private room in home,12,Opportunity to Charge More,False,Too High,True
+249.0,245.186,236.119,224.589,Entire guesthouse,186,Opportunity to Charge More,False,Too High,True
+622.45,360.722,335.516,368.003,Entire home,174,Too High,False,Too High,True
+118.0,136.099,130.553,136.104,Private room in home,255,Too High,True,Opportunity to Charge More,True
+252.5,286.361,222.068,265.039,Unique private room,32,Opportunity to Charge More,False,Too High,True
+240.68,255.927,194.383,201.649,Private room in home,72,Too High,True,Too High,True
+289.2,237.796,258.734,248.073,Entire home,255,Competitive,False,Competitive,True
+141.0,104.844,126.912,136.991,Private room in home,114,Competitive,True,Too High,True
+148.5,163.427,181.052,169.808,Entire guesthouse,210,Opportunity to Charge More,False,Opportunity to Charge More,True
+138.98,223.606,234.917,285.895,Entire home,228,Opportunity to Charge More,False,Opportunity to Charge More,True
+941.0,472.511,406.355,434.552,Entire home,18,Too High,False,Too High,True
+259.0,259.684,265.609,246.032,Entire rental unit,110,Competitive,True,Competitive,True
+225.0,320.726,283.491,308.831,Entire loft,96,Opportunity to Charge More,False,Too High,True
+224.0,287.073,237.812,239.14,Entire guest suite,255,Too High,False,Competitive,True
+442.0,482.301,424.03,478.629,Entire home,255,Too High,False,Opportunity to Charge More,True
+106.0,59.895,82.488,80.947,Private room in home,174,Competitive,True,Opportunity to Charge More,True
+450.0,701.444,696.692,732.188,Entire home,24,Too High,False,Opportunity to Charge More,True
+209.0,243.987,234.997,242.88,Entire guesthouse,255,Opportunity to Charge More,True,Opportunity to Charge More,True
+98.0,215.369,152.186,149.842,Private room in home,60,Opportunity to Charge More,False,Opportunity to Charge More,True
+269.0,186.2,200.634,228.8,Entire rental unit,255,Too High,False,Opportunity to Charge More,True
+339.0,280.614,267.69,266.113,Room in hotel,42,Opportunity to Charge More,True,Too High,True
+373.0,222.556,219.514,228.808,Entire home,114,Too High,False,Too High,True
+1001.0,918.072,963.977,890.487,Entire home,138,Too High,False,Too High,True
+368.0,250.212,261.042,277.79,Entire guesthouse,24,Too High,False,Too High,True
+330.82,402.281,348.394,383.7,Entire home,126,Too High,False,Opportunity to Charge More,True
+125.0,88.275,105.793,110.618,Private room in home,90,Opportunity to Charge More,False,Opportunity to Charge More,True
+193.0,280.511,257.591,261.241,Entire home,255,Opportunity to Charge More,False,Opportunity to Charge More,True
+188.5,155.485,150.784,164.148,Private room in home,252,Opportunity to Charge More,False,Too High,True
+340.0,420.035,399.705,371.858,Entire guesthouse,84,Too High,False,Competitive,True
+733.0,560.635,487.92,486.931,Entire home,255,Too High,False,Too High,True
+529.5,842.793,537.467,534.526,Entire guesthouse,36,Opportunity to Charge More,False,Too High,True
+315.63,404.465,350.71,409.525,Entire home,132,Too High,False,Competitive,True
+192.33,225.466,239.726,220.293,Entire home,30,Opportunity to Charge More,True,Competitive,True
+250.67,249.878,246.89,227.783,Entire home,198,Competitive,False,Competitive,True
+513.53,544.076,529.064,462.07,Entire home,30,Opportunity to Charge More,True,Competitive,True
+355.5,319.728,235.329,190.013,Unique entire place,6,Too High,False,Too High,True
+194.29,303.52,301.547,309.844,Entire rental unit,186,Opportunity to Charge More,False,Opportunity to Charge More,True
+1067.4,645.679,661.002,598.867,Entire home,48,Too High,False,Too High,True
+252.5,157.484,204.204,221.429,Entire townhouse,36,Too High,False,Opportunity to Charge More,True
+102.0,101.144,116.391,94.477,Camper/RV,18,Opportunity to Charge More,False,Opportunity to Charge More,False
+624.0,595.994,601.283,560.824,Entire home,246,Too High,False,Too High,True
+67.7,106.009,130.076,114.224,Entire bungalow,20,Opportunity to Charge More,False,Opportunity to Charge More,True
+462.33,608.742,522.288,501.418,Entire home,168,Too High,False,Opportunity to Charge More,True
+327.0,386.534,344.912,346.731,Entire home,6,Opportunity to Charge More,False,Opportunity to Charge More,True
+145.14,300.398,305.371,327.137,Entire home,6,Opportunity to Charge More,True,Opportunity to Charge More,True
+300.0,435.644,429.556,386.205,Entire rental unit,255,Competitive,False,Opportunity to Charge More,True
+104.0,59.287,133.461,122.463,Entire guest suite,255,Opportunity to Charge More,False,Opportunity to Charge More,False
+302.0,285.332,291.068,330.066,Entire rental unit,255,Opportunity to Charge More,False,Opportunity to Charge More,True
+69.0,114.715,129.522,131.871,Private room in home,255,Opportunity to Charge More,True,Opportunity to Charge More,True
+442.4,353.265,331.467,340.93,Entire home,144,Too High,True,Too High,True
+190.33,169.538,185.463,204.926,Entire guesthouse,66,Competitive,False,Opportunity to Charge More,True
+177.0,235.612,225.107,202.143,Entire home,42,Opportunity to Charge More,False,Competitive,True
+615.33,767.797,715.462,696.987,Entire home,6,Opportunity to Charge More,True,Too High,True
+210.0,262.666,234.021,227.376,Entire home,126,Opportunity to Charge More,False,Opportunity to Charge More,True
+452.33,461.725,402.049,465.112,Entire home,18,Competitive,False,Too High,True
+306.0,392.877,387.521,376.916,Entire home,240,Competitive,False,Opportunity to Charge More,True
+946.0,570.121,570.337,485.973,Entire home,255,Too High,True,Too High,True
+505.0,412.418,341.009,332.469,Entire guesthouse,54,Too High,True,Too High,True
+430.4,530.795,472.26,462.898,Entire home,255,Competitive,False,Opportunity to Charge More,True
+282.5,147.873,219.406,241.704,Entire townhouse,108,Competitive,False,Opportunity to Charge More,False
+1255.0,940.168,1017.705,848.595,Entire home,168,Too High,False,Too High,True
+279.0,358.384,305.219,273.43,Entire guesthouse,255,Opportunity to Charge More,False,Competitive,True
+276.5,433.542,428.229,419.833,Entire home,204,Opportunity to Charge More,True,Opportunity to Charge More,True
+165.4,148.597,161.855,182.109,Entire guesthouse,80,Competitive,False,Opportunity to Charge More,True
+301.5,338.628,264.129,248.419,Entire home,48,Too High,False,Too High,True
+314.6,348.328,350.128,315.284,Entire rental unit,12,Competitive,True,Too High,True
+573.65,697.286,622.851,593.551,Entire home,255,Too High,True,Too High,True
+154.5,269.75,218.636,207.053,Entire guest suite,96,Opportunity to Charge More,False,Competitive,True
+225.0,265.187,239.716,282.409,Entire guest suite,6,Opportunity to Charge More,False,Competitive,True
+352.25,475.807,446.41,482.7,Entire bungalow,144,Opportunity to Charge More,False,Opportunity to Charge More,True
+300.0,211.202,228.288,235.83,Entire guesthouse,12,Too High,True,Too High,True
+265.5,161.685,196.961,219.052,Entire rental unit,60,Too High,True,Competitive,True
+372.6,488.958,396.116,444.642,Entire home,104,Competitive,False,Opportunity to Charge More,True
+235.08,355.171,307.586,321.511,Entire home,228,Opportunity to Charge More,False,Opportunity to Charge More,True
+465.25,512.687,449.269,478.404,Entire home,72,Too High,False,Opportunity to Charge More,True
+146.5,308.771,241.522,194.959,Entire guesthouse,84,Opportunity to Charge More,False,Opportunity to Charge More,True
+287.76,409.843,358.281,303.32,Entire guesthouse,255,Opportunity to Charge More,False,Too High,True
+140.0,141.396,160.218,180.854,Entire guesthouse,198,Opportunity to Charge More,False,Opportunity to Charge More,True
+325.26,222.021,227.824,211.894,Entire rental unit,204,Too High,False,Too High,True
+594.0,474.833,426.987,459.576,Entire home,138,Too High,False,Too High,True
+291.0,256.136,259.279,232.342,Entire rental unit,48,Competitive,False,Competitive,True
+292.5,404.385,285.238,259.597,Entire guest suite,36,Opportunity to Charge More,False,Too High,True
+1048.33,933.15,974.429,853.022,Entire home,66,Too High,False,Too High,True
+576.0,549.332,524.601,527.017,Entire home,78,Too High,False,Too High,True
+152.0,107.43,160.195,164.47,Entire home,255,Opportunity to Charge More,False,Opportunity to Charge More,True
+1215.0,958.542,1303.254,914.129,Entire home,96,Too High,False,Too High,True
+1304.0,1139.338,1399.48,1273.173,Entire home,60,Too High,False,Too High,True
+137.5,324.218,237.385,269.425,Unique private room,210,Opportunity to Charge More,False,Opportunity to Charge More,True
+439.5,541.376,491.036,476.529,Entire home,48,Competitive,True,Competitive,True
+223.33,243.259,239.698,247.034,Entire guest suite,60,Opportunity to Charge More,False,Competitive,True
+253.0,372.763,313.104,312.577,Entire home,66,Opportunity to Charge More,True,Opportunity to Charge More,True
+297.42,313.866,338.364,337.761,Entire home,255,Too High,False,Opportunity to Charge More,True
+156.5,146.149,175.963,184.342,Entire guesthouse,255,Opportunity to Charge More,True,Opportunity to Charge More,True
+406.5,559.782,489.559,511.17,Entire home,102,Competitive,False,Competitive,True
+337.0,282.088,270.726,255.914,Entire guesthouse,126,Too High,False,Too High,True
+222.5,321.542,254.838,236.181,Tiny home,150,Competitive,True,Opportunity to Charge More,True
+258.5,264.069,245.638,247.658,Entire home,96,Too High,False,Opportunity to Charge More,True
+112.0,21.251,121.716,110.611,Entire guest suite,42,Opportunity to Charge More,False,Opportunity to Charge More,False
+252.75,203.738,172.565,169.997,Private room in home,96,Too High,True,Too High,True
+704.76,882.896,928.733,877.402,Entire home,162,Competitive,False,Too High,True
+706.52,480.638,479.052,443.387,Entire townhouse,42,Too High,False,Too High,True
+142.5,91.24,131.222,123.905,Entire guest suite,84,Opportunity to Charge More,False,Opportunity to Charge More,True
+264.5,197.423,209.284,249.498,Entire rental unit,114,Opportunity to Charge More,False,Competitive,True
+502.5,737.276,735.499,707.839,Entire home,180,Competitive,False,Competitive,True
+311.14,531.254,436.939,464.706,Entire home,182,Opportunity to Charge More,False,Opportunity to Charge More,True
+112.5,268.03,176.0,182.99,Private room in rental unit,255,Opportunity to Charge More,False,Opportunity to Charge More,True
+148.0,70.51,128.225,133.882,Room in hotel,24,Opportunity to Charge More,False,Too High,True
+318.0,311.543,302.303,307.163,Entire rental unit,108,Too High,True,Too High,True
+122.0,83.662,141.579,128.536,Entire guest suite,186,Opportunity to Charge More,False,Opportunity to Charge More,True
+363.21,309.923,320.243,317.096,Entire home,78,Too High,False,Opportunity to Charge More,True
+542.33,422.695,416.107,440.448,Entire home,255,Opportunity to Charge More,True,Too High,True
+306.0,143.302,167.885,158.434,Entire home,222,Too High,False,Too High,True
+435.0,539.752,457.611,463.012,Entire rental unit,18,Too High,False,Too High,True
+314.0,369.247,351.743,282.499,Entire guesthouse,120,Opportunity to Charge More,False,Too High,True
+165.0,271.015,202.106,197.876,Private room in home,255,Opportunity to Charge More,False,Competitive,True
+1146.0,780.491,796.595,772.065,Entire home,210,Too High,False,Too High,True
+185.0,103.015,137.48,136.918,Entire guest suite,168,Competitive,False,Too High,True
+391.5,267.811,295.814,321.758,Entire condo,174,Too High,False,Competitive,True
+521.0,427.214,422.837,392.551,Entire home,36,Too High,False,Opportunity to Charge More,True
+97.0,118.526,122.151,129.897,Private room in home,42,Opportunity to Charge More,False,Opportunity to Charge More,True
+1002.0,927.887,1068.604,892.605,Entire home,36,Too High,False,Too High,True
+285.5,368.347,301.253,282.402,Entire guest suite,32,Opportunity to Charge More,False,Competitive,False
+985.0,775.815,762.58,651.819,Entire home,114,Too High,False,Too High,True
+465.0,470.663,409.295,436.803,Entire townhouse,72,Too High,False,Opportunity to Charge More,False
+392.0,541.7,537.682,466.414,Entire home,108,Opportunity to Charge More,True,Opportunity to Charge More,True
+199.0,236.843,226.324,243.429,Entire guesthouse,255,Opportunity to Charge More,False,Opportunity to Charge More,True
+116.9,140.248,166.726,176.704,Entire rental unit,66,Opportunity to Charge More,False,Opportunity to Charge More,True
+184.0,427.728,293.072,314.793,Entire home,12,Competitive,False,Opportunity to Charge More,True
+488.0,503.986,416.193,533.522,Entire home,24,Too High,False,Competitive,True
+231.33,315.364,294.92,294.855,Entire rental unit,156,Competitive,True,Competitive,True
+241.67,192.645,219.057,272.954,Entire rental unit,186,Opportunity to Charge More,False,Competitive,True
+346.0,193.755,178.123,176.418,Unique private room,186,Too High,False,Too High,True
+121.8,80.338,139.005,134.697,Entire guesthouse,84,Opportunity to Charge More,False,Opportunity to Charge More,True
+702.82,315.741,318.639,343.672,Entire guesthouse,12,Too High,False,Too High,True
+1174.0,1325.084,2003.801,1320.897,Entire villa,255,Too High,False,Too High,True
+100.0,98.076,141.132,141.678,Room in hotel,6,Opportunity to Charge More,False,Too High,True
+255.0,377.44,341.731,332.897,Entire home,72,Opportunity to Charge More,False,Opportunity to Charge More,True
+195.0,156.533,196.877,238.571,Entire guesthouse,36,Competitive,False,Competitive,True
+174.0,112.5,163.82,169.362,Entire guest suite,255,Opportunity to Charge More,False,Opportunity to Charge More,True
+438.0,374.934,305.967,308.412,Entire guesthouse,144,Too High,False,Too High,True
+258.0,228.098,242.376,279.023,Entire home,40,Too High,False,Too High,True
+757.0,730.766,650.902,660.546,Entire home,78,Too High,False,Too High,True
+300.0,409.083,377.25,369.473,Entire home,174,Too High,False,Opportunity to Charge More,True
+177.67,211.476,230.29,223.061,Entire cottage,255,Opportunity to Charge More,False,Opportunity to Charge More,True
+514.01,371.996,332.045,318.534,Entire rental unit,114,Too High,True,Too High,True
+389.8,429.609,363.627,350.602,Entire home,132,Too High,False,Too High,True
+986.5,827.849,906.532,786.304,Entire home,36,Too High,True,Too High,True
+158.0,224.521,222.829,228.669,Entire guest suite,204,Opportunity to Charge More,False,Opportunity to Charge More,True
+148.0,203.531,206.561,188.012,Entire home,30,Opportunity to Charge More,False,Opportunity to Charge More,True
+67.0,78.365,83.798,89.444,Private room in home,132,Opportunity to Charge More,False,Opportunity to Charge More,True
+117.33,83.037,151.236,148.684,Entire guesthouse,132,Opportunity to Charge More,False,Opportunity to Charge More,True
+655.0,434.553,333.034,308.365,Entire home,6,Too High,False,Too High,True
+286.0,324.015,255.263,267.912,Entire rental unit,16,Too High,True,Too High,True
+1552.67,955.515,1065.898,958.772,Entire home,255,Too High,False,Too High,True
+308.33,265.247,285.401,297.702,Entire cottage,150,Competitive,False,Opportunity to Charge More,True
+298.0,156.496,218.751,281.588,Entire condo,60,Competitive,True,Competitive,True
+582.45,563.7,564.795,513.129,Entire home,204,Too High,False,Competitive,True
+50.0,294.02,246.481,232.579,Room in hotel,18,Opportunity to Charge More,False,Opportunity to Charge More,True
+95.0,138.178,129.553,134.42,Private room in home,24,Opportunity to Charge More,True,Opportunity to Charge More,True
+279.0,311.812,274.555,300.616,Entire home,186,Too High,False,Competitive,True
+360.0,352.768,287.646,274.753,Entire guest suite,255,Too High,True,Too High,True
+337.0,234.416,249.816,271.829,Entire guesthouse,255,Too High,False,Too High,True
+302.5,489.442,440.576,419.472,Entire townhouse,56,Too High,False,Opportunity to Charge More,True
+133.0,367.733,238.158,245.612,Private room in guest suite,198,Opportunity to Charge More,False,Opportunity to Charge More,True
+199.5,151.928,154.199,183.82,Private room in home,255,Opportunity to Charge More,False,Too High,True
+176.0,233.072,242.016,261.315,Entire guest suite,255,Opportunity to Charge More,False,Opportunity to Charge More,True
+251.5,300.008,285.431,286.015,Entire home,255,Opportunity to Charge More,True,Opportunity to Charge More,True
+419.0,389.778,380.76,389.855,Entire home,234,Too High,False,Opportunity to Charge More,True
+515.16,483.786,448.713,493.779,Entire home,108,Opportunity to Charge More,True,Too High,True
+125.4,233.02,223.315,235.602,Entire guesthouse,100,Opportunity to Charge More,False,Opportunity to Charge More,True
+602.0,518.769,507.115,460.555,Entire home,90,Too High,True,Too High,True
+327.5,456.499,417.204,428.114,Entire home,12,Opportunity to Charge More,False,Opportunity to Charge More,True
+409.0,461.955,434.39,415.037,Entire rental unit,18,Competitive,True,Too High,True
+185.5,218.379,206.638,202.528,Entire rental unit,255,Competitive,False,Opportunity to Charge More,True
+215.49,264.101,301.369,286.841,Entire home,132,Opportunity to Charge More,False,Opportunity to Charge More,True
+264.0,341.009,347.477,371.681,Entire home,255,Opportunity to Charge More,False,Competitive,True
+109.0,190.26,137.671,181.975,Private room in home,66,Opportunity to Charge More,False,Opportunity to Charge More,True
+137.5,193.141,183.023,173.255,Entire guesthouse,156,Competitive,True,Opportunity to Charge More,True
+934.0,806.288,839.149,820.474,Unique entire place,6,Too High,False,Too High,False
+303.0,226.503,208.24,223.425,Entire guesthouse,255,Too High,False,Too High,True
+200.0,177.282,209.004,251.919,Entire guesthouse,54,Opportunity to Charge More,False,Competitive,True
+453.0,312.467,356.423,343.672,Entire home,132,Too High,False,Too High,True
+409.75,656.82,653.738,653.451,Entire home,255,Opportunity to Charge More,False,Competitive,True
+193.0,107.446,119.38,114.125,Private room in home,162,Too High,False,Too High,True
+189.0,164.489,187.961,181.599,Entire guest suite,174,Opportunity to Charge More,False,Opportunity to Charge More,True
+378.5,903.613,1045.377,800.627,Entire condo,222,Opportunity to Charge More,False,Opportunity to Charge More,False
+218.5,228.445,209.043,211.501,Entire home,255,Too High,False,Competitive,True
+280.5,208.008,228.383,255.006,Entire guest suite,126,Competitive,False,Too High,True
+197.5,298.582,238.442,238.494,Entire guest suite,48,Competitive,True,Opportunity to Charge More,True
+375.64,410.787,403.999,365.956,Entire guesthouse,192,Competitive,False,Competitive,True
+144.0,102.406,116.071,115.627,Private room in home,114,Opportunity to Charge More,False,Opportunity to Charge More,True
+235.33,404.689,303.311,301.653,Entire rental unit,6,Too High,False,Opportunity to Charge More,False
+438.5,532.332,441.465,477.825,Entire home,14,Too High,False,Opportunity to Charge More,True
+296.33,257.072,232.519,232.0,Entire guesthouse,84,Too High,True,Too High,True
+378.67,509.224,513.02,515.609,Entire bungalow,42,Opportunity to Charge More,False,Opportunity to Charge More,True
+178.33,230.936,228.28,220.864,Entire loft,162,Opportunity to Charge More,False,Opportunity to Charge More,True
+192.0,350.916,298.84,293.487,Entire rental unit,222,Opportunity to Charge More,True,Opportunity to Charge More,True
+271.71,221.284,242.283,257.737,Entire bungalow,255,Too High,False,Opportunity to Charge More,True
+146.0,95.317,151.037,145.818,Entire guest suite,210,Opportunity to Charge More,False,Competitive,True
+235.0,110.435,149.391,153.646,Private room in rental unit,6,Opportunity to Charge More,False,Too High,True
+142.65,90.015,157.747,158.503,Entire home,30,Opportunity to Charge More,False,Opportunity to Charge More,True
+381.0,319.327,336.179,326.489,Entire condo,255,Too High,False,Too High,True
+232.36,293.338,206.133,255.903,Entire home,84,Too High,False,Opportunity to Charge More,True
+604.0,1201.965,1584.886,1089.906,Entire home,84,Too High,False,Too High,True
+516.5,394.992,332.834,359.004,Entire home,42,Too High,False,Too High,True
+129.0,183.113,179.418,172.753,Entire guesthouse,78,Opportunity to Charge More,False,Opportunity to Charge More,True
+345.0,293.578,279.182,308.477,Entire home,96,Too High,False,Too High,True
+209.0,144.613,172.285,167.816,Entire home,222,Too High,False,Competitive,True
+131.1,230.889,172.411,164.043,Private room in condo,255,Opportunity to Charge More,False,Opportunity to Charge More,True
+717.86,682.619,662.761,663.386,Entire home,28,Too High,False,Too High,True
+208.33,207.065,203.645,201.987,Entire home,6,Opportunity to Charge More,False,Too High,True
+263.0,149.827,179.068,210.864,Entire guest suite,234,Too High,False,Opportunity to Charge More,False
+143.67,110.716,154.558,154.244,Entire guest suite,255,Opportunity to Charge More,False,Opportunity to Charge More,True
+156.0,208.983,204.757,211.306,Entire guesthouse,126,Opportunity to Charge More,False,Opportunity to Charge More,True
+1141.29,1062.559,697.992,725.453,Entire villa,14,Competitive,False,Too High,False
+273.5,244.412,258.303,290.745,Entire rental unit,255,Competitive,False,Competitive,True
+376.5,482.559,431.332,463.344,Entire home,180,Too High,False,Opportunity to Charge More,True

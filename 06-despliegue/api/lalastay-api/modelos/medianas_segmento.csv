@@ -1,0 +1,23 @@
+tipo_segmento,tramo_habitaciones,median
+Entire guest suite,0–1,200.0
+Entire guest suite,2,299.7
+Entire guest suite,3,446.75
+Entire guesthouse,0–1,215.58499999999998
+Entire guesthouse,2,284.33
+Entire guesthouse,3,335.6
+Entire guesthouse,4+,675.0
+Entire home,0–1,235.0
+Entire home,2,346.04499999999996
+Entire home,3,454.75
+Entire home,4+,603.5
+Entire rental unit,0–1,244.0
+Entire rental unit,2,338.605
+Entire rental unit,3,496.5
+Entire rental unit,4+,525.0
+Habitación privada o compartida,0–1,133.16500000000002
+Habitación privada o compartida,2,180.66500000000002
+Habitación privada o compartida,3,222.515
+Otro completo,0–1,242.76999999999998
+Otro completo,2,381.15
+Otro completo,3,519.0
+Otro completo,4+,771.0

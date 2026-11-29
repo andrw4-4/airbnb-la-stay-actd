@@ -1,0 +1,5 @@
+paso,cambio,R²,MAE ($),RMSE ($),MAPE (%),negativas
+1 · Modelo original del TEC (su base y su prueba),—,0.5749,121.99,193.93,,sí (según su README)
+"2 · Misma metodología del TEC, con anuncios diarios y activos",Datos (sección 3),0.7225739401532216,92.18933694088528,132.80916401473618,30.67952246511319,7
+3 · Modelo TEC: Ridge con log(precio),Variable objetivo en log (secciones 5.3 y 5.10),0.7065591588214721,83.59345869604849,136.5886760777715,23.709291523684495,0
+4 · Modelo Andes: red neuronal con log(precio),Modelo no lineal (sección 7.3),0.742415520331503,81.00658397362874,127.97179509229167,23.795710028372003,0

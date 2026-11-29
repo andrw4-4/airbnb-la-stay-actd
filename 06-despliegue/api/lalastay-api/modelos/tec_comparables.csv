@@ -1,0 +1,3526 @@
+neighbourhood_model,property_type_model,bedrooms,accommodates,median,count
+Acton,Camper/RV,1.0,4,132.0,1
+Acton,Camper/RV,1.0,5,116.0,1
+Acton,Entire guesthouse,0.0,3,144.0,1
+Acton,Entire guesthouse,1.0,2,178.33,1
+Acton,Entire home,4.0,8,351.0,1
+Acton,Entire home,4.0,10,291.64,1
+Acton,Private room in home,1.0,2,235.0,1
+Adams-Normandie,Entire guesthouse,1.0,2,270.0,1
+Adams-Normandie,Entire guesthouse,2.0,4,349.0,1
+Adams-Normandie,Private room in home,1.0,2,132.385,2
+Agoura Hills,Entire condo,1.0,2,178.03,1
+Agoura Hills,Entire condo,2.0,6,384.3,1
+Agoura Hills,Entire guesthouse,1.0,3,234.0,1
+Agoura Hills,Entire guesthouse,1.0,4,321.69,1
+Agoura Hills,Entire home,3.0,5,535.67,1
+Agoura Hills,Entire home,3.0,6,550.835,2
+Agoura Hills,Entire home,3.0,8,467.75,1
+Agoura Hills,Private room in condo,1.0,2,88.5,1
+Agoura Hills,Private room in home,1.0,1,112.66499999999999,2
+Agua Dulce,Camper/RV,1.0,4,344.0,1
+Agua Dulce,Entire cottage,1.0,4,161.0,1
+Agua Dulce,Entire guest suite,1.0,2,120.5,1
+Agua Dulce,Entire guesthouse,1.0,2,212.5,1
+Agua Dulce,Entire guesthouse,1.0,4,192.5,1
+Agua Dulce,Entire guesthouse,1.0,6,290.33,1
+Agua Dulce,Entire home,1.0,2,297.0,1
+Agua Dulce,Entire home,2.0,6,377.9,1
+Agua Dulce,Entire home,4.0,8,861.0,1
+Agua Dulce,Entire home,5.0,15,1492.0,1
+Alhambra,Entire bungalow,2.0,3,337.0,1
+Alhambra,Entire bungalow,2.0,4,275.0,1
+Alhambra,Entire bungalow,2.0,6,281.3,1
+Alhambra,Entire condo,1.0,4,285.0,1
+Alhambra,Entire condo,2.0,4,176.0,1
+Alhambra,Entire condo,3.0,9,278.0,1
+Alhambra,Entire condo,4.0,8,350.0,1
+Alhambra,Entire guest suite,1.0,2,126.0,2
+Alhambra,Entire guest suite,1.0,4,129.0,1
+Alhambra,Entire guest suite,2.0,3,155.5,1
+Alhambra,Entire guesthouse,0.0,2,133.35,2
+Alhambra,Entire guesthouse,1.0,1,148.33,1
+Alhambra,Entire guesthouse,1.0,2,222.065,6
+Alhambra,Entire guesthouse,1.0,3,149.0,1
+Alhambra,Entire guesthouse,2.0,3,114.35,1
+Alhambra,Entire guesthouse,2.0,4,272.5,1
+Alhambra,Entire home,0.0,2,133.25,2
+Alhambra,Entire home,1.0,2,211.75,2
+Alhambra,Entire home,1.0,3,328.5,1
+Alhambra,Entire home,1.0,4,160.9,1
+Alhambra,Entire home,2.0,2,218.0,1
+Alhambra,Entire home,2.0,3,281.0,1
+Alhambra,Entire home,2.0,4,257.0,11
+Alhambra,Entire home,2.0,5,359.0,2
+Alhambra,Entire home,2.0,6,256.0,3
+Alhambra,Entire home,2.0,7,240.22,1
+Alhambra,Entire home,2.0,8,190.8,1
+Alhambra,Entire home,3.0,5,201.5,1
+Alhambra,Entire home,3.0,6,327.0,7
+Alhambra,Entire home,3.0,7,244.55,2
+Alhambra,Entire home,3.0,8,331.0,3
+Alhambra,Entire home,4.0,8,278.48,2
+Alhambra,Entire home,4.0,10,805.0,1
+Alhambra,Entire rental unit,1.0,2,230.0,1
+Alhambra,Entire rental unit,2.0,4,288.9,4
+Alhambra,Entire rental unit,2.0,5,310.43,1
+Alhambra,Entire rental unit,2.0,6,305.42,1
+Alhambra,Entire rental unit,3.0,9,278.0,1
+Alhambra,Entire villa,3.0,6,397.55,1
+Alhambra,Private room in condo,1.0,2,109.0,1
+Alhambra,Private room in guest suite,1.0,2,85.6,1
+Alhambra,Private room in home,1.0,1,82.5,2
+Alhambra,Private room in home,1.0,2,100.5,7
+Alhambra,Private room in rental unit,1.0,1,103.5,2
+Alhambra,Private room in rental unit,1.0,2,66.55,2
+Alhambra,Private room in townhouse,1.0,1,89.0,1
+Alhambra,Room in hotel,1.0,2,78.32,1
+Alhambra,Tiny home,2.0,5,230.0,1
+Alhambra,Unique entire place,1.0,2,182.67,1
+Alondra Park,Entire guest suite,1.0,3,237.0,1
+Alondra Park,Entire home,3.0,6,383.67,3
+Alondra Park,Entire home,3.0,8,266.06,1
+Alondra Park,Entire home,3.0,10,382.0,1
+Alondra Park,Entire home,4.0,10,312.32,1
+Alondra Park,Entire home,4.0,11,439.5,1
+Altadena,Entire guest suite,0.0,2,119.0,1
+Altadena,Entire guesthouse,0.0,2,140.75,2
+Altadena,Entire guesthouse,1.0,2,218.0,6
+Altadena,Entire guesthouse,1.0,3,229.315,2
+Altadena,Entire guesthouse,1.0,4,176.25,2
+Altadena,Entire guesthouse,2.0,3,229.16,2
+Altadena,Entire guesthouse,2.0,4,287.75,2
+Altadena,Entire guesthouse,2.0,5,228.0,1
+Altadena,Entire home,1.0,2,212.0,1
+Altadena,Entire home,2.0,2,306.4,1
+Altadena,Entire home,2.0,4,376.41499999999996,2
+Altadena,Entire home,3.0,5,454.75,1
+Altadena,Entire home,3.0,6,388.0,2
+Altadena,Entire home,3.0,7,543.0,1
+Altadena,Entire home,3.0,8,660.2,1
+Altadena,Entire home,6.0,16,1160.0,1
+Altadena,Entire rental unit,2.0,4,213.0,1
+Altadena,Private room in guest suite,1.0,2,206.0,2
+Altadena,Private room in home,1.0,2,127.0,1
+Altadena,Unique private room,1.0,2,189.0,1
+Arcadia,Entire guesthouse,2.0,6,288.67,1
+Arcadia,Entire home,1.0,4,237.5,1
+Arcadia,Entire home,2.0,5,206.5,1
+Arcadia,Entire home,3.0,8,333.15,1
+Arcadia,Entire rental unit,1.0,2,128.33,1
+Arcadia,Entire rental unit,3.0,6,187.25,1
+Arcadia,Private room in condo,1.0,3,138.0,1
+Arcadia,Private room in townhouse,1.0,1,92.2,1
+Arcadia,Private room in townhouse,1.0,4,98.15,1
+Arlington Heights,Entire guest suite,1.0,2,287.0,1
+Arlington Heights,Entire guesthouse,0.0,2,180.0,1
+Arlington Heights,Entire guesthouse,2.0,4,656.5,1
+Arlington Heights,Entire home,3.0,6,756.0,1
+Arlington Heights,Entire home,4.0,10,240.1,1
+Athens,Entire guest suite,1.0,3,203.0,1
+Athens,Entire guesthouse,1.0,2,214.7,3
+Athens,Entire home,1.0,2,160.0,1
+Athens,Entire home,2.0,4,242.28,2
+Athens,Entire home,2.0,8,250.0,1
+Athens,Entire home,3.0,6,501.67,1
+Athens,Entire home,3.0,8,378.0,1
+Athens,Private room in home,1.0,2,101.3,1
+Atwater Village,Entire guesthouse,0.0,2,275.0,1
+Atwater Village,Entire guesthouse,1.0,2,278.5,2
+Atwater Village,Entire guesthouse,1.0,3,296.57,1
+Atwater Village,Entire guesthouse,1.0,4,300.0,1
+Atwater Village,Entire home,0.0,3,225.0,1
+Atwater Village,Entire home,1.0,2,347.0,1
+Atwater Village,Entire home,2.0,3,293.0,1
+Atwater Village,Entire home,2.0,4,424.33,5
+Atwater Village,Entire home,2.0,5,263.25,1
+Atwater Village,Entire home,3.0,6,522.5,1
+Atwater Village,Entire home,3.0,10,644.31,1
+Atwater Village,Entire home,4.0,8,1184.5,1
+Atwater Village,Entire home,4.0,12,813.0,1
+Atwater Village,Private room in home,1.0,3,147.0,1
+Atwater Village,Unique entire place,2.0,4,197.0,1
+Avalon,Entire condo,1.0,4,490.24,4
+Avalon,Entire condo,2.0,4,828.5,4
+Avalon,Entire condo,2.0,5,793.5,1
+Avalon,Entire condo,2.0,6,570.59,5
+Avalon,Entire cottage,1.0,4,300.0,1
+Avalon,Entire cottage,2.0,6,415.0,1
+Avalon,Entire guest suite,3.0,6,871.0,1
+Avalon,Entire guesthouse,0.0,2,485.0,1
+Avalon,Entire guesthouse,1.0,2,504.5,1
+Avalon,Entire home,1.0,4,861.9100000000001,2
+Avalon,Entire home,2.0,4,693.98,1
+Avalon,Entire home,2.0,6,794.25,4
+Avalon,Entire home,3.0,4,560.0,1
+Avalon,Entire home,3.0,6,817.275,4
+Avalon,Entire home,3.0,7,560.0,1
+Avalon,Entire home,3.0,8,818.4,4
+Avalon,Entire home,4.0,8,1554.85,1
+Avalon,Entire home,4.0,10,569.5,1
+Avalon,Entire home,5.0,10,1721.67,1
+Avalon,Entire rental unit,0.0,4,212.0,1
+Avalon,Entire rental unit,1.0,2,932.5,1
+Avalon,Entire rental unit,1.0,4,582.5,5
+Avalon,Entire rental unit,2.0,6,781.0,4
+Avalon,Entire townhouse,2.0,6,803.5,3
+Avalon,Entire villa,1.0,4,709.0,4
+Avalon,Entire villa,2.0,6,1041.04,1
+Avalon,Unique entire place,2.0,6,430.8,1
+Azusa,Entire guest suite,1.0,2,111.0,1
+Azusa,Entire home,1.0,2,143.0,1
+Azusa,Entire home,2.0,4,136.0,1
+Azusa,Entire home,3.0,6,295.33000000000004,2
+Azusa,Entire home,3.0,8,345.55,2
+Azusa,Entire home,4.0,6,432.5,1
+Azusa,Entire home,4.0,10,457.0,1
+Azusa,Entire home,4.0,11,431.67,1
+Azusa,Entire rental unit,0.0,4,166.0,1
+Azusa,Private room in townhouse,1.0,1,98.1,1
+Baldwin Hills/Crenshaw,Entire bungalow,1.0,2,222.94,1
+Baldwin Hills/Crenshaw,Entire condo,2.0,7,291.67,1
+Baldwin Hills/Crenshaw,Entire guest suite,1.0,2,149.0,1
+Baldwin Hills/Crenshaw,Entire home,2.0,4,345.5,1
+Baldwin Hills/Crenshaw,Entire home,2.0,5,483.0,1
+Baldwin Hills/Crenshaw,Entire home,2.0,6,433.515,2
+Baldwin Hills/Crenshaw,Entire home,3.0,6,915.0,1
+Baldwin Hills/Crenshaw,Entire home,3.0,8,620.0,1
+Baldwin Hills/Crenshaw,Entire home,3.0,10,674.0,1
+Baldwin Hills/Crenshaw,Entire home,4.0,8,792.0,1
+Baldwin Hills/Crenshaw,Private room in home,1.0,2,156.66500000000002,4
+Baldwin Park,Entire guesthouse,1.0,2,148.0,1
+Baldwin Park,Entire guesthouse,1.0,4,183.5,1
+Baldwin Park,Entire home,1.0,2,155.0,1
+Baldwin Park,Entire home,1.0,4,240.5,1
+Baldwin Park,Entire home,2.0,4,246.0,4
+Baldwin Park,Entire home,2.0,6,310.5,2
+Baldwin Park,Entire home,3.0,6,224.0,3
+Baldwin Park,Entire home,3.0,7,278.33,1
+Baldwin Park,Entire home,3.0,8,305.84,1
+Baldwin Park,Entire home,3.0,12,455.0,1
+Baldwin Park,Entire home,4.0,8,323.25,2
+Baldwin Park,Entire home,4.0,10,345.33,1
+Baldwin Park,Entire townhouse,3.0,6,331.0,1
+Baldwin Park,Private room in condo,1.0,2,71.0,1
+Baldwin Park,Private room in home,1.0,2,95.75,4
+Baldwin Park,Private room in home,1.0,3,89.0,1
+Baldwin Park,Private room in townhouse,1.0,1,79.33,1
+Baldwin Park,Private room in townhouse,1.0,2,112.67,1
+Bel-Air,Entire home,2.0,5,394.63,1
+Bel-Air,Entire home,3.0,6,1146.5,2
+Bel-Air,Entire home,4.0,10,924.21,1
+Bel-Air,Entire home,6.0,12,1740.8,1
+Bell,Entire guesthouse,1.0,2,191.75,2
+Bell,Entire guesthouse,1.0,4,212.0,1
+Bell,Entire home,1.0,4,239.25,2
+Bell,Entire home,2.0,5,244.0,1
+Bell,Entire home,3.0,9,379.0,1
+Bell,Entire rental unit,1.0,3,184.0,1
+Bell,Entire rental unit,1.0,4,356.5,1
+Bell,Entire rental unit,3.0,14,435.0,1
+Bell,Room in hotel,1.0,2,86.0,1
+Bell,Room in hotel,1.0,4,150.0,1
+Bellflower,Entire guest suite,2.0,4,126.0,1
+Bellflower,Entire guesthouse,1.0,2,176.0,2
+Bellflower,Entire guesthouse,1.0,4,234.0,1
+Bellflower,Entire guesthouse,1.0,6,214.5,1
+Bellflower,Entire home,1.0,4,251.5,1
+Bellflower,Entire home,3.0,6,355.0,5
+Bellflower,Entire home,3.0,10,637.0,2
+Bellflower,Entire home,4.0,8,507.67,1
+Bellflower,Entire home,4.0,9,312.68,1
+Bellflower,Entire home,4.0,10,354.0,1
+Bellflower,Entire rental unit,3.0,7,408.5,2
+Bellflower,Private room in townhouse,1.0,2,120.0,1
+Bellflower,Unique private room,1.0,2,99.0,1
+Beverly Crest,Entire guesthouse,0.0,2,361.25,2
+Beverly Crest,Entire home,1.0,2,475.45,2
+Beverly Crest,Entire home,2.0,4,857.4849999999999,2
+Beverly Crest,Entire home,2.0,5,1028.67,1
+Beverly Crest,Entire home,3.0,6,884.4,1
+Beverly Crest,Entire home,3.0,7,521.5,1
+Beverly Crest,Entire home,4.0,6,1515.0,1
+Beverly Crest,Entire home,5.0,10,1157.165,2
+Beverly Crest,Entire villa,4.0,10,833.9,1
+Beverly Crest,Private room in home,1.0,2,367.5,3
+Beverly Crest,Tiny home,1.0,2,235.0,1
+Beverly Crest,Unique private room,1.0,2,152.4,1
+Beverly Grove,Entire condo,1.0,2,319.71,1
+Beverly Grove,Entire guest suite,1.0,2,206.58499999999998,2
+Beverly Grove,Entire guesthouse,1.0,2,309.0,1
+Beverly Grove,Entire guesthouse,1.0,4,244.7,1
+Beverly Grove,Entire home,2.0,4,456.5,1
+Beverly Grove,Entire home,3.0,6,708.0,4
+Beverly Grove,Entire home,3.0,7,1343.0,1
+Beverly Grove,Entire home,3.0,8,957.07,1
+Beverly Grove,Entire home,3.0,10,501.5,1
+Beverly Grove,Entire home,4.0,9,810.0,1
+Beverly Grove,Entire home,4.0,10,590.815,2
+Beverly Grove,Entire home,5.0,10,1405.625,2
+Beverly Grove,Entire loft,2.0,3,701.0,1
+Beverly Grove,Entire rental unit,1.0,3,285.0,1
+Beverly Grove,Entire rental unit,2.0,6,539.67,1
+Beverly Grove,Entire villa,4.0,8,1070.67,1
+Beverly Grove,Private room in home,1.0,2,241.0,1
+Beverly Grove,Room in hotel,1.0,2,236.55,2
+Beverly Grove,Room in hotel,1.0,4,233.1,1
+Beverly Hills,Entire guesthouse,0.0,2,262.5,1
+Beverly Hills,Entire guesthouse,1.0,2,324.0,3
+Beverly Hills,Entire guesthouse,1.0,3,157.48,1
+Beverly Hills,Entire guesthouse,1.0,5,384.0,1
+Beverly Hills,Entire guesthouse,2.0,6,469.67,1
+Beverly Hills,Entire home,1.0,2,622.0,1
+Beverly Hills,Entire home,1.0,3,424.14,1
+Beverly Hills,Entire home,2.0,4,287.0,2
+Beverly Hills,Entire home,3.0,6,839.57,1
+Beverly Hills,Entire home,4.0,12,718.0,1
+Beverly Hills,Entire loft,1.0,4,531.67,1
+Beverly Hills,Entire rental unit,0.0,2,298.25,2
+Beverly Hills,Entire rental unit,1.0,1,268.33,1
+Beverly Hills,Entire rental unit,1.0,2,331.5,7
+Beverly Hills,Entire rental unit,1.0,3,296.375,8
+Beverly Hills,Entire rental unit,1.0,4,308.7,4
+Beverly Hills,Entire rental unit,2.0,2,362.0,3
+Beverly Hills,Entire rental unit,2.0,4,453.0,7
+Beverly Hills,Entire rental unit,2.0,5,213.97,1
+Beverly Hills,Entire rental unit,2.0,6,365.72,4
+Beverly Hills,Entire rental unit,2.0,8,589.5,1
+Beverly Hills,Entire rental unit,3.0,6,515.11,1
+Beverly Hills,Entire rental unit,4.0,8,1137.0,1
+Beverly Hills,Entire townhouse,1.0,3,360.0,1
+Beverly Hills,Entire townhouse,4.0,8,756.5,1
+Beverly Hills,Entire villa,3.0,6,925.0,1
+Beverly Hills,Private room in condo,1.0,1,172.0,1
+Beverly Hills,Private room in condo,1.0,2,197.0,1
+Beverly Hills,Private room in home,0.0,1,182.59,1
+Beverly Hills,Private room in home,1.0,2,296.57,4
+Beverly Hills,Private room in home,1.0,6,138.0,1
+Beverly Hills,Private room in rental unit,1.0,1,231.8,5
+Beverly Hills,Private room in rental unit,1.0,2,162.0,5
+Beverly Hills,Room in hotel,1.0,2,456.5,2
+Beverly Hills,Shared room,0.0,2,96.67,1
+Beverly Hills,Tiny home,1.0,4,390.0,1
+Boyle Heights,Entire bungalow,2.0,4,285.5,1
+Boyle Heights,Entire guest suite,1.0,2,145.67,1
+Boyle Heights,Entire guest suite,1.0,3,143.0,1
+Boyle Heights,Entire guesthouse,2.0,6,174.81,1
+Boyle Heights,Entire home,1.0,1,275.0,1
+Boyle Heights,Entire home,2.0,4,260.5,2
+Boyle Heights,Entire home,4.0,10,420.0,1
+Boyle Heights,Entire home,5.0,9,387.43,1
+Boyle Heights,Entire rental unit,0.0,3,269.2,1
+Boyle Heights,Private room in home,1.0,2,147.3,1
+Brentwood,Entire guest suite,0.0,2,232.0,1
+Brentwood,Entire guest suite,1.0,2,325.33,1
+Brentwood,Entire guest suite,2.0,4,283.37,1
+Brentwood,Entire home,3.0,6,867.4,1
+Brentwood,Entire home,3.0,8,1087.8,2
+Brentwood,Entire home,4.0,8,1135.2,1
+Brentwood,Entire rental unit,1.0,2,189.0,1
+Brentwood,Private room in home,1.0,1,201.0,1
+Brentwood,Room in hotel,1.0,2,260.0,1
+Brentwood,Room in hotel,1.0,4,260.0,1
+Broadway-Manchester,Entire home,2.0,4,288.53,1
+Broadway-Manchester,Entire home,2.0,6,208.5,1
+Broadway-Manchester,Entire home,3.0,6,143.0,1
+Broadway-Manchester,Entire home,3.0,7,333.0,1
+Broadway-Manchester,Entire townhouse,6.0,16,759.21,1
+Broadway-Manchester,Private room in home,1.0,2,109.62,1
+Broadway-Manchester,Private room in home,1.0,3,137.0,1
+Burbank,Entire bungalow,3.0,6,680.0,1
+Burbank,Entire condo,1.0,4,274.0,1
+Burbank,Entire guest suite,0.0,1,107.87,1
+Burbank,Entire guest suite,0.0,2,192.0,1
+Burbank,Entire guest suite,1.0,2,175.5,2
+Burbank,Entire guest suite,1.0,3,406.335,2
+Burbank,Entire guesthouse,0.0,1,166.465,2
+Burbank,Entire guesthouse,0.0,2,184.0,11
+Burbank,Entire guesthouse,0.0,3,173.0,1
+Burbank,Entire guesthouse,0.0,4,182.5,2
+Burbank,Entire guesthouse,1.0,1,155.0,1
+Burbank,Entire guesthouse,1.0,2,191.0,17
+Burbank,Entire guesthouse,1.0,3,281.5,3
+Burbank,Entire guesthouse,1.0,4,252.5,8
+Burbank,Entire guesthouse,2.0,4,336.0,1
+Burbank,Entire guesthouse,2.0,6,423.0,1
+Burbank,Entire guesthouse,3.0,7,240.67,1
+Burbank,Entire home,0.0,2,213.76,1
+Burbank,Entire home,0.0,3,318.0,1
+Burbank,Entire home,1.0,2,200.0,1
+Burbank,Entire home,1.0,3,240.20999999999998,2
+Burbank,Entire home,1.0,4,160.1,1
+Burbank,Entire home,2.0,2,205.75,1
+Burbank,Entire home,2.0,3,142.67,1
+Burbank,Entire home,2.0,4,297.56,11
+Burbank,Entire home,2.0,5,394.6,6
+Burbank,Entire home,2.0,6,367.0,5
+Burbank,Entire home,3.0,6,438.0,3
+Burbank,Entire home,3.0,7,353.8,1
+Burbank,Entire home,3.0,8,357.0,3
+Burbank,Entire home,3.0,10,731.0,1
+Burbank,Entire home,3.0,11,520.86,1
+Burbank,Entire home,4.0,8,540.76,4
+Burbank,Entire home,4.0,9,724.0,1
+Burbank,Entire home,4.0,12,732.0,1
+Burbank,Entire home,5.0,15,667.2,1
+Burbank,Entire rental unit,0.0,2,212.0,1
+Burbank,Entire rental unit,1.0,2,217.725,10
+Burbank,Entire rental unit,1.0,3,268.5,3
+Burbank,Entire rental unit,1.0,4,279.7,3
+Burbank,Entire rental unit,1.0,5,232.5,1
+Burbank,Entire rental unit,1.0,6,212.33,1
+Burbank,Entire rental unit,2.0,4,414.0,1
+Burbank,Entire rental unit,2.0,5,286.0,2
+Burbank,Entire rental unit,2.0,6,273.5,1
+Burbank,Entire townhouse,3.0,6,286.38,1
+Burbank,Entire townhouse,4.0,10,429.5,1
+Burbank,Private room in guest suite,0.0,1,109.0,1
+Burbank,Private room in guest suite,1.0,2,146.48,2
+Burbank,Private room in home,0.0,2,123.71,1
+Burbank,Private room in home,1.0,1,104.58500000000001,6
+Burbank,Private room in home,1.0,2,135.8,8
+Burbank,Private room in home,4.0,2,100.9,1
+Burbank,Private room in rental unit,1.0,1,109.5,2
+Burbank,Private room in rental unit,1.0,2,169.0,3
+Burbank,Private room in rental unit,1.0,4,159.0,1
+Burbank,Private room in rental unit,2.0,2,93.2,1
+Burbank,Private room in townhouse,1.0,2,128.0,1
+Burbank,Tiny home,1.0,2,176.0,1
+Burbank,Tiny home,1.0,3,304.0,1
+Calabasas,Entire guest suite,1.0,4,249.0,1
+Calabasas,Entire guesthouse,0.0,2,178.0,1
+Calabasas,Entire guesthouse,1.0,2,238.32,2
+Calabasas,Entire guesthouse,1.0,3,226.29,1
+Calabasas,Entire home,0.0,3,199.0,1
+Calabasas,Entire home,0.0,4,284.15,1
+Calabasas,Entire home,1.0,2,236.0,3
+Calabasas,Entire home,1.0,3,274.435,2
+Calabasas,Entire home,1.0,4,273.3,6
+Calabasas,Entire home,2.0,4,224.5,2
+Calabasas,Entire home,3.0,8,328.33,1
+Calabasas,Entire home,4.0,5,376.29,1
+Calabasas,Entire home,4.0,8,562.0,3
+Calabasas,Entire rental unit,1.0,4,248.67,1
+Calabasas,Entire rental unit,2.0,4,363.0,1
+Calabasas,Private room in townhouse,1.0,1,150.6,1
+Calabasas,Unique private room,1.0,2,131.33,1
+Canoga Park,Entire guesthouse,0.0,2,156.77,1
+Canoga Park,Entire home,1.0,3,326.0,1
+Canoga Park,Entire home,1.0,4,237.67,1
+Canoga Park,Entire home,2.0,5,301.0,1
+Canoga Park,Entire home,3.0,6,574.0,1
+Canoga Park,Entire home,4.0,16,732.5,1
+Canoga Park,Private room in home,1.0,2,119.0,1
+Carson,Camper/RV,1.0,2,162.0,1
+Carson,Camper/RV,2.0,4,118.8,1
+Carson,Entire condo,1.0,2,143.0,1
+Carson,Entire guest suite,0.0,2,139.875,2
+Carson,Entire guest suite,1.0,3,193.5,1
+Carson,Entire guesthouse,0.0,2,179.5,2
+Carson,Entire guesthouse,1.0,2,173.5,5
+Carson,Entire guesthouse,1.0,3,193.5,2
+Carson,Entire guesthouse,1.0,4,235.0,2
+Carson,Entire guesthouse,2.0,3,171.18,1
+Carson,Entire home,1.0,2,152.0,1
+Carson,Entire home,1.0,4,233.0,2
+Carson,Entire home,3.0,6,475.57,1
+Carson,Entire home,4.0,6,420.67,1
+Carson,Entire home,5.0,10,558.33,1
+Carson,Entire rental unit,1.0,2,148.5,1
+Carson,Entire rental unit,1.0,4,174.0,1
+Carson,Entire rental unit,2.0,5,241.0,1
+Carson,Entire rental unit,2.0,7,536.0,1
+Carson,Entire townhouse,2.0,6,277.0,1
+Carson,Private room in home,1.0,1,120.5,4
+Carson,Private room in home,1.0,2,144.0,7
+Carson,Private room in home,1.0,3,133.85,2
+Carson,Private room in home,4.0,6,395.0,1
+Carson,Private room in townhouse,1.0,2,115.0,1
+Carthay,Entire guest suite,1.0,4,301.0,1
+Carthay,Entire guesthouse,1.0,2,358.5,1
+Carthay,Entire home,1.0,2,245.0,1
+Carthay,Entire home,1.0,5,280.0,1
+Carthay,Entire home,2.0,4,269.0,1
+Carthay,Entire loft,1.0,2,300.33,1
+Carthay,Entire rental unit,1.0,2,224.0,1
+Carthay,Entire rental unit,1.0,4,265.0,1
+Carthay,Private room in guest suite,1.0,3,261.0,1
+Carthay,Private room in home,1.0,2,110.0,1
+Castaic,Camper/RV,1.0,4,138.0,1
+Castaic,Entire guest suite,0.0,2,114.0,1
+Castaic,Entire guesthouse,0.0,3,192.0,1
+Castaic,Entire home,1.0,2,134.0,1
+Castaic,Entire home,3.0,6,449.0,1
+Castaic,Entire home,3.0,10,499.5,1
+Castaic,Entire home,4.0,8,588.04,2
+Castaic,Private room in home,1.0,2,122.4,4
+Castaic,Tiny home,2.0,4,218.0,1
+Castaic,Unique entire place,1.0,3,138.0,1
+Castaic,Unique entire place,2.0,5,220.0,1
+Castaic Canyons,Camper/RV,1.0,3,132.0,1
+Castaic Canyons,Camper/RV,2.0,4,201.25,2
+Castaic Canyons,Entire guesthouse,1.0,2,117.0,1
+Castaic Canyons,Entire guesthouse,2.0,4,300.0,1
+Castaic Canyons,Entire guesthouse,2.0,7,379.0,1
+Castaic Canyons,Entire home,4.0,8,552.0,1
+Castaic Canyons,Entire home,4.0,10,1320.0,1
+Castaic Canyons,Entire home,5.0,12,494.9,1
+Castaic Canyons,Entire townhouse,1.0,2,441.0,1
+Castaic Canyons,Tiny home,2.0,7,180.0,1
+Castaic Canyons,Unique entire place,1.0,5,521.0,1
+Central-Alameda,Entire home,2.0,7,281.0,1
+Century City,Entire condo,4.0,8,880.0,1
+Century City,Entire home,1.0,2,224.0,1
+Century City,Entire home,2.0,4,625.0,1
+Century City,Entire home,3.0,7,623.33,1
+Century City,Private room in rental unit,1.0,2,136.67,1
+Cerritos,Entire home,3.0,7,250.0,1
+Cerritos,Entire home,3.0,8,450.0,1
+Cerritos,Entire rental unit,1.0,2,88.72,1
+Cerritos,Private room in home,0.0,1,82.935,2
+Cerritos,Private room in home,1.0,1,99.0,1
+Charter Oak,Entire guest suite,2.0,5,120.0,1
+Charter Oak,Entire guesthouse,1.0,2,133.0,1
+Charter Oak,Entire home,4.0,14,508.0,1
+Charter Oak,Private room in home,1.0,2,79.0,4
+Chatsworth,Entire cottage,2.0,4,327.5,1
+Chatsworth,Entire guest suite,1.0,2,169.0,3
+Chatsworth,Entire guesthouse,0.0,2,222.0,1
+Chatsworth,Entire guesthouse,1.0,2,202.75,2
+Chatsworth,Entire guesthouse,1.0,4,208.84,1
+Chatsworth,Entire home,1.0,4,259.5,1
+Chatsworth,Entire home,3.0,6,327.5,3
+Chatsworth,Entire home,3.0,8,413.44,2
+Chatsworth,Entire home,5.0,12,865.5,1
+Chatsworth,Entire home,6.0,12,800.0,1
+Chatsworth,Entire villa,4.0,11,598.33,1
+Chatsworth,Entire villa,5.0,12,1474.5,1
+Chatsworth,Private room in home,1.0,2,68.0,1
+Chatsworth,Unique entire place,3.0,6,500.5,1
+Chesterfield Square,Entire guest suite,1.0,1,106.4,1
+Chesterfield Square,Entire guesthouse,0.0,2,220.0,1
+Chesterfield Square,Entire home,3.0,4,249.75,1
+Chesterfield Square,Unique private room,1.0,2,134.0,1
+Cheviot Hills,Entire guest suite,0.0,4,314.24,1
+Cheviot Hills,Entire guesthouse,2.0,6,214.39,1
+Cheviot Hills,Entire rental unit,1.0,2,170.5,1
+Chinatown,Entire bungalow,3.0,8,477.0,1
+Chinatown,Entire home,3.0,6,687.5,1
+Chinatown,Entire home,3.0,10,456.5,1
+Chinatown,Entire rental unit,3.0,6,351.78499999999997,2
+Chinatown,Entire townhouse,1.0,2,332.53,1
+Chinatown,Room in hotel,1.0,2,129.0,1
+Claremont,Entire guest suite,2.0,5,274.0,1
+Claremont,Entire guesthouse,1.0,3,253.25,4
+Claremont,Entire home,1.0,2,175.0,1
+Claremont,Entire home,2.0,4,175.63,1
+Claremont,Entire home,3.0,6,468.5,1
+Claremont,Entire rental unit,1.0,2,159.33,1
+Claremont,Entire rental unit,1.0,3,205.98,1
+Claremont,Entire rental unit,2.0,6,332.0,1
+Claremont,Entire townhouse,3.0,6,278.12,1
+Claremont,Private room in townhouse,1.0,2,108.0,1
+Claremont,Unique entire place,2.0,5,152.8,1
+Commerce,Entire home,2.0,5,250.0,1
+Commerce,Entire rental unit,1.0,4,283.5,2
+Commerce,Entire rental unit,2.0,4,446.73,2
+Commerce,Entire rental unit,2.0,5,525.0,1
+Commerce,Entire rental unit,2.0,6,305.0,1
+Compton,Entire guest suite,0.0,2,166.0,1
+Compton,Entire guest suite,1.0,2,121.75,2
+Compton,Entire guesthouse,0.0,2,189.5,2
+Compton,Entire guesthouse,1.0,2,207.0,2
+Compton,Entire guesthouse,1.0,3,198.0,1
+Compton,Entire home,1.0,16,976.0,1
+Compton,Entire home,2.0,4,272.33,3
+Compton,Entire home,2.0,6,247.0,1
+Compton,Entire home,2.0,8,259.0,3
+Compton,Entire home,3.0,6,365.91499999999996,4
+Compton,Entire home,3.0,8,432.0,2
+Compton,Entire home,3.0,10,426.0,2
+Compton,Entire home,4.0,10,560.0,1
+Compton,Entire rental unit,0.0,2,101.9,1
+Compton,Entire rental unit,1.0,2,115.86,1
+Compton,Entire rental unit,1.0,3,205.05,1
+Compton,Entire rental unit,2.0,4,178.0,1
+Compton,Entire rental unit,2.0,6,250.0,1
+Compton,Private room in home,1.0,1,107.33,1
+Compton,Private room in home,1.0,2,125.0,4
+Compton,Private room in home,1.0,3,97.0,2
+Compton,Private room in home,3.0,6,345.03,1
+Covina,Camper/RV,1.0,4,146.5,2
+Covina,Entire guest suite,0.0,2,166.0,1
+Covina,Entire guest suite,1.0,2,142.5,1
+Covina,Entire guest suite,1.0,3,155.0,1
+Covina,Entire guesthouse,1.0,2,128.75,2
+Covina,Entire guesthouse,1.0,3,162.0,2
+Covina,Entire guesthouse,2.0,6,354.5,1
+Covina,Entire home,1.0,2,128.0,1
+Covina,Entire home,2.0,4,250.0,1
+Covina,Entire home,3.0,6,464.0,1
+Covina,Entire home,3.0,8,399.41,3
+Covina,Entire home,4.0,8,382.28499999999997,2
+Covina,Entire home,4.0,13,557.0,1
+Covina,Entire rental unit,1.0,2,170.33,1
+Covina,Entire rental unit,2.0,4,146.1,1
+Covina,Entire villa,3.0,8,529.33,1
+Covina,Entire villa,5.0,13,716.97,1
+Covina,Private room in home,1.0,1,73.0,2
+Covina,Private room in home,1.0,2,78.33,7
+Covina,Private room in home,2.0,4,101.0,1
+Covina,Private room in rental unit,1.0,2,71.0,1
+Covina,Private room in townhouse,1.0,2,83.0,1
+Covina,Private room in townhouse,1.0,3,57.8,1
+Covina,Unique private room,1.0,2,127.0,1
+Culver City,Camper/RV,1.0,2,110.0,1
+Culver City,Camper/RV,1.0,4,182.0,1
+Culver City,Entire bungalow,0.0,2,269.5,1
+Culver City,Entire bungalow,1.0,2,267.5,1
+Culver City,Entire condo,1.0,3,171.68,1
+Culver City,Entire condo,2.0,4,406.53000000000003,2
+Culver City,Entire condo,2.0,6,448.7,1
+Culver City,Entire guest suite,0.0,2,184.5,1
+Culver City,Entire guest suite,1.0,2,174.0,3
+Culver City,Entire guest suite,1.0,3,287.01,3
+Culver City,Entire guesthouse,0.0,2,257.08,12
+Culver City,Entire guesthouse,1.0,2,250.0,19
+Culver City,Entire guesthouse,1.0,3,276.25,5
+Culver City,Entire guesthouse,1.0,4,232.75,2
+Culver City,Entire guesthouse,2.0,4,361.5,1
+Culver City,Entire guesthouse,2.0,5,396.25,2
+Culver City,Entire guesthouse,2.0,6,479.0,1
+Culver City,Entire home,0.0,2,238.0,1
+Culver City,Entire home,1.0,1,161.1,1
+Culver City,Entire home,1.0,2,275.0,7
+Culver City,Entire home,1.0,3,284.0,7
+Culver City,Entire home,1.0,4,226.0,3
+Culver City,Entire home,2.0,3,356.0,3
+Culver City,Entire home,2.0,4,504.4,7
+Culver City,Entire home,2.0,5,340.0,3
+Culver City,Entire home,2.0,6,465.35,4
+Culver City,Entire home,3.0,6,562.5,9
+Culver City,Entire home,3.0,8,373.0,1
+Culver City,Entire home,3.0,16,898.0,1
+Culver City,Entire home,4.0,6,524.4,1
+Culver City,Entire home,4.0,10,1182.5,1
+Culver City,Entire home,4.0,16,619.86,1
+Culver City,Entire loft,0.0,3,227.0,1
+Culver City,Entire rental unit,0.0,2,214.0,1
+Culver City,Entire rental unit,1.0,1,152.33,1
+Culver City,Entire rental unit,1.0,2,232.0,11
+Culver City,Entire rental unit,1.0,3,247.0,3
+Culver City,Entire rental unit,2.0,4,271.25,3
+Culver City,Entire rental unit,2.0,5,302.0,4
+Culver City,Entire rental unit,2.0,6,332.0,3
+Culver City,Entire rental unit,3.0,6,397.78499999999997,2
+Culver City,Entire townhouse,1.0,3,287.25,1
+Culver City,Entire townhouse,2.0,4,397.0,1
+Culver City,Entire townhouse,2.0,6,489.0,1
+Culver City,Entire townhouse,4.0,8,666.5,1
+Culver City,Entire villa,5.0,10,976.25,1
+Culver City,Private room in condo,1.0,2,122.5,2
+Culver City,Private room in guest suite,1.0,2,174.0,1
+Culver City,Private room in home,1.0,1,107.25,1
+Culver City,Private room in home,1.0,2,147.5,6
+Culver City,Private room in home,1.0,3,353.4,1
+Culver City,Private room in rental unit,1.0,1,94.44,2
+Culver City,Private room in rental unit,1.0,2,134.33,1
+Culver City,Unique entire place,1.0,2,242.44,1
+Culver City,Unique private room,1.0,1,171.75,2
+Cypress Park,Entire bungalow,2.0,6,222.0,1
+Del Aire,Entire guest suite,1.0,1,104.81,1
+Del Aire,Entire guest suite,1.0,2,165.0,1
+Del Aire,Entire guesthouse,1.0,2,202.0,2
+Del Aire,Entire guesthouse,1.0,4,195.0,1
+Del Aire,Entire guesthouse,2.0,4,192.07,1
+Del Aire,Entire guesthouse,2.0,5,393.5,1
+Del Aire,Entire guesthouse,2.0,7,450.3,1
+Del Aire,Entire home,1.0,2,209.0,1
+Del Aire,Entire home,2.0,4,285.0,1
+Del Aire,Entire home,2.0,6,300.0,1
+Del Aire,Entire home,3.0,6,394.5,2
+Del Aire,Entire rental unit,2.0,5,474.0,1
+Del Aire,Private room in rental unit,1.0,1,126.0,1
+Del Aire,Tiny home,1.0,2,178.67,1
+Del Aire,Tiny home,1.0,3,156.5,1
+Del Aire,Tiny home,3.0,4,331.5,1
+Del Rey,Entire bungalow,1.0,3,188.67,1
+Del Rey,Entire guest suite,1.0,2,169.67,3
+Del Rey,Entire guest suite,1.0,3,241.0,1
+Del Rey,Entire guest suite,2.0,3,224.86,1
+Del Rey,Entire guest suite,2.0,4,539.0,1
+Del Rey,Entire guesthouse,0.0,2,224.5,3
+Del Rey,Entire guesthouse,1.0,2,252.25,2
+Del Rey,Entire guesthouse,2.0,5,326.0,1
+Del Rey,Entire home,1.0,2,190.9,3
+Del Rey,Entire home,1.0,3,316.28999999999996,2
+Del Rey,Entire home,1.0,4,237.19,1
+Del Rey,Entire home,2.0,4,373.375,2
+Del Rey,Entire home,2.0,5,310.67,1
+Del Rey,Entire home,2.0,6,430.5,1
+Del Rey,Entire home,3.0,6,407.5,5
+Del Rey,Entire home,3.0,8,404.17,3
+Del Rey,Entire home,4.0,8,1180.67,1
+Del Rey,Entire rental unit,1.0,2,255.92,2
+Del Rey,Private room in home,1.0,2,184.0,3
+Del Rey,Private room in home,2.0,4,288.5,1
+Diamond Bar,Entire guesthouse,3.0,6,406.86,1
+Diamond Bar,Entire home,5.0,13,468.0,1
+Diamond Bar,Room in hotel,1.0,2,148.87,2
+Downey,Entire guest suite,1.0,2,275.0,1
+Downey,Entire guest suite,1.0,3,166.0,1
+Downey,Entire guest suite,1.0,4,245.63,1
+Downey,Entire guesthouse,0.0,2,152.38,2
+Downey,Entire guesthouse,1.0,2,187.0,3
+Downey,Entire guesthouse,1.0,3,227.0,2
+Downey,Entire guesthouse,1.0,4,202.5,4
+Downey,Entire guesthouse,2.0,4,362.75,2
+Downey,Entire guesthouse,2.0,5,213.3,1
+Downey,Entire home,1.0,2,141.5,2
+Downey,Entire home,1.0,5,208.0,1
+Downey,Entire home,1.0,6,324.0,1
+Downey,Entire home,2.0,5,201.0,1
+Downey,Entire home,2.0,6,388.0,3
+Downey,Entire home,2.0,8,321.5,1
+Downey,Entire home,3.0,4,452.5,1
+Downey,Entire home,3.0,6,262.2,1
+Downey,Entire home,3.0,7,440.0,1
+Downey,Entire home,3.0,8,250.0,1
+Downey,Entire home,4.0,8,493.33,1
+Downey,Entire home,4.0,9,416.3,1
+Downey,Entire home,4.0,10,552.0,1
+Downey,Entire rental unit,1.0,2,132.0,1
+Downey,Entire rental unit,1.0,4,261.045,2
+Downey,Entire rental unit,1.0,5,137.0,1
+Downey,Entire rental unit,2.0,4,206.33,1
+Downey,Entire townhouse,3.0,6,374.67,1
+Downey,Private room in home,1.0,1,84.57,1
+Downey,Private room in home,1.0,2,94.5,9
+Downey,Private room in home,1.0,3,143.0,1
+Downey,Private room in rental unit,1.0,4,135.0,1
+Downey,Unique private room,1.0,2,135.0,3
+Downtown,Entire condo,1.0,2,268.5,5
+Downtown,Entire condo,1.0,3,211.83499999999998,2
+Downtown,Entire condo,1.0,4,271.25,10
+Downtown,Entire condo,2.0,5,473.5,1
+Downtown,Entire condo,2.0,6,343.5,2
+Downtown,Entire home,2.0,6,314.5,1
+Downtown,Entire loft,1.0,2,299.0,1
+Downtown,Entire loft,1.0,3,262.0,1
+Downtown,Entire loft,1.0,4,279.5,6
+Downtown,Entire loft,2.0,4,494.75,2
+Downtown,Entire rental unit,0.0,2,160.0,1
+Downtown,Entire rental unit,0.0,4,434.22,1
+Downtown,Entire rental unit,1.0,2,270.0,5
+Downtown,Entire rental unit,1.0,3,220.5,1
+Downtown,Entire rental unit,1.0,4,256.68,8
+Downtown,Private room in condo,1.0,2,143.0,1
+Downtown,Room in hotel,0.0,2,68.33,1
+Downtown,Room in hotel,0.0,3,82.5,1
+Downtown,Room in hotel,1.0,2,346.34,3
+Duarte,Entire guest suite,1.0,2,205.67,1
+Duarte,Entire guesthouse,1.0,1,105.0,1
+Duarte,Entire guesthouse,1.0,2,106.5,1
+Duarte,Entire guesthouse,1.0,3,134.33,1
+Duarte,Entire home,2.0,4,298.0,1
+Duarte,Entire home,2.0,6,244.5,1
+Duarte,Entire home,3.0,6,273.875,2
+Duarte,Entire home,3.0,8,419.02,2
+Duarte,Entire home,3.0,10,276.75,1
+Duarte,Private room in condo,1.0,1,73.2,1
+Duarte,Private room in guest suite,1.0,2,75.0,1
+Duarte,Private room in home,1.0,2,95.0,1
+Duarte,Private room in home,2.0,3,180.0,1
+Eagle Rock,Entire bungalow,1.0,3,203.5,1
+Eagle Rock,Entire guest suite,0.0,2,220.5,2
+Eagle Rock,Entire guest suite,0.0,4,262.0,1
+Eagle Rock,Entire guest suite,1.0,2,161.0,1
+Eagle Rock,Entire guest suite,1.0,3,171.575,2
+Eagle Rock,Entire guesthouse,0.0,2,142.5,2
+Eagle Rock,Entire guesthouse,0.0,4,242.0,1
+Eagle Rock,Entire guesthouse,1.0,2,237.5,3
+Eagle Rock,Entire home,0.0,2,219.0,1
+Eagle Rock,Entire home,1.0,2,192.5,1
+Eagle Rock,Entire home,1.0,3,600.0,1
+Eagle Rock,Entire home,2.0,3,142.8,2
+Eagle Rock,Entire home,2.0,4,359.38,1
+Eagle Rock,Entire home,3.0,4,630.6,1
+Eagle Rock,Entire home,3.0,6,1016.5,4
+Eagle Rock,Entire home,3.0,8,593.0,1
+Eagle Rock,Entire home,3.0,9,473.525,2
+Eagle Rock,Entire home,4.0,7,702.18,1
+Eagle Rock,Entire home,4.0,10,514.95,1
+Eagle Rock,Entire home,5.0,10,631.44,1
+Eagle Rock,Entire rental unit,1.0,2,167.0,1
+Eagle Rock,Entire rental unit,1.0,4,390.0,1
+Eagle Rock,Private room in guest suite,1.0,2,195.0,1
+East Hollywood,Entire guest suite,1.0,4,235.5,1
+East Hollywood,Entire guest suite,2.0,2,371.64,1
+East Hollywood,Entire guesthouse,1.0,2,290.0,1
+East Hollywood,Entire guesthouse,1.0,4,240.0,1
+East Hollywood,Entire guesthouse,2.0,5,361.0,1
+East Hollywood,Entire guesthouse,2.0,6,254.5,1
+East Hollywood,Entire home,2.0,4,304.75,1
+East Hollywood,Entire home,2.0,6,607.5,1
+East Hollywood,Entire home,3.0,6,699.165,2
+East Hollywood,Entire home,3.0,8,740.5,1
+East Hollywood,Entire home,4.0,9,703.0,1
+East Hollywood,Entire home,5.0,12,554.0,1
+East Hollywood,Entire rental unit,1.0,2,210.75,1
+East Hollywood,Entire rental unit,3.0,6,383.0,1
+East Hollywood,Entire rental unit,3.0,8,465.0,1
+East Hollywood,Private room in home,2.0,4,290.06,1
+East Hollywood,Unique private room,1.0,2,198.0,3
+East Los Angeles,Entire bungalow,2.0,6,288.0,1
+East Los Angeles,Entire guest suite,0.0,2,168.25,2
+East Los Angeles,Entire guest suite,0.0,3,201.0,1
+East Los Angeles,Entire guest suite,1.0,3,169.65,1
+East Los Angeles,Entire guest suite,2.0,4,172.0,1
+East Los Angeles,Entire guesthouse,0.0,2,215.0,3
+East Los Angeles,Entire guesthouse,1.0,1,93.33,1
+East Los Angeles,Entire guesthouse,1.0,2,203.0,3
+East Los Angeles,Entire guesthouse,1.0,3,173.5,1
+East Los Angeles,Entire guesthouse,1.0,4,166.0,1
+East Los Angeles,Entire home,0.0,2,202.5,1
+East Los Angeles,Entire home,1.0,2,170.0,7
+East Los Angeles,Entire home,1.0,3,204.23000000000002,2
+East Los Angeles,Entire home,1.0,4,188.0,2
+East Los Angeles,Entire home,1.0,6,167.67,1
+East Los Angeles,Entire home,2.0,4,254.58499999999998,4
+East Los Angeles,Entire home,2.0,5,238.0,2
+East Los Angeles,Entire home,2.0,6,203.25,6
+East Los Angeles,Entire home,2.0,7,261.0,1
+East Los Angeles,Entire home,3.0,5,207.0,1
+East Los Angeles,Entire home,3.0,6,280.21,5
+East Los Angeles,Entire home,3.0,7,314.0,1
+East Los Angeles,Entire home,3.0,8,346.79,4
+East Los Angeles,Entire home,5.0,11,452.5,1
+East Los Angeles,Entire home,6.0,16,983.5,2
+East Los Angeles,Entire rental unit,0.0,2,273.75,2
+East Los Angeles,Entire rental unit,1.0,2,215.495,6
+East Los Angeles,Entire rental unit,1.0,4,235.0,3
+East Los Angeles,Entire rental unit,2.0,3,304.5,1
+East Los Angeles,Entire rental unit,2.0,4,255.6,4
+East Los Angeles,Entire rental unit,2.0,6,201.21499999999997,2
+East Los Angeles,Entire rental unit,3.0,6,645.6,1
+East Los Angeles,Private room in home,1.0,2,94.0,5
+East Los Angeles,Private room in home,1.0,10,115.0,1
+East Los Angeles,Private room in home,2.0,4,228.47,1
+East Los Angeles,Tiny home,1.0,2,176.0,1
+East Los Angeles,Unique entire place,1.0,2,325.66,1
+East Los Angeles,Unique entire place,2.0,6,241.0,1
+East Pasadena,Entire bungalow,1.0,3,184.0,1
+East Pasadena,Entire bungalow,3.0,5,274.0,1
+East Pasadena,Entire guest suite,2.0,5,359.67,1
+East Pasadena,Entire guesthouse,1.0,3,204.33,1
+East Pasadena,Entire home,2.0,4,182.0,1
+East Pasadena,Entire home,2.0,6,200.0,1
+East Pasadena,Entire home,3.0,6,441.5,1
+East Pasadena,Entire home,3.0,8,427.12,2
+East Pasadena,Entire rental unit,1.0,3,189.8,1
+East Pasadena,Entire rental unit,1.0,4,228.0,1
+East Pasadena,Entire rental unit,2.0,4,220.9,1
+East Pasadena,Private room in home,1.0,1,80.0,1
+East San Gabriel,Camper/RV,1.0,3,104.0,1
+East San Gabriel,Entire guest suite,1.0,2,173.14,1
+East San Gabriel,Entire guest suite,1.0,3,175.33,1
+East San Gabriel,Entire guesthouse,1.0,1,145.0,1
+East San Gabriel,Entire guesthouse,1.0,3,172.0,3
+East San Gabriel,Entire guesthouse,1.0,4,137.74,1
+East San Gabriel,Entire guesthouse,2.0,4,248.67,1
+East San Gabriel,Entire home,2.0,4,175.45999999999998,2
+East San Gabriel,Entire home,2.0,5,726.0,1
+East San Gabriel,Entire home,2.0,6,257.0,3
+East San Gabriel,Entire home,3.0,4,225.0,1
+East San Gabriel,Entire home,3.0,5,260.25,1
+East San Gabriel,Entire home,3.0,8,411.0,1
+East San Gabriel,Entire home,5.0,12,764.0,1
+East San Gabriel,Entire rental unit,1.0,2,204.22,1
+East San Gabriel,Entire townhouse,1.0,2,194.0,1
+East San Gabriel,Private room in guest suite,1.0,1,59.2,1
+East San Gabriel,Private room in home,1.0,2,109.5,3
+East San Gabriel,Private room in home,1.0,3,118.0,1
+East San Gabriel,Tiny home,1.0,2,160.0,1
+Echo Park,Entire bungalow,1.0,2,454.67,1
+Echo Park,Entire bungalow,2.0,4,369.74,1
+Echo Park,Entire cottage,1.0,2,318.67,1
+Echo Park,Entire cottage,2.0,4,589.0,1
+Echo Park,Entire cottage,2.0,5,234.62,1
+Echo Park,Entire guest suite,1.0,2,176.75,2
+Echo Park,Entire guest suite,1.0,4,195.0,1
+Echo Park,Entire guesthouse,0.0,2,373.0,1
+Echo Park,Entire guesthouse,1.0,2,236.67,1
+Echo Park,Entire guesthouse,1.0,4,403.18,2
+Echo Park,Entire home,1.0,2,330.0,5
+Echo Park,Entire home,1.0,4,484.5,1
+Echo Park,Entire home,2.0,3,455.0,1
+Echo Park,Entire home,2.0,4,440.9,6
+Echo Park,Entire home,2.0,5,239.535,2
+Echo Park,Entire home,2.0,6,527.8199999999999,4
+Echo Park,Entire home,3.0,4,320.0,1
+Echo Park,Entire home,3.0,6,588.92,1
+Echo Park,Entire home,3.0,8,513.44,1
+Echo Park,Entire home,4.0,8,570.59,1
+Echo Park,Entire rental unit,1.0,2,395.23,2
+Echo Park,Entire rental unit,1.0,3,308.0,1
+Echo Park,Entire townhouse,4.0,10,595.0,1
+Echo Park,Private room in home,1.0,2,238.33,3
+Echo Park,Unique entire place,1.0,2,396.5,1
+El Monte,Entire guesthouse,1.0,2,147.4,3
+El Monte,Entire guesthouse,1.0,4,154.5,1
+El Monte,Entire guesthouse,2.0,5,297.05,1
+El Monte,Entire home,0.0,2,115.83,1
+El Monte,Entire home,1.0,2,132.5,2
+El Monte,Entire home,1.0,4,182.91500000000002,2
+El Monte,Entire home,2.0,5,233.8,1
+El Monte,Entire home,3.0,4,179.67,1
+El Monte,Entire home,3.0,6,326.25,2
+El Monte,Entire home,3.0,7,230.0,1
+El Monte,Entire home,3.0,8,301.75,2
+El Monte,Entire home,4.0,9,413.0,1
+El Monte,Entire home,4.0,11,328.5,1
+El Monte,Entire home,5.0,10,448.0,1
+El Monte,Entire home,5.0,14,580.0,1
+El Monte,Entire rental unit,1.0,2,118.05,4
+El Monte,Entire rental unit,1.0,4,197.0,1
+El Monte,Entire rental unit,2.0,4,243.53,1
+El Monte,Private room in home,1.0,1,71.73,1
+El Monte,Private room in home,1.0,2,94.0,4
+El Monte,Private room in home,1.0,3,83.0,1
+El Monte,Private room in home,1.0,4,158.0,1
+El Monte,Private room in townhouse,1.0,3,115.67,1
+El Monte,Unique entire place,1.0,2,178.0,1
+El Monte,Unique private room,1.0,1,73.5,1
+El Monte,Unique private room,1.0,4,139.0,1
+El Monte,Unique private room,2.0,2,102.0,1
+El Segundo,Entire guest suite,1.0,2,153.5,1
+El Segundo,Entire guesthouse,1.0,2,154.75,1
+El Segundo,Entire guesthouse,1.0,4,325.94,1
+El Segundo,Entire home,2.0,6,325.24,1
+El Segundo,Entire rental unit,1.0,3,293.0,1
+El Segundo,Entire rental unit,1.0,4,1189.0,1
+El Segundo,Private room in guest suite,0.0,4,148.8,1
+El Segundo,Private room in home,1.0,2,160.5,3
+El Segundo,Room in hotel,1.0,4,230.0,1
+El Sereno,Entire condo,1.0,2,248.0,1
+El Sereno,Entire guesthouse,1.0,2,183.16500000000002,2
+El Sereno,Entire home,1.0,2,94.0,1
+El Sereno,Entire home,1.0,3,142.0,1
+El Sereno,Entire home,2.0,2,183.63,1
+El Sereno,Entire home,3.0,8,361.67,1
+El Sereno,Entire home,4.0,6,254.96,1
+El Sereno,Entire home,5.0,8,745.5,1
+El Sereno,Private room in home,1.0,2,114.0,1
+El Sereno,Unique private room,1.0,2,164.0,1
+Elysian Valley,Entire guesthouse,1.0,2,195.0,1
+Elysian Valley,Entire home,2.0,4,483.5,1
+Elysian Valley,Entire home,2.0,5,404.5,1
+Elysian Valley,Entire home,2.0,6,400.0,1
+Elysian Valley,Private room in home,1.0,1,187.0,1
+Encino,Entire guest suite,0.0,1,160.5,1
+Encino,Entire guest suite,1.0,3,200.0,1
+Encino,Entire guesthouse,1.0,4,362.5,1
+Encino,Entire guesthouse,2.0,4,263.0,1
+Encino,Entire guesthouse,3.0,4,307.6,1
+Encino,Entire home,2.0,5,349.75,2
+Encino,Entire home,2.0,6,407.5,1
+Encino,Entire home,3.0,6,437.5,2
+Encino,Entire home,3.0,8,377.62,1
+Encino,Entire home,3.0,9,478.0,1
+Encino,Entire home,4.0,6,1728.0,1
+Encino,Entire home,4.0,8,1255.3,3
+Encino,Entire home,4.0,10,1033.33,1
+Encino,Entire home,5.0,15,820.0,1
+Encino,Entire townhouse,1.0,2,206.0,1
+Encino,Entire villa,6.0,10,1386.5,1
+Encino,Private room in home,0.0,4,135.0,1
+Encino,Private room in home,1.0,2,154.25,2
+Encino,Private room in home,1.0,3,130.0,1
+Encino,Room in hotel,2.0,6,385.0,1
+Exposition Park,Entire guesthouse,2.0,6,310.0,1
+Exposition Park,Entire home,2.0,4,377.0,1
+Exposition Park,Entire home,4.0,10,537.33,1
+Fairfax,Entire guest suite,1.0,2,379.62,1
+Fairfax,Entire home,2.0,4,466.52,1
+Fairfax,Entire home,3.0,5,810.68,1
+Fairfax,Entire home,3.0,6,735.5,1
+Fairfax,Entire home,4.0,10,602.0,1
+Fairfax,Entire home,4.0,14,766.0,1
+Fairfax,Entire home,5.0,14,912.0,1
+Fairfax,Entire home,6.0,16,1031.67,1
+Fairfax,Entire rental unit,1.0,2,209.0,3
+Fairfax,Entire rental unit,1.0,4,201.0,1
+Fairfax,Entire rental unit,2.0,6,323.5,1
+Fairfax,Entire rental unit,3.0,6,573.3,1
+Fairfax,Private room in townhouse,1.0,1,188.67,1
+Florence-Firestone,Entire home,2.0,4,325.0,1
+Florence-Firestone,Entire home,2.0,5,217.0,3
+Florence-Firestone,Entire home,2.0,6,224.75,2
+Florence-Firestone,Entire home,3.0,7,513.2,2
+Florence-Firestone,Entire home,3.0,10,224.81,1
+Florence-Firestone,Entire rental unit,1.0,3,240.0,1
+Florence-Firestone,Entire rental unit,1.0,4,167.13,1
+Gardena,Camper/RV,1.0,1,95.0,1
+Gardena,Entire guest suite,1.0,2,159.84,1
+Gardena,Entire guesthouse,0.0,3,186.25,2
+Gardena,Entire guesthouse,1.0,2,162.6,2
+Gardena,Entire home,1.0,4,221.0,1
+Gardena,Entire home,1.0,5,243.2,1
+Gardena,Entire home,2.0,5,281.0,2
+Gardena,Entire home,3.0,6,303.565,4
+Gardena,Entire home,3.0,7,386.65,1
+Gardena,Entire home,4.0,8,367.5,1
+Gardena,Entire home,5.0,10,415.5,1
+Gardena,Entire rental unit,1.0,3,229.0,1
+Gardena,Private room in home,0.0,3,103.0,1
+Gardena,Private room in home,1.0,1,94.25,6
+Gardena,Private room in home,1.0,2,107.67,3
+Gardena,Private room in rental unit,1.0,2,139.0,1
+Gardena,Tiny home,1.0,2,150.0,1
+Gardena,Unique private room,1.0,2,177.0,1
+Glassell Park,Entire bungalow,2.0,5,305.67,1
+Glassell Park,Entire guest suite,0.0,2,205.5,1
+Glassell Park,Entire guest suite,0.0,3,210.33,1
+Glassell Park,Entire guesthouse,1.0,2,319.985,2
+Glassell Park,Entire home,1.0,2,165.3,3
+Glassell Park,Entire home,2.0,4,585.0,3
+Glassell Park,Entire home,2.0,6,415.99,2
+Glassell Park,Entire home,3.0,6,598.33,3
+Glassell Park,Entire rental unit,1.0,2,358.5,1
+Glassell Park,Entire rental unit,2.0,3,309.02,1
+Glassell Park,Entire townhouse,3.0,6,558.33,1
+Glendale,Entire bungalow,2.0,4,315.2,2
+Glendale,Entire condo,1.0,2,287.0,1
+Glendale,Entire condo,2.0,4,330.33,1
+Glendale,Entire guest suite,0.0,1,166.0,1
+Glendale,Entire guest suite,0.0,2,300.0,1
+Glendale,Entire guest suite,0.0,3,285.0,1
+Glendale,Entire guest suite,1.0,1,121.0,1
+Glendale,Entire guest suite,1.0,2,208.33,5
+Glendale,Entire guest suite,1.0,4,186.0,1
+Glendale,Entire guest suite,2.0,5,239.0,1
+Glendale,Entire guest suite,3.0,8,568.4,1
+Glendale,Entire guesthouse,0.0,2,260.18,4
+Glendale,Entire guesthouse,0.0,3,372.5,1
+Glendale,Entire guesthouse,0.0,4,258.0,1
+Glendale,Entire guesthouse,1.0,2,149.0,3
+Glendale,Entire guesthouse,1.0,3,203.66,2
+Glendale,Entire guesthouse,1.0,4,214.0,1
+Glendale,Entire guesthouse,2.0,3,152.5,1
+Glendale,Entire guesthouse,2.0,4,305.26,1
+Glendale,Entire home,0.0,2,218.0,1
+Glendale,Entire home,1.0,2,215.5,3
+Glendale,Entire home,1.0,3,216.5,1
+Glendale,Entire home,1.0,4,237.0,3
+Glendale,Entire home,2.0,3,288.67,1
+Glendale,Entire home,2.0,4,356.5,4
+Glendale,Entire home,2.0,5,371.0,1
+Glendale,Entire home,2.0,6,261.55,3
+Glendale,Entire home,3.0,5,500.0,1
+Glendale,Entire home,3.0,6,444.47,6
+Glendale,Entire home,3.0,7,666.765,2
+Glendale,Entire home,3.0,8,389.5,2
+Glendale,Entire home,4.0,6,662.0,1
+Glendale,Entire home,4.0,10,443.84,3
+Glendale,Entire home,4.0,12,911.16,1
+Glendale,Entire rental unit,0.0,1,103.0,1
+Glendale,Entire rental unit,0.0,2,141.96,3
+Glendale,Entire rental unit,0.0,3,175.0,1
+Glendale,Entire rental unit,0.0,4,230.0,1
+Glendale,Entire rental unit,1.0,1,127.5,1
+Glendale,Entire rental unit,1.0,2,307.33500000000004,6
+Glendale,Entire rental unit,1.0,3,254.8,5
+Glendale,Entire rental unit,1.0,4,205.65,6
+Glendale,Entire rental unit,1.0,5,215.21,1
+Glendale,Entire rental unit,2.0,5,423.5,1
+Glendale,Entire rental unit,2.0,6,333.375,6
+Glendale,Entire rental unit,2.0,8,344.0,2
+Glendale,Entire townhouse,2.0,5,211.34,1
+Glendale,Entire townhouse,2.0,6,236.0,1
+Glendale,Private room in condo,1.0,2,105.5,1
+Glendale,Private room in guest suite,0.0,4,206.0,1
+Glendale,Private room in guest suite,1.0,2,161.5,1
+Glendale,Private room in guest suite,1.0,4,218.0,1
+Glendale,Private room in home,1.0,1,95.0,1
+Glendale,Private room in home,1.0,2,103.0,8
+Glendale,Private room in home,4.0,2,195.0,1
+Glendale,Private room in rental unit,1.0,1,146.5,2
+Glendale,Private room in rental unit,1.0,2,150.5,2
+Glendale,Room in hotel,1.0,2,166.75,2
+Glendale,Unique entire place,1.0,3,188.66,1
+Glendora,Entire bungalow,2.0,4,174.0,1
+Glendora,Entire guest suite,0.0,2,146.67,1
+Glendora,Entire guest suite,1.0,2,213.5,1
+Glendora,Entire guesthouse,0.0,2,150.0,1
+Glendora,Entire guesthouse,1.0,2,138.125,2
+Glendora,Entire home,1.0,4,296.0,1
+Glendora,Entire home,2.0,4,244.5,1
+Glendora,Entire home,2.0,5,245.25,1
+Glendora,Entire home,2.0,6,301.5,1
+Glendora,Entire home,3.0,6,386.25,4
+Glendora,Entire home,3.0,7,250.4,1
+Glendora,Entire home,3.0,8,387.5,4
+Glendora,Entire home,3.0,10,372.0,1
+Glendora,Entire home,4.0,7,252.5,1
+Glendora,Entire home,4.0,10,342.72,1
+Glendora,Entire home,4.0,12,359.47,1
+Glendora,Entire home,4.0,14,484.12,1
+Glendora,Entire home,5.0,10,503.33,1
+Glendora,Private room in home,1.0,1,51.04,1
+Glendora,Private room in home,1.0,2,128.0,3
+Glendora,Room in hotel,1.0,2,154.0,1
+Glendora,Tiny home,1.0,4,113.5,1
+Glendora,Unique private room,1.0,2,99.035,2
+Gramercy Park,Entire guest suite,1.0,3,145.67,1
+Gramercy Park,Entire guest suite,1.0,4,171.5,1
+Gramercy Park,Entire home,1.0,4,177.5,1
+Gramercy Park,Entire home,2.0,4,367.0,1
+Gramercy Park,Entire home,2.0,5,254.6,1
+Gramercy Park,Entire home,2.0,6,194.0,1
+Gramercy Park,Entire home,3.0,6,460.20000000000005,2
+Gramercy Park,Entire home,3.0,7,269.0,1
+Gramercy Park,Entire home,3.0,8,394.15999999999997,2
+Gramercy Park,Entire home,4.0,8,441.725,2
+Gramercy Park,Private room in home,1.0,2,134.0,1
+Granada Hills,Entire home,2.0,4,229.0,1
+Granada Hills,Entire home,3.0,6,502.5,1
+Granada Hills,Entire home,3.0,7,500.0,1
+Granada Hills,Entire home,3.0,10,399.0,1
+Granada Hills,Entire home,4.0,8,481.12,1
+Granada Hills,Entire home,4.0,12,382.25,1
+Granada Hills,Entire home,7.0,16,841.5,1
+Granada Hills,Private room in home,1.0,2,106.0,1
+Granada Hills,Private room in home,1.0,3,170.0,1
+Hacienda Heights,Entire condo,1.0,3,156.33,1
+Hacienda Heights,Entire guest suite,1.0,2,125.0,1
+Hacienda Heights,Entire guest suite,1.0,3,199.0,1
+Hacienda Heights,Entire guest suite,3.0,5,317.0,1
+Hacienda Heights,Entire guesthouse,0.0,1,80.0,1
+Hacienda Heights,Entire guesthouse,0.0,2,126.5,1
+Hacienda Heights,Entire guesthouse,1.0,2,83.0,1
+Hacienda Heights,Entire guesthouse,1.0,4,247.25,2
+Hacienda Heights,Entire guesthouse,1.0,5,290.0,1
+Hacienda Heights,Entire guesthouse,2.0,4,227.0,3
+Hacienda Heights,Entire guesthouse,3.0,6,264.0,1
+Hacienda Heights,Entire home,1.0,2,191.6,1
+Hacienda Heights,Entire home,1.0,3,164.0,1
+Hacienda Heights,Entire home,2.0,4,184.25,2
+Hacienda Heights,Entire home,2.0,6,269.5,1
+Hacienda Heights,Entire home,3.0,6,343.33,5
+Hacienda Heights,Entire home,3.0,8,420.5,3
+Hacienda Heights,Entire home,4.0,8,524.0,1
+Hacienda Heights,Entire home,4.0,9,292.62,1
+Hacienda Heights,Entire home,4.0,10,521.85,2
+Hacienda Heights,Entire home,4.0,13,371.6,1
+Hacienda Heights,Entire home,5.0,12,505.75,2
+Hacienda Heights,Entire home,5.0,13,895.47,1
+Hacienda Heights,Entire home,5.0,14,742.0,1
+Hacienda Heights,Entire home,5.0,16,583.0,1
+Hacienda Heights,Entire villa,2.0,6,239.5,1
+Hacienda Heights,Entire villa,4.0,10,806.08,1
+Hacienda Heights,Entire villa,5.0,10,639.0,1
+Hacienda Heights,Entire villa,7.0,16,740.0,1
+Hacienda Heights,Private room in home,1.0,1,78.5,1
+Hacienda Heights,Private room in home,1.0,2,84.5,3
+Hacienda Heights,Unique entire place,1.0,4,221.0,1
+Hacienda Heights,Unique private room,1.0,2,88.5,1
+Hancock Park,Entire guesthouse,0.0,2,344.0,1
+Hancock Park,Entire guesthouse,1.0,2,269.0,1
+Hancock Park,Entire guesthouse,1.0,3,297.0,1
+Hancock Park,Entire home,1.0,3,456.5,1
+Hancock Park,Entire home,3.0,8,439.8,1
+Hancock Park,Private room in home,1.0,1,153.33,1
+Harbor City,Entire guest suite,1.0,3,194.0,1
+Harbor City,Entire home,3.0,7,454.0,1
+Harbor Gateway,Entire home,3.0,6,330.67,1
+Harbor Gateway,Entire home,3.0,7,405.0,1
+Harvard Heights,Entire home,3.0,4,850.0,1
+Harvard Heights,Entire home,3.0,5,333.0,1
+Harvard Heights,Entire home,3.0,10,225.0,1
+Harvard Heights,Entire home,4.0,8,492.0,1
+Harvard Heights,Private room in home,1.0,2,109.0,1
+Hawthorne,Entire bungalow,1.0,3,246.5,1
+Hawthorne,Entire condo,3.0,9,445.43,1
+Hawthorne,Entire cottage,1.0,2,177.0,1
+Hawthorne,Entire guest suite,0.0,1,101.93,1
+Hawthorne,Entire guest suite,0.0,3,117.5,1
+Hawthorne,Entire guest suite,0.0,4,137.5,1
+Hawthorne,Entire guest suite,1.0,2,165.33,3
+Hawthorne,Entire guest suite,1.0,3,144.88,2
+Hawthorne,Entire guest suite,1.0,4,188.0,1
+Hawthorne,Entire guesthouse,1.0,2,148.43,2
+Hawthorne,Entire guesthouse,1.0,3,191.0,2
+Hawthorne,Entire guesthouse,1.0,4,173.6,1
+Hawthorne,Entire guesthouse,2.0,6,230.0,2
+Hawthorne,Entire guesthouse,3.0,6,266.25,2
+Hawthorne,Entire home,0.0,2,196.67,1
+Hawthorne,Entire home,0.0,3,101.33,1
+Hawthorne,Entire home,1.0,3,178.0,3
+Hawthorne,Entire home,1.0,4,282.0,1
+Hawthorne,Entire home,1.0,6,188.55,1
+Hawthorne,Entire home,2.0,4,203.5,4
+Hawthorne,Entire home,2.0,5,313.25,2
+Hawthorne,Entire home,2.0,6,333.5,6
+Hawthorne,Entire home,2.0,7,384.0,1
+Hawthorne,Entire home,2.0,8,278.75,2
+Hawthorne,Entire home,3.0,6,311.5,7
+Hawthorne,Entire home,3.0,8,262.61,2
+Hawthorne,Entire home,3.0,10,725.0,1
+Hawthorne,Entire home,4.0,8,438.25,2
+Hawthorne,Entire home,4.0,10,711.76,1
+Hawthorne,Entire rental unit,0.0,3,120.0,1
+Hawthorne,Entire rental unit,1.0,2,184.75,4
+Hawthorne,Entire rental unit,1.0,3,107.67,1
+Hawthorne,Entire rental unit,1.0,4,240.16500000000002,6
+Hawthorne,Entire rental unit,1.0,5,174.99,1
+Hawthorne,Entire rental unit,2.0,2,291.0,1
+Hawthorne,Entire rental unit,2.0,4,208.0,1
+Hawthorne,Entire rental unit,2.0,6,302.93,2
+Hawthorne,Entire villa,1.0,4,166.57,1
+Hawthorne,Private room in guest suite,1.0,2,191.59,1
+Hawthorne,Private room in guest suite,1.0,3,220.1,1
+Hawthorne,Private room in home,1.0,1,92.5,3
+Hawthorne,Private room in home,1.0,2,110.5,8
+Hawthorne,Private room in home,1.0,3,74.0,1
+Hawthorne,Private room in rental unit,1.0,2,72.0,1
+Hawthorne,Room in hotel,1.0,2,236.5,2
+Hawthorne,Unique entire place,1.0,4,250.88,1
+Hermosa Beach,Entire condo,0.0,4,314.0,1
+Hermosa Beach,Entire condo,2.0,4,651.33,1
+Hermosa Beach,Entire condo,2.0,6,415.33,1
+Hermosa Beach,Entire cottage,1.0,3,248.33,1
+Hermosa Beach,Entire guest suite,1.0,2,244.5,1
+Hermosa Beach,Entire guesthouse,1.0,4,207.14,1
+Hermosa Beach,Entire home,1.0,2,416.91499999999996,2
+Hermosa Beach,Entire home,1.0,4,240.0,1
+Hermosa Beach,Entire home,2.0,3,607.65,2
+Hermosa Beach,Entire home,2.0,4,762.5,1
+Hermosa Beach,Entire home,2.0,5,400.25,2
+Hermosa Beach,Entire home,2.0,6,434.5,2
+Hermosa Beach,Entire home,3.0,4,571.0999999999999,2
+Hermosa Beach,Entire home,3.0,5,688.275,2
+Hermosa Beach,Entire home,3.0,6,560.38,4
+Hermosa Beach,Entire home,3.0,8,675.0,3
+Hermosa Beach,Entire home,3.0,10,1275.0,1
+Hermosa Beach,Entire home,4.0,6,533.0,1
+Hermosa Beach,Entire home,4.0,7,1310.33,1
+Hermosa Beach,Entire home,5.0,10,1671.5,1
+Hermosa Beach,Entire rental unit,0.0,2,265.75,1
+Hermosa Beach,Entire rental unit,1.0,2,412.0,5
+Hermosa Beach,Entire rental unit,1.0,4,378.89,9
+Hermosa Beach,Entire rental unit,2.0,3,366.86,1
+Hermosa Beach,Entire rental unit,2.0,4,469.0,7
+Hermosa Beach,Entire rental unit,2.0,5,426.15999999999997,2
+Hermosa Beach,Entire rental unit,3.0,4,1006.27,1
+Hermosa Beach,Entire rental unit,3.0,6,373.5,1
+Hermosa Beach,Entire townhouse,0.0,2,288.4,1
+Hermosa Beach,Entire townhouse,1.0,4,397.5,1
+Hermosa Beach,Entire townhouse,2.0,6,673.21,1
+Hermosa Beach,Entire townhouse,3.0,7,597.85,2
+Hermosa Beach,Entire villa,3.0,8,922.0,1
+Hermosa Beach,Private room in home,1.0,1,104.7,2
+Hermosa Beach,Private room in home,1.0,2,161.33,3
+Hermosa Beach,Private room in rental unit,1.0,1,94.5,1
+Hermosa Beach,Private room in rental unit,1.0,2,154.67,1
+Hermosa Beach,Private room in rental unit,1.0,3,190.0,1
+Highland Park,Entire bungalow,3.0,6,504.45,1
+Highland Park,Entire cottage,0.0,2,161.0,1
+Highland Park,Entire guest suite,0.0,1,212.0,1
+Highland Park,Entire guest suite,0.0,2,236.6,1
+Highland Park,Entire guest suite,0.0,3,221.5,1
+Highland Park,Entire guest suite,1.0,2,272.0,3
+Highland Park,Entire guest suite,1.0,3,189.0,1
+Highland Park,Entire guesthouse,0.0,2,252.0,1
+Highland Park,Entire guesthouse,1.0,2,223.5,1
+Highland Park,Entire guesthouse,1.0,3,233.0,1
+Highland Park,Entire home,0.0,2,190.45,2
+Highland Park,Entire home,1.0,4,259.21,2
+Highland Park,Entire home,2.0,2,327.0,1
+Highland Park,Entire home,2.0,4,448.5,10
+Highland Park,Entire home,2.0,5,345.05,2
+Highland Park,Entire home,2.0,6,516.0,1
+Highland Park,Entire home,3.0,5,784.05,1
+Highland Park,Entire home,3.0,6,432.345,2
+Highland Park,Entire home,3.0,7,410.0,1
+Highland Park,Entire home,3.0,9,665.33,1
+Highland Park,Entire home,4.0,8,382.0,1
+Highland Park,Entire home,4.0,9,440.0,1
+Highland Park,Entire home,4.0,10,499.0,1
+Highland Park,Entire loft,0.0,2,175.5,1
+Highland Park,Entire rental unit,1.0,2,275.0,1
+Highland Park,Private room in guest suite,1.0,2,244.0,1
+Highland Park,Private room in home,1.0,1,243.0,1
+Highland Park,Private room in home,1.0,2,143.0,1
+Highland Park,Tiny home,1.0,2,283.74,1
+Highland Park,Tiny home,1.0,3,228.5,1
+Historic South-Central,Entire home,2.0,7,320.3,2
+Historic South-Central,Entire home,3.0,8,259.0,1
+Hollywood,Entire bungalow,0.0,2,311.75,1
+Hollywood,Entire bungalow,1.0,3,225.0,1
+Hollywood,Entire bungalow,1.0,4,281.46,1
+Hollywood,Entire condo,2.0,4,349.0,1
+Hollywood,Entire guest suite,0.0,2,209.22,1
+Hollywood,Entire guest suite,1.0,2,238.0,1
+Hollywood,Entire guest suite,1.0,3,235.98,1
+Hollywood,Entire guesthouse,0.0,2,369.24,1
+Hollywood,Entire guesthouse,1.0,3,258.67,1
+Hollywood,Entire home,1.0,2,253.0,1
+Hollywood,Entire home,1.0,3,235.0,1
+Hollywood,Entire home,1.0,4,374.0,1
+Hollywood,Entire home,2.0,4,832.17,1
+Hollywood,Entire home,2.0,5,275.5,1
+Hollywood,Entire home,3.0,5,347.67,1
+Hollywood,Entire home,3.0,7,480.33000000000004,2
+Hollywood,Entire home,4.0,7,899.0,1
+Hollywood,Entire home,4.0,8,906.33,1
+Hollywood,Entire home,4.0,10,602.0,1
+Hollywood,Entire home,5.0,10,1205.0,1
+Hollywood,Entire rental unit,0.0,4,243.5,1
+Hollywood,Entire rental unit,1.0,2,221.2,2
+Hollywood,Entire rental unit,1.0,3,273.0,7
+Hollywood,Entire rental unit,1.0,4,258.2,3
+Hollywood,Entire rental unit,2.0,5,234.24,3
+Hollywood,Entire rental unit,2.0,6,321.5,2
+Hollywood,Entire rental unit,3.0,8,543.25,2
+Hollywood,Entire townhouse,3.0,8,449.595,2
+Hollywood,Private room in guest suite,1.0,2,286.25,1
+Hollywood,Private room in home,1.0,2,181.76999999999998,2
+Hollywood,Private room in townhouse,1.0,2,211.0,1
+Hollywood,Room in hotel,1.0,2,294.0,1
+Hollywood,Room in hotel,1.0,4,356.0,1
+Hollywood,Unique private room,1.0,2,175.59,2
+Hollywood Hills,Entire guest suite,0.0,2,183.5,3
+Hollywood Hills,Entire guest suite,1.0,2,339.25,4
+Hollywood Hills,Entire guest suite,1.0,3,243.5,2
+Hollywood Hills,Entire guest suite,1.0,4,336.0,1
+Hollywood Hills,Entire guest suite,2.0,4,455.0,3
+Hollywood Hills,Entire guesthouse,1.0,2,225.83499999999998,4
+Hollywood Hills,Entire guesthouse,1.0,3,264.84000000000003,2
+Hollywood Hills,Entire home,1.0,2,330.0,3
+Hollywood Hills,Entire home,2.0,2,493.5,1
+Hollywood Hills,Entire home,2.0,3,464.8,1
+Hollywood Hills,Entire home,2.0,4,566.0,17
+Hollywood Hills,Entire home,2.0,5,484.0,1
+Hollywood Hills,Entire home,3.0,5,675.0,3
+Hollywood Hills,Entire home,3.0,6,605.6,9
+Hollywood Hills,Entire home,3.0,7,733.335,2
+Hollywood Hills,Entire home,3.0,8,652.0,2
+Hollywood Hills,Entire home,3.0,9,769.5,1
+Hollywood Hills,Entire home,3.0,10,459.5,1
+Hollywood Hills,Entire home,4.0,6,1455.0,1
+Hollywood Hills,Entire home,4.0,8,758.75,6
+Hollywood Hills,Entire home,4.0,10,859.0,2
+Hollywood Hills,Entire home,4.0,14,907.89,1
+Hollywood Hills,Entire home,4.0,16,603.5,1
+Hollywood Hills,Entire home,5.0,10,689.0,1
+Hollywood Hills,Entire home,6.0,10,1045.67,1
+Hollywood Hills,Entire rental unit,0.0,2,218.0,1
+Hollywood Hills,Entire rental unit,0.0,3,480.0,1
+Hollywood Hills,Entire rental unit,1.0,2,226.83499999999998,2
+Hollywood Hills,Entire townhouse,3.0,6,595.0,1
+Hollywood Hills,Entire villa,2.0,4,943.5,1
+Hollywood Hills,Entire villa,3.0,5,912.2,1
+Hollywood Hills,Entire villa,3.0,6,1402.0,1
+Hollywood Hills,Entire villa,4.0,8,771.0,1
+Hollywood Hills,Entire villa,4.0,10,960.5,1
+Hollywood Hills,Entire villa,4.0,14,469.5,1
+Hollywood Hills,Private room in guest suite,1.0,2,147.0,1
+Hollywood Hills,Private room in home,1.0,2,251.5,4
+Hollywood Hills,Private room in home,1.0,4,223.5,1
+Hollywood Hills,Private room in rental unit,1.0,1,232.5,1
+Hollywood Hills,Unique entire place,2.0,3,418.5,1
+Hollywood Hills,Unique private room,0.0,2,177.5,1
+Hollywood Hills,Unique private room,1.0,3,320.0,1
+Hollywood Hills,Unique private room,2.0,4,554.04,1
+Hollywood Hills West,Entire bungalow,2.0,3,332.5,1
+Hollywood Hills West,Entire guest suite,0.0,2,230.33,3
+Hollywood Hills West,Entire guest suite,1.0,2,226.5,2
+Hollywood Hills West,Entire guest suite,1.0,5,320.7,1
+Hollywood Hills West,Entire guesthouse,0.0,2,323.67,1
+Hollywood Hills West,Entire guesthouse,1.0,2,320.0,5
+Hollywood Hills West,Entire guesthouse,1.0,4,419.0,1
+Hollywood Hills West,Entire guesthouse,2.0,6,314.0,1
+Hollywood Hills West,Entire home,0.0,3,291.0,1
+Hollywood Hills West,Entire home,1.0,2,751.0,4
+Hollywood Hills West,Entire home,1.0,4,347.0,1
+Hollywood Hills West,Entire home,2.0,3,569.5,3
+Hollywood Hills West,Entire home,2.0,4,550.0,7
+Hollywood Hills West,Entire home,2.0,6,780.3,7
+Hollywood Hills West,Entire home,3.0,4,686.0,3
+Hollywood Hills West,Entire home,3.0,6,729.0,9
+Hollywood Hills West,Entire home,3.0,8,727.26,2
+Hollywood Hills West,Entire home,4.0,6,1149.25,2
+Hollywood Hills West,Entire home,4.0,8,1005.835,4
+Hollywood Hills West,Entire home,4.0,10,1387.4,2
+Hollywood Hills West,Entire home,5.0,13,1436.33,1
+Hollywood Hills West,Entire rental unit,1.0,2,398.0,1
+Hollywood Hills West,Entire rental unit,2.0,6,279.0,1
+Hollywood Hills West,Entire villa,3.0,6,1300.0,7
+Hollywood Hills West,Entire villa,3.0,8,1367.0,1
+Hollywood Hills West,Entire villa,4.0,6,968.33,1
+Hollywood Hills West,Entire villa,4.0,8,1402.0,1
+Hollywood Hills West,Entire villa,5.0,6,640.53,1
+Hollywood Hills West,Private room in guest suite,1.0,2,257.835,2
+Hollywood Hills West,Private room in home,1.0,2,265.5,5
+Hollywood Hills West,Private room in home,2.0,4,420.0,1
+Hyde Park,Entire bungalow,0.0,2,137.5,1
+Hyde Park,Entire cottage,0.0,2,210.0,1
+Hyde Park,Entire guest suite,0.0,2,204.0,2
+Hyde Park,Entire guesthouse,1.0,2,166.9,1
+Hyde Park,Entire guesthouse,1.0,4,258.5,1
+Hyde Park,Entire home,2.0,4,332.16999999999996,2
+Hyde Park,Entire home,2.0,5,258.5,1
+Hyde Park,Entire home,2.0,6,290.5,1
+Hyde Park,Entire home,3.0,5,300.0,1
+Hyde Park,Entire home,3.0,6,387.25,4
+Hyde Park,Entire home,3.0,7,233.33,1
+Hyde Park,Entire home,3.0,8,326.78,2
+Hyde Park,Entire home,4.0,10,689.0,1
+Hyde Park,Entire home,4.0,12,637.0,1
+Hyde Park,Private room in home,1.0,1,149.0,1
+Hyde Park,Private room in home,1.0,2,215.95,4
+Hyde Park,Tiny home,1.0,2,160.0,1
+Inglewood,Entire bungalow,3.0,6,525.01,1
+Inglewood,Entire condo,1.0,4,250.0,1
+Inglewood,Entire guest suite,0.0,4,230.0,1
+Inglewood,Entire guest suite,1.0,4,241.5,1
+Inglewood,Entire guesthouse,0.0,2,271.0,2
+Inglewood,Entire guesthouse,1.0,2,146.5,1
+Inglewood,Entire guesthouse,1.0,4,209.0,1
+Inglewood,Entire guesthouse,3.0,9,429.0,1
+Inglewood,Entire guesthouse,4.0,8,675.0,1
+Inglewood,Entire home,1.0,2,210.5,5
+Inglewood,Entire home,1.0,4,293.20500000000004,2
+Inglewood,Entire home,2.0,4,273.0,9
+Inglewood,Entire home,2.0,5,313.5,6
+Inglewood,Entire home,2.0,6,347.5,3
+Inglewood,Entire home,3.0,5,605.6,1
+Inglewood,Entire home,3.0,6,382.5,10
+Inglewood,Entire home,3.0,7,421.58,3
+Inglewood,Entire home,3.0,8,533.0,9
+Inglewood,Entire home,3.0,9,600.0,1
+Inglewood,Entire home,4.0,8,419.91,1
+Inglewood,Entire home,4.0,10,386.92,1
+Inglewood,Entire home,4.0,14,975.0,1
+Inglewood,Entire home,5.0,7,427.5,1
+Inglewood,Entire rental unit,1.0,2,310.0,1
+Inglewood,Entire rental unit,1.0,4,334.03,1
+Inglewood,Entire rental unit,2.0,4,345.67,1
+Inglewood,Entire townhouse,4.0,10,341.75,1
+Inglewood,Private room in guest suite,0.0,2,160.54,1
+Inglewood,Private room in guest suite,1.0,2,199.0,2
+Inglewood,Private room in home,1.0,1,124.5,1
+Inglewood,Private room in home,1.0,2,146.67,7
+Inglewood,Private room in home,1.0,3,119.5,1
+Inglewood,Private room in home,2.0,2,137.0,1
+Inglewood,Private room in rental unit,1.0,2,125.0,1
+Inglewood,Private room in townhouse,1.0,2,137.0,1
+Inglewood,Room in hotel,1.0,2,90.0,1
+Inglewood,Room in hotel,1.0,4,196.0,2
+Inglewood,Shared room,1.0,2,210.0,1
+Jefferson Park,Entire guesthouse,0.0,2,204.5,2
+Jefferson Park,Entire guesthouse,0.0,4,189.5,1
+Jefferson Park,Entire guesthouse,1.0,2,231.0,1
+Jefferson Park,Entire home,0.0,3,205.0,1
+Jefferson Park,Entire home,1.0,3,212.5,1
+Jefferson Park,Entire home,2.0,6,297.99,1
+Jefferson Park,Entire home,3.0,6,599.5,2
+Jefferson Park,Entire townhouse,3.0,7,391.0,1
+Jefferson Park,Entire villa,4.0,10,1045.67,1
+Jefferson Park,Private room in home,1.0,2,152.405,2
+Koreatown,Entire guesthouse,0.0,2,278.04,1
+Koreatown,Entire home,3.0,8,557.0,1
+Koreatown,Entire home,4.0,12,507.45,1
+Koreatown,Entire rental unit,0.0,4,279.0,2
+Koreatown,Entire rental unit,1.0,2,270.33,1
+Koreatown,Private room in home,1.0,2,73.82,1
+Koreatown,Room in hotel,1.0,2,255.0,2
+La Canada Flintridge,Entire guest suite,0.0,2,148.0,1
+La Canada Flintridge,Entire guesthouse,0.0,4,400.67,1
+La Canada Flintridge,Entire guesthouse,1.0,4,417.5,2
+La Canada Flintridge,Entire home,3.0,5,626.0,1
+La Canada Flintridge,Entire home,4.0,6,1561.0,1
+La Canada Flintridge,Entire home,4.0,8,909.13,1
+La Canada Flintridge,Private room in home,1.0,1,117.0,1
+La Canada Flintridge,Private room in home,1.0,2,89.71,1
+La Canada Flintridge,Private room in home,1.0,4,109.0,1
+La Canada Flintridge,Unique entire place,0.0,2,369.5,1
+La Crescenta-Montrose,Entire guest suite,1.0,2,131.4,1
+La Crescenta-Montrose,Entire guest suite,1.0,4,186.0,1
+La Crescenta-Montrose,Entire guesthouse,1.0,2,232.33,1
+La Crescenta-Montrose,Entire home,1.0,4,269.0,1
+La Crescenta-Montrose,Entire home,2.0,7,264.0,1
+La Crescenta-Montrose,Entire home,4.0,6,698.2,1
+La Crescenta-Montrose,Entire home,4.0,8,650.0,1
+La Crescenta-Montrose,Entire rental unit,1.0,2,243.5,1
+La Crescenta-Montrose,Private room in home,1.0,4,263.4,1
+La Mirada,Entire home,4.0,8,369.64,1
+La Mirada,Private room in home,1.0,4,89.0,1
+La Puente,Entire guesthouse,1.0,4,152.0,1
+La Puente,Entire home,3.0,6,322.555,4
+La Puente,Entire home,3.0,7,315.0,1
+La Puente,Entire home,3.0,8,355.0,2
+La Puente,Entire home,4.0,8,419.99,1
+La Puente,Entire rental unit,1.0,4,175.0,1
+La Puente,Private room in home,1.0,3,108.0,1
+La Verne,Entire guest suite,0.0,3,99.62,1
+La Verne,Entire guesthouse,1.0,3,254.0,1
+La Verne,Entire guesthouse,2.0,4,191.72,1
+La Verne,Entire home,0.0,3,189.0,1
+La Verne,Entire home,1.0,2,234.0,1
+La Verne,Entire home,1.0,3,217.12,1
+La Verne,Entire home,2.0,5,279.1,1
+La Verne,Entire home,2.0,6,306.0,1
+La Verne,Entire home,3.0,8,485.0,1
+La Verne,Private room in condo,1.0,1,104.33,1
+La Verne,Private room in home,1.0,2,104.0,1
+La Verne,Private room in home,1.0,3,118.0,1
+La Verne,Private room in home,2.0,2,86.0,1
+Ladera Heights,Entire guesthouse,1.0,2,380.0,1
+Ladera Heights,Entire guesthouse,1.0,3,225.0,1
+Ladera Heights,Entire guesthouse,1.0,4,250.0,1
+Ladera Heights,Entire home,1.0,2,293.67,1
+Ladera Heights,Entire home,1.0,4,207.0,1
+Ladera Heights,Entire home,2.0,4,322.5,3
+Ladera Heights,Entire home,3.0,6,542.14,4
+Ladera Heights,Entire home,3.0,12,439.5,1
+Ladera Heights,Entire home,4.0,8,565.05,2
+Ladera Heights,Entire home,5.0,8,1253.5,1
+Ladera Heights,Entire rental unit,2.0,4,529.5,1
+Ladera Heights,Entire villa,5.0,10,1249.33,1
+Ladera Heights,Private room in condo,1.0,2,115.5,2
+Ladera Heights,Private room in home,1.0,1,104.14,1
+Ladera Heights,Private room in home,1.0,2,140.25,4
+Lake Balboa,Entire guest suite,0.0,2,137.0,1
+Lake Balboa,Entire guest suite,1.0,2,205.0,1
+Lake Balboa,Entire guesthouse,1.0,2,211.5,2
+Lake Balboa,Entire guesthouse,1.0,4,327.0,1
+Lake Balboa,Entire home,0.0,4,320.22,1
+Lake Balboa,Entire home,2.0,4,262.0,1
+Lake Balboa,Entire home,2.0,5,374.0,1
+Lake Balboa,Entire home,2.0,6,144.0,1
+Lake Balboa,Entire home,3.0,6,455.0,1
+Lake Balboa,Entire home,3.0,10,562.8,1
+Lake Balboa,Entire home,4.0,8,612.68,1
+Lake Balboa,Private room in home,1.0,1,83.0,1
+Lake Balboa,Private room in home,1.0,2,139.89499999999998,4
+Lakewood,Entire guest suite,1.0,2,148.5,1
+Lakewood,Entire guesthouse,0.0,2,265.8,1
+Lakewood,Entire guesthouse,1.0,2,181.75,2
+Lakewood,Entire guesthouse,1.0,3,218.0,3
+Lakewood,Entire home,3.0,4,154.8,1
+Lakewood,Entire home,3.0,6,287.815,2
+Lakewood,Private room in home,1.0,1,70.0,1
+Lakewood,Private room in townhouse,1.0,2,75.0,1
+Lakewood,Room in hotel,1.0,2,100.0,1
+Lakewood,Room in hotel,3.0,2,100.0,1
+Lancaster,Camper/RV,1.0,2,124.0,1
+Lancaster,Camper/RV,2.0,4,72.0,1
+Lancaster,Entire cottage,4.0,16,380.0,1
+Lancaster,Entire guest suite,0.0,3,132.56,2
+Lancaster,Entire guest suite,1.0,2,153.41500000000002,2
+Lancaster,Entire guest suite,1.0,4,109.875,2
+Lancaster,Entire guest suite,2.0,6,286.5,1
+Lancaster,Entire guesthouse,1.0,1,111.0,1
+Lancaster,Entire guesthouse,1.0,2,124.52,3
+Lancaster,Entire guesthouse,1.0,3,112.875,2
+Lancaster,Entire guesthouse,2.0,4,229.0,1
+Lancaster,Entire guesthouse,3.0,6,368.0,1
+Lancaster,Entire home,2.0,7,217.0,1
+Lancaster,Entire home,3.0,4,390.5,1
+Lancaster,Entire home,3.0,5,192.0,1
+Lancaster,Entire home,3.0,6,294.375,4
+Lancaster,Entire home,3.0,7,269.0,1
+Lancaster,Entire home,3.0,8,268.88,4
+Lancaster,Entire home,3.0,9,267.0,1
+Lancaster,Entire home,3.0,14,261.5,1
+Lancaster,Entire home,4.0,6,239.89999999999998,2
+Lancaster,Entire home,4.0,8,321.5,7
+Lancaster,Entire home,4.0,9,316.5,2
+Lancaster,Entire home,4.0,10,394.75,6
+Lancaster,Entire home,4.0,11,746.0,1
+Lancaster,Entire home,4.0,13,415.0,1
+Lancaster,Entire home,5.0,8,308.2,1
+Lancaster,Entire home,5.0,12,605.5,1
+Lancaster,Entire home,5.0,16,931.0,1
+Lancaster,Entire home,6.0,11,488.0,1
+Lancaster,Private room in home,1.0,1,55.5,5
+Lancaster,Private room in home,1.0,2,60.5,2
+Lancaster,Private room in home,1.0,3,60.0,1
+Lancaster,Room in hotel,1.0,2,114.0,1
+Lancaster,Room in hotel,1.0,4,142.0,2
+Lancaster,Tiny home,1.0,1,63.33,1
+Larchmont,Entire bungalow,3.0,8,1129.67,1
+Larchmont,Entire guest suite,1.0,2,420.0,1
+Larchmont,Entire guest suite,1.0,4,297.0,1
+Larchmont,Entire guesthouse,0.0,2,238.0,1
+Larchmont,Entire guesthouse,1.0,2,240.0,1
+Larchmont,Entire home,3.0,6,674.0,1
+Larchmont,Entire home,3.0,8,913.0,1
+Larchmont,Entire home,4.0,6,699.0,1
+Lawndale,Entire condo,3.0,11,264.0,1
+Lawndale,Entire guesthouse,0.0,2,211.0,1
+Lawndale,Entire guesthouse,0.0,4,221.08,1
+Lawndale,Entire guesthouse,1.0,3,239.0,1
+Lawndale,Entire guesthouse,1.0,5,184.06,1
+Lawndale,Entire home,1.0,3,205.1,1
+Lawndale,Entire home,2.0,4,230.91500000000002,4
+Lawndale,Entire home,2.0,5,195.6,1
+Lawndale,Entire home,2.0,6,252.25,2
+Lawndale,Entire home,3.0,6,304.0,3
+Lawndale,Entire home,3.0,7,412.25,2
+Lawndale,Entire home,3.0,8,290.325,4
+Lawndale,Entire home,4.0,8,456.0,1
+Lawndale,Entire rental unit,1.0,4,249.0,1
+Lawndale,Entire rental unit,1.0,6,176.29,1
+Lawndale,Entire townhouse,3.0,7,309.0,1
+Lawndale,Private room in condo,1.0,2,121.0,1
+Lawndale,Private room in home,1.0,1,115.96000000000001,2
+Lawndale,Private room in home,1.0,2,130.0,5
+Lawndale,Private room in townhouse,1.0,1,86.5,1
+Lawndale,Private room in townhouse,2.0,5,702.0,1
+Lawndale,Tiny home,1.0,2,149.6,2
+Leimert Park,Entire guesthouse,1.0,3,150.0,1
+Leimert Park,Entire home,1.0,4,176.0,1
+Leimert Park,Entire home,3.0,4,362.5,1
+Leimert Park,Entire home,3.0,5,492.0,1
+Leimert Park,Entire home,3.0,7,400.83000000000004,2
+Leimert Park,Entire home,3.0,8,445.0,1
+Leimert Park,Private room in home,1.0,2,97.5,1
+Lennox,Entire guesthouse,1.0,5,261.0,1
+Lennox,Entire guesthouse,2.0,6,202.4,1
+Lennox,Entire home,2.0,4,270.0,5
+Lennox,Entire home,2.0,5,216.91500000000002,2
+Lennox,Entire home,2.0,6,371.72,1
+Lennox,Entire home,3.0,8,385.66499999999996,2
+Lennox,Entire home,5.0,13,353.33,1
+Lennox,Entire home,5.0,16,619.0,1
+Lennox,Entire rental unit,2.0,7,203.5,1
+Lennox,Entire townhouse,2.0,5,321.0,1
+Lennox,Private room in condo,1.0,1,53.29,1
+Lennox,Private room in home,1.0,2,136.0,1
+Lennox,Unique private room,1.0,2,122.0,2
+Lincoln Heights,Entire home,2.0,5,319.83500000000004,2
+Lincoln Heights,Entire home,2.0,6,248.0,1
+Lincoln Heights,Entire home,3.0,6,456.5,1
+Lincoln Heights,Private room in home,1.0,2,152.0,2
+Lomita,Entire condo,1.0,2,190.27,1
+Lomita,Entire cottage,1.0,4,229.0,1
+Lomita,Entire guesthouse,0.0,2,149.5,2
+Lomita,Entire guesthouse,1.0,2,197.0,1
+Lomita,Entire home,1.0,2,168.74,1
+Lomita,Entire home,2.0,4,496.0,1
+Lomita,Entire home,2.0,5,332.16499999999996,2
+Lomita,Entire home,3.0,6,330.67,1
+Lomita,Entire home,4.0,8,511.63,1
+Lomita,Entire rental unit,1.0,2,144.67,1
+Lomita,Entire rental unit,2.0,4,216.0,1
+Lomita,Private room in home,1.0,1,80.0,1
+Lomita,Private room in home,1.0,2,120.0,1
+Lomita,Private room in rental unit,2.0,1,100.0,1
+Long Beach,Entire bungalow,0.0,3,266.33,1
+Long Beach,Entire bungalow,1.0,2,307.0,1
+Long Beach,Entire bungalow,1.0,3,144.4,1
+Long Beach,Entire bungalow,1.0,4,193.67,1
+Long Beach,Entire bungalow,2.0,4,239.33,3
+Long Beach,Entire bungalow,2.0,5,362.51,3
+Long Beach,Entire bungalow,2.0,6,391.0,3
+Long Beach,Entire bungalow,3.0,6,411.0,1
+Long Beach,Entire condo,0.0,2,203.5,7
+Long Beach,Entire condo,0.0,3,235.33,1
+Long Beach,Entire condo,1.0,2,234.33499999999998,6
+Long Beach,Entire condo,1.0,3,247.3,5
+Long Beach,Entire condo,1.0,4,245.8,14
+Long Beach,Entire condo,1.0,5,230.0,1
+Long Beach,Entire condo,2.0,4,319.73,5
+Long Beach,Entire condo,2.0,5,321.51,2
+Long Beach,Entire condo,2.0,6,220.255,4
+Long Beach,Entire condo,3.0,8,771.48,1
+Long Beach,Entire cottage,1.0,2,293.25,1
+Long Beach,Entire cottage,2.0,4,361.6,1
+Long Beach,Entire cottage,3.0,6,573.5,1
+Long Beach,Entire guest suite,1.0,2,266.195,4
+Long Beach,Entire guest suite,1.0,3,138.0,1
+Long Beach,Entire guest suite,1.0,4,430.0,3
+Long Beach,Entire guest suite,2.0,4,242.165,2
+Long Beach,Entire guest suite,2.0,6,619.675,2
+Long Beach,Entire guesthouse,1.0,2,185.125,4
+Long Beach,Entire guesthouse,1.0,3,245.5,3
+Long Beach,Entire guesthouse,1.0,4,283.0,4
+Long Beach,Entire guesthouse,1.0,5,232.0,1
+Long Beach,Entire guesthouse,2.0,4,340.115,2
+Long Beach,Entire guesthouse,2.0,5,308.0,1
+Long Beach,Entire guesthouse,2.0,6,285.555,2
+Long Beach,Entire guesthouse,3.0,6,267.67,1
+Long Beach,Entire home,0.0,2,194.59,3
+Long Beach,Entire home,0.0,5,172.5,1
+Long Beach,Entire home,1.0,2,224.5,6
+Long Beach,Entire home,1.0,3,308.0,5
+Long Beach,Entire home,1.0,4,234.6,8
+Long Beach,Entire home,2.0,3,227.5,1
+Long Beach,Entire home,2.0,4,325.33,33
+Long Beach,Entire home,2.0,5,349.5,18
+Long Beach,Entire home,2.0,6,352.0,22
+Long Beach,Entire home,2.0,7,299.0,1
+Long Beach,Entire home,2.0,8,367.0,2
+Long Beach,Entire home,3.0,4,407.6,1
+Long Beach,Entire home,3.0,5,434.49,1
+Long Beach,Entire home,3.0,6,415.2,40
+Long Beach,Entire home,3.0,7,509.0,7
+Long Beach,Entire home,3.0,8,477.5,35
+Long Beach,Entire home,3.0,10,393.055,2
+Long Beach,Entire home,4.0,6,447.0,1
+Long Beach,Entire home,4.0,8,655.94,17
+Long Beach,Entire home,4.0,12,438.0,1
+Long Beach,Entire home,5.0,8,597.5,4
+Long Beach,Entire home,5.0,12,561.0,1
+Long Beach,Entire home,7.0,8,482.65,1
+Long Beach,Entire loft,1.0,3,205.0,1
+Long Beach,Entire rental unit,0.0,2,181.0,12
+Long Beach,Entire rental unit,0.0,4,335.0,2
+Long Beach,Entire rental unit,1.0,2,227.15,19
+Long Beach,Entire rental unit,1.0,3,224.13,7
+Long Beach,Entire rental unit,1.0,4,238.51,29
+Long Beach,Entire rental unit,2.0,3,300.0,3
+Long Beach,Entire rental unit,2.0,4,318.39,17
+Long Beach,Entire rental unit,2.0,5,294.0,5
+Long Beach,Entire rental unit,2.0,6,327.04,19
+Long Beach,Entire rental unit,3.0,6,353.0,1
+Long Beach,Entire rental unit,3.0,8,547.35,3
+Long Beach,Entire rental unit,4.0,8,525.0,1
+Long Beach,Entire townhouse,1.0,2,212.88,1
+Long Beach,Entire townhouse,2.0,4,532.33,1
+Long Beach,Entire townhouse,2.0,5,408.52,1
+Long Beach,Entire townhouse,2.0,6,362.29,1
+Long Beach,Entire townhouse,3.0,6,626.04,2
+Long Beach,Entire townhouse,4.0,8,525.02,1
+Long Beach,Entire villa,2.0,6,532.5,1
+Long Beach,Entire villa,3.0,8,478.67,1
+Long Beach,Entire villa,5.0,8,1675.2,1
+Long Beach,Private room in condo,1.0,1,128.0,1
+Long Beach,Private room in condo,1.0,2,126.25,6
+Long Beach,Private room in home,1.0,1,112.0,5
+Long Beach,Private room in home,1.0,2,139.6,12
+Long Beach,Private room in home,1.0,3,210.0,1
+Long Beach,Private room in home,1.0,4,213.0,1
+Long Beach,Private room in home,2.0,1,90.0,1
+Long Beach,Private room in rental unit,1.0,1,87.0,1
+Long Beach,Private room in rental unit,1.0,2,111.8,1
+Long Beach,Private room in townhouse,1.0,2,206.0,1
+Long Beach,Room in hotel,0.0,6,331.0,1
+Long Beach,Room in hotel,1.0,2,91.0,1
+Long Beach,Room in hotel,1.0,4,235.0,1
+Long Beach,Shared room,0.0,4,325.0,1
+Long Beach,Tiny home,1.0,2,248.0,1
+Long Beach,Unique entire place,4.0,8,1275.0,1
+Long Beach,Unique private room,1.0,2,183.06,5
+Long Beach,Unique private room,2.0,4,733.0,1
+Los Feliz,Entire bungalow,1.0,2,527.0,1
+Los Feliz,Entire bungalow,2.0,4,646.0,1
+Los Feliz,Entire cottage,2.0,6,611.0,1
+Los Feliz,Entire guest suite,1.0,2,296.0,1
+Los Feliz,Entire guest suite,1.0,3,424.65,1
+Los Feliz,Entire guest suite,1.0,4,304.5,2
+Los Feliz,Entire guest suite,2.0,4,304.0,1
+Los Feliz,Entire guest suite,2.0,6,363.66,1
+Los Feliz,Entire guesthouse,0.0,2,260.75,2
+Los Feliz,Entire guesthouse,1.0,2,343.5,1
+Los Feliz,Entire home,1.0,2,262.0,1
+Los Feliz,Entire home,1.0,3,324.0,1
+Los Feliz,Entire home,1.0,4,606.635,2
+Los Feliz,Entire home,2.0,3,521.75,1
+Los Feliz,Entire home,2.0,4,583.355,2
+Los Feliz,Entire home,3.0,4,328.67,1
+Los Feliz,Entire home,3.0,6,702.5,6
+Los Feliz,Entire home,3.0,7,861.4,1
+Los Feliz,Entire home,3.0,8,563.0699999999999,2
+Los Feliz,Entire home,6.0,12,585.0,1
+Los Feliz,Entire rental unit,0.0,2,184.0,1
+Los Feliz,Entire rental unit,1.0,3,322.0,1
+Los Feliz,Private room in home,1.0,1,107.5,1
+Los Feliz,Private room in home,1.0,2,198.0,2
+Lynwood,Camper/RV,1.0,2,125.0,1
+Lynwood,Entire guest suite,1.0,4,180.5,1
+Lynwood,Entire guesthouse,1.0,3,220.0,1
+Lynwood,Entire guesthouse,1.0,4,175.5,2
+Lynwood,Entire home,1.0,4,172.0,1
+Lynwood,Entire home,2.0,5,297.5,3
+Lynwood,Entire home,3.0,8,567.67,1
+Lynwood,Entire home,4.0,11,445.67,1
+Lynwood,Entire rental unit,1.0,5,244.0,1
+Malibu,Camper/RV,1.0,3,300.0,1
+Malibu,Entire condo,2.0,3,760.0,1
+Malibu,Entire condo,2.0,4,596.67,1
+Malibu,Entire condo,2.0,5,665.92,1
+Malibu,Entire condo,3.0,6,1406.0,1
+Malibu,Entire cottage,1.0,2,544.0,1
+Malibu,Entire cottage,2.0,6,758.03,1
+Malibu,Entire cottage,3.0,8,694.0,1
+Malibu,Entire guest suite,0.0,2,516.56,2
+Malibu,Entire guest suite,1.0,2,362.48,4
+Malibu,Entire guest suite,1.0,3,271.0,1
+Malibu,Entire guest suite,2.0,4,435.0,1
+Malibu,Entire guesthouse,0.0,4,399.5,1
+Malibu,Entire guesthouse,1.0,6,331.0,1
+Malibu,Entire home,2.0,4,545.0,1
+Malibu,Entire home,3.0,4,1151.0,1
+Malibu,Entire home,3.0,5,832.085,2
+Malibu,Entire home,3.0,6,1159.2,5
+Malibu,Entire home,3.0,8,1030.5,3
+Malibu,Entire home,3.0,10,1193.5,2
+Malibu,Entire home,4.0,6,1377.67,1
+Malibu,Entire home,4.0,8,982.33,3
+Malibu,Entire home,4.0,10,1134.0,1
+Malibu,Entire home,4.0,12,695.5,1
+Malibu,Entire home,5.0,8,1224.0,1
+Malibu,Entire home,5.0,12,1418.5,1
+Malibu,Entire rental unit,1.0,4,727.0,2
+Malibu,Entire rental unit,2.0,4,593.25,2
+Malibu,Entire rental unit,2.0,5,515.0,1
+Malibu,Entire rental unit,4.0,8,1272.5,1
+Malibu,Entire townhouse,2.0,4,651.0,1
+Malibu,Entire villa,3.0,6,1293.0,1
+Malibu,Entire villa,4.0,8,1201.5,1
+Malibu,Room in hotel,1.0,2,422.0,1
+Malibu,Unique entire place,1.0,2,392.5,1
+Manchester Square,Entire guesthouse,1.0,3,193.25,1
+Manchester Square,Entire home,3.0,6,541.6,2
+Manchester Square,Entire home,3.0,8,450.25,4
+Manchester Square,Private room in home,1.0,2,124.25,2
+Manhattan Beach,Entire condo,2.0,5,526.0,1
+Manhattan Beach,Entire condo,2.0,6,691.98,1
+Manhattan Beach,Entire guest suite,0.0,2,341.21,1
+Manhattan Beach,Entire guest suite,1.0,2,259.0,1
+Manhattan Beach,Entire home,1.0,2,345.0,3
+Manhattan Beach,Entire home,1.0,4,365.5,1
+Manhattan Beach,Entire home,2.0,4,575.0,5
+Manhattan Beach,Entire home,2.0,5,807.5,2
+Manhattan Beach,Entire home,2.0,6,579.0,2
+Manhattan Beach,Entire home,3.0,6,930.0,7
+Manhattan Beach,Entire home,3.0,7,782.33,1
+Manhattan Beach,Entire home,3.0,8,1181.0,5
+Manhattan Beach,Entire home,4.0,8,954.75,2
+Manhattan Beach,Entire home,4.0,10,715.52,1
+Manhattan Beach,Entire home,5.0,10,1351.0,1
+Manhattan Beach,Entire home,5.0,16,1670.0,1
+Manhattan Beach,Entire home,6.0,11,1255.0,1
+Manhattan Beach,Entire rental unit,0.0,2,431.25,2
+Manhattan Beach,Entire rental unit,1.0,2,324.75,4
+Manhattan Beach,Entire rental unit,1.0,4,547.0,2
+Manhattan Beach,Entire rental unit,2.0,4,555.835,6
+Manhattan Beach,Entire rental unit,2.0,5,198.06,1
+Manhattan Beach,Entire rental unit,2.0,6,534.835,4
+Manhattan Beach,Entire rental unit,2.0,7,405.5,1
+Manhattan Beach,Entire rental unit,3.0,6,660.0,1
+Manhattan Beach,Entire townhouse,2.0,4,425.0,2
+Manhattan Beach,Entire townhouse,3.0,6,1133.73,1
+Manhattan Beach,Entire townhouse,3.0,8,1073.6,1
+Manhattan Beach,Private room in home,1.0,2,316.65,2
+Manhattan Beach,Room in hotel,1.0,2,939.0,1
+Manhattan Beach,Shared room,1.0,2,219.0,1
+Manhattan Beach,Unique entire place,1.0,4,404.5,1
+Mar Vista,Entire guest suite,0.0,2,160.0,1
+Mar Vista,Entire guest suite,1.0,2,223.0,3
+Mar Vista,Entire guest suite,1.0,3,265.56,1
+Mar Vista,Entire guesthouse,0.0,2,220.5,2
+Mar Vista,Entire guesthouse,0.0,3,245.83499999999998,2
+Mar Vista,Entire guesthouse,1.0,2,265.0,2
+Mar Vista,Entire guesthouse,1.0,3,332.0,1
+Mar Vista,Entire guesthouse,2.0,3,372.33,1
+Mar Vista,Entire home,2.0,4,499.915,4
+Mar Vista,Entire home,2.0,5,369.0,1
+Mar Vista,Entire home,2.0,6,422.5,2
+Mar Vista,Entire home,3.0,5,512.3,2
+Mar Vista,Entire home,3.0,6,568.0,3
+Mar Vista,Entire home,3.0,10,701.5,1
+Mar Vista,Entire home,3.0,12,476.0,2
+Mar Vista,Entire home,4.0,8,840.125,2
+Mar Vista,Entire home,4.0,9,604.33,1
+Mar Vista,Entire rental unit,1.0,2,362.0,1
+Mar Vista,Entire townhouse,3.0,7,319.2,1
+Mar Vista,Private room in guest suite,1.0,2,116.33,1
+Mar Vista,Private room in home,1.0,1,137.0,1
+Mar Vista,Private room in home,1.0,2,199.0,3
+Mar Vista,Private room in home,2.0,5,507.0,1
+Mar Vista,Private room in townhouse,1.0,1,132.0,1
+Marina del Rey,Entire bungalow,2.0,6,525.6,1
+Marina del Rey,Entire condo,1.0,4,314.43,1
+Marina del Rey,Entire condo,2.0,5,323.33,1
+Marina del Rey,Entire condo,3.0,7,452.45,1
+Marina del Rey,Entire home,1.0,2,313.67,1
+Marina del Rey,Entire home,2.0,5,284.16,1
+Marina del Rey,Entire rental unit,1.0,2,383.56,1
+Marina del Rey,Entire rental unit,1.0,3,306.03999999999996,8
+Marina del Rey,Entire rental unit,1.0,4,250.0,5
+Marina del Rey,Entire rental unit,2.0,4,264.14,1
+Marina del Rey,Entire rental unit,2.0,5,313.5,1
+Marina del Rey,Entire rental unit,2.0,6,324.82,3
+Marina del Rey,Entire rental unit,2.0,7,410.855,2
+Marina del Rey,Entire rental unit,2.0,8,474.12,1
+Marina del Rey,Entire rental unit,3.0,6,651.0,1
+Marina del Rey,Private room in rental unit,1.0,1,246.305,2
+Marina del Rey,Private room in rental unit,1.0,2,203.0,3
+Marina del Rey,Private room in rental unit,2.0,2,133.3,1
+Marina del Rey,Unique entire place,1.0,2,239.75,2
+Marina del Rey,Unique entire place,2.0,4,423.0,1
+Marina del Rey,Unique entire place,3.0,6,607.5,1
+Mayflower Village,Entire guesthouse,1.0,2,177.5,1
+Mayflower Village,Entire guesthouse,1.0,3,214.0,1
+Mayflower Village,Entire guesthouse,2.0,6,216.6,1
+Mayflower Village,Entire home,1.0,2,165.5,1
+Mayflower Village,Entire home,2.0,3,347.0,1
+Mayflower Village,Entire home,2.0,6,259.0,1
+Mayflower Village,Entire home,3.0,7,356.0,1
+Mayflower Village,Entire home,3.0,8,343.5,1
+Mayflower Village,Entire home,5.0,12,369.74,1
+Mayflower Village,Entire villa,3.0,6,542.0,1
+Mayflower Village,Private room in home,1.0,2,74.0,2
+Mid-City,Entire condo,2.0,4,356.56,1
+Mid-City,Entire guesthouse,0.0,2,232.0,3
+Mid-City,Entire guesthouse,0.0,3,349.0,1
+Mid-City,Entire guesthouse,1.0,2,247.0,3
+Mid-City,Entire guesthouse,2.0,4,227.0,1
+Mid-City,Entire home,1.0,4,357.0,1
+Mid-City,Entire home,2.0,4,280.75,4
+Mid-City,Entire home,2.0,5,449.0,1
+Mid-City,Entire home,2.0,6,355.0,1
+Mid-City,Entire home,3.0,5,393.0,1
+Mid-City,Entire home,3.0,6,402.5,1
+Mid-City,Entire home,3.0,7,538.765,2
+Mid-City,Entire home,3.0,8,393.0,2
+Mid-City,Entire home,3.0,9,417.83500000000004,2
+Mid-City,Entire home,5.0,14,821.25,1
+Mid-City,Entire rental unit,1.0,2,160.5,1
+Mid-City,Entire rental unit,1.0,3,224.0,1
+Mid-City,Entire townhouse,2.0,6,386.5,1
+Mid-City,Private room in home,1.0,1,185.965,2
+Mid-City,Private room in home,1.0,2,108.08500000000001,4
+Mid-City,Private room in townhouse,1.0,2,128.0,1
+Mid-Wilshire,Entire cottage,1.0,2,192.33,1
+Mid-Wilshire,Entire guest suite,0.0,2,200.0,1
+Mid-Wilshire,Entire guest suite,1.0,4,314.0,1
+Mid-Wilshire,Entire guesthouse,1.0,2,271.5,2
+Mid-Wilshire,Entire home,1.0,4,271.0,1
+Mid-Wilshire,Entire home,2.0,4,419.5,3
+Mid-Wilshire,Entire home,2.0,6,681.52,2
+Mid-Wilshire,Entire home,3.0,6,435.0,1
+Mid-Wilshire,Entire home,3.0,8,607.335,2
+Mid-Wilshire,Entire home,4.0,8,867.765,4
+Mid-Wilshire,Entire home,4.0,9,803.67,1
+Mid-Wilshire,Entire home,7.0,14,883.0,1
+Mid-Wilshire,Entire rental unit,0.0,2,168.33,1
+Mid-Wilshire,Entire rental unit,1.0,4,183.17,1
+Mid-Wilshire,Entire rental unit,2.0,6,294.5,1
+Mid-Wilshire,Private room in home,1.0,1,137.67,1
+Mid-Wilshire,Private room in home,1.0,2,121.0,3
+Mission Hills,Entire guest suite,1.0,4,208.5,1
+Mission Hills,Entire home,3.0,10,447.0,3
+Mission Hills,Room in hotel,1.0,4,160.6,1
+Monrovia,Entire bungalow,3.0,7,289.76,1
+Monrovia,Entire guest suite,1.0,2,94.33,1
+Monrovia,Entire guest suite,1.0,3,194.0,1
+Monrovia,Entire guesthouse,0.0,2,171.67,1
+Monrovia,Entire guesthouse,0.0,3,214.52,1
+Monrovia,Entire guesthouse,1.0,1,119.75,1
+Monrovia,Entire guesthouse,1.0,2,162.67,3
+Monrovia,Entire guesthouse,1.0,3,241.5,1
+Monrovia,Entire guesthouse,2.0,4,188.57,1
+Monrovia,Entire home,1.0,2,153.5,2
+Monrovia,Entire home,1.0,3,257.5,4
+Monrovia,Entire home,1.0,4,195.95,2
+Monrovia,Entire home,2.0,3,190.715,2
+Monrovia,Entire home,2.0,4,192.5,2
+Monrovia,Entire home,2.0,5,179.1,1
+Monrovia,Entire home,2.0,6,236.0,3
+Monrovia,Entire home,3.0,6,310.125,2
+Monrovia,Entire home,3.0,8,383.2,4
+Monrovia,Entire home,3.0,9,352.0,1
+Monrovia,Entire home,4.0,8,316.5,1
+Monrovia,Entire home,4.0,12,359.67,1
+Monrovia,Entire home,4.0,15,958.5,1
+Monrovia,Entire home,6.0,15,424.26,1
+Monrovia,Entire rental unit,1.0,2,206.33499999999998,2
+Monrovia,Entire rental unit,2.0,4,261.6,1
+Monrovia,Entire townhouse,3.0,6,180.52,1
+Monrovia,Private room in home,1.0,2,107.91499999999999,4
+Monrovia,Tiny home,1.0,2,132.0,2
+Monrovia,Unique private room,1.0,2,80.0,1
+Montebello,Entire guest suite,1.0,2,212.0,1
+Montebello,Entire guesthouse,3.0,5,315.0,1
+Montebello,Entire home,0.0,4,208.5,1
+Montebello,Entire home,1.0,2,188.5,1
+Montebello,Entire home,1.0,4,100.0,1
+Montebello,Entire home,2.0,5,322.35,1
+Montebello,Entire home,2.0,6,274.5,2
+Montebello,Entire home,3.0,7,346.0,1
+Montebello,Entire home,3.0,8,287.0,1
+Montebello,Entire rental unit,0.0,4,161.5,1
+Montebello,Entire rental unit,1.0,3,160.5,1
+Montebello,Private room in condo,1.0,2,91.0,1
+Montebello,Private room in home,1.0,1,109.7,1
+Montecito Heights,Entire guest suite,1.0,3,227.15,1
+Montecito Heights,Entire home,0.0,2,183.5,1
+Montecito Heights,Entire home,1.0,2,283.365,2
+Montecito Heights,Entire home,2.0,4,417.835,2
+Montecito Heights,Entire home,2.0,8,417.0,1
+Montecito Heights,Entire home,3.0,6,516.0,3
+Montecito Heights,Entire home,4.0,8,328.0,1
+Montecito Heights,Entire home,4.0,10,785.5,1
+Montecito Heights,Tiny home,1.0,2,149.0,1
+Monterey Park,Entire condo,2.0,6,336.0,1
+Monterey Park,Entire guest suite,1.0,4,125.33,1
+Monterey Park,Entire guest suite,2.0,4,162.0,1
+Monterey Park,Entire guesthouse,1.0,2,180.0,2
+Monterey Park,Entire home,1.0,2,145.33499999999998,2
+Monterey Park,Entire home,2.0,4,215.16,2
+Monterey Park,Entire home,2.0,5,342.0,1
+Monterey Park,Entire home,2.0,6,239.0,1
+Monterey Park,Entire home,2.0,8,358.8,1
+Monterey Park,Entire home,3.0,6,350.15,2
+Monterey Park,Entire home,3.0,7,355.97,2
+Monterey Park,Entire home,3.0,8,539.5,5
+Monterey Park,Entire home,3.0,10,359.195,2
+Monterey Park,Entire home,4.0,8,393.0,3
+Monterey Park,Entire home,4.0,10,507.0,5
+Monterey Park,Entire home,5.0,10,485.8,1
+Monterey Park,Entire home,6.0,12,674.5,1
+Monterey Park,Entire home,6.0,15,895.5,1
+Monterey Park,Entire rental unit,2.0,6,268.18,3
+Monterey Park,Entire rental unit,2.0,7,511.0,1
+Monterey Park,Entire townhouse,4.0,8,304.0,2
+Monterey Park,Entire villa,4.0,10,684.0,1
+Monterey Park,Private room in guest suite,1.0,2,90.5,1
+Monterey Park,Private room in home,1.0,1,63.4,3
+Monterey Park,Private room in home,1.0,2,112.0,3
+Monterey Park,Room in hotel,1.0,5,145.92,2
+Mount Washington,Entire bungalow,1.0,2,504.67,1
+Mount Washington,Entire bungalow,2.0,4,288.5,1
+Mount Washington,Entire bungalow,2.0,5,480.0,1
+Mount Washington,Entire guest suite,1.0,2,261.63,1
+Mount Washington,Entire guest suite,1.0,4,229.5,1
+Mount Washington,Entire guest suite,2.0,4,261.0,1
+Mount Washington,Entire guesthouse,0.0,2,180.0,1
+Mount Washington,Entire guesthouse,1.0,2,281.5,1
+Mount Washington,Entire home,1.0,2,232.0,1
+Mount Washington,Entire home,1.0,3,345.68,1
+Mount Washington,Entire home,2.0,4,375.0,5
+Mount Washington,Entire home,2.0,5,315.8,1
+Mount Washington,Entire home,3.0,5,708.33,1
+Mount Washington,Entire home,3.0,6,460.31,2
+Mount Washington,Entire home,4.0,7,765.67,1
+Mount Washington,Entire home,4.0,9,522.0,1
+Mount Washington,Entire rental unit,1.0,2,228.5,1
+Mount Washington,Private room in home,1.0,2,90.0,1
+Mount Washington,Private room in home,1.0,3,224.0,1
+Mount Washington,Private room in home,2.0,4,251.665,2
+North Hills,Entire guest suite,0.0,2,102.25,2
+North Hills,Entire guesthouse,1.0,2,195.0,1
+North Hills,Entire guesthouse,1.0,4,209.0,1
+North Hills,Entire guesthouse,2.0,5,275.0,1
+North Hills,Entire home,3.0,6,448.2,1
+North Hills,Entire home,4.0,14,806.0,1
+North Hills,Private room in home,1.0,2,135.0,2
+North Hollywood,Entire bungalow,1.0,2,219.67,1
+North Hollywood,Entire guest suite,1.0,2,185.5,1
+North Hollywood,Entire guesthouse,0.0,1,135.0,1
+North Hollywood,Entire guesthouse,0.0,2,231.75,2
+North Hollywood,Entire guesthouse,1.0,2,154.75,2
+North Hollywood,Entire guesthouse,1.0,4,230.33499999999998,2
+North Hollywood,Entire home,1.0,2,145.92,1
+North Hollywood,Entire home,1.0,3,320.0,1
+North Hollywood,Entire home,1.0,6,266.5,1
+North Hollywood,Entire home,2.0,4,287.25,2
+North Hollywood,Entire home,2.0,6,541.2,1
+North Hollywood,Entire home,3.0,5,484.67,1
+North Hollywood,Entire home,3.0,6,482.38,1
+North Hollywood,Entire home,3.0,8,484.38,2
+North Hollywood,Entire home,3.0,9,389.58,1
+North Hollywood,Entire home,4.0,10,494.59,1
+North Hollywood,Entire home,4.0,14,636.65,1
+North Hollywood,Entire rental unit,4.0,8,508.33,1
+North Hollywood,Private room in condo,1.0,1,118.82,1
+North Hollywood,Private room in home,1.0,1,125.57,1
+North Hollywood,Private room in home,1.0,2,107.5,1
+North Hollywood,Private room in home,1.0,3,149.0,1
+North Hollywood,Private room in townhouse,1.0,1,185.0,1
+North Hollywood,Private room in townhouse,1.0,2,267.0,1
+North Hollywood,Unique entire place,1.0,3,191.0,1
+Northridge,Entire cottage,1.0,2,165.2,1
+Northridge,Entire guesthouse,1.0,2,237.0,1
+Northridge,Entire guesthouse,2.0,5,373.0,1
+Northridge,Entire home,1.0,2,160.0,1
+Northridge,Entire home,1.0,6,318.25,1
+Northridge,Entire home,2.0,5,524.525,2
+Northridge,Entire home,2.0,6,553.19,1
+Northridge,Entire home,3.0,6,298.25,1
+Northridge,Entire home,3.0,8,512.2,1
+Northridge,Entire home,4.0,7,759.0,2
+Northridge,Entire home,4.0,10,516.0,1
+Northridge,Entire home,4.0,11,521.0,1
+Northridge,Entire home,4.0,12,437.0,1
+Northridge,Entire home,4.0,16,545.67,1
+Northridge,Entire home,5.0,10,1569.5,1
+Northridge,Entire home,6.0,12,799.5,1
+Northridge,Entire villa,3.0,6,538.0,1
+Northridge,Private room in home,1.0,2,108.0,1
+Northwest Palmdale,Entire guesthouse,1.0,2,72.0,1
+Northwest Palmdale,Entire home,3.0,7,270.25,1
+Northwest Palmdale,Entire home,4.0,8,423.5,1
+Northwest Palmdale,Entire home,4.0,10,396.0,1
+Northwest Palmdale,Unique entire place,1.0,2,172.0,1
+Northwest Palmdale,Unique private room,1.0,1,54.2,1
+Norwalk,Entire bungalow,2.0,4,280.0,1
+Norwalk,Entire guest suite,1.0,2,161.0,1
+Norwalk,Entire guest suite,1.0,3,149.16500000000002,2
+Norwalk,Entire guest suite,1.0,4,156.5,1
+Norwalk,Entire guesthouse,0.0,2,162.5,1
+Norwalk,Entire guesthouse,0.0,3,144.5,1
+Norwalk,Entire guesthouse,1.0,2,194.0,1
+Norwalk,Entire guesthouse,1.0,4,179.05,2
+Norwalk,Entire guesthouse,2.0,6,340.0,1
+Norwalk,Entire home,1.0,2,161.0,1
+Norwalk,Entire home,1.0,3,204.68,1
+Norwalk,Entire home,1.0,4,144.28,3
+Norwalk,Entire home,2.0,5,194.67,1
+Norwalk,Entire home,2.0,6,247.33,1
+Norwalk,Entire home,3.0,6,420.8,2
+Norwalk,Entire home,3.0,7,395.0,1
+Norwalk,Entire home,4.0,10,511.44,1
+Norwalk,Entire rental unit,1.0,3,175.0,1
+Norwalk,Private room in home,1.0,1,123.0,1
+Norwalk,Private room in home,1.0,2,79.0,6
+Norwalk,Private room in home,2.0,2,500.0,1
+Norwalk,Private room in home,2.0,4,160.0,1
+Norwalk,Private room in townhouse,1.0,2,111.16,1
+Norwalk,Tiny home,1.0,2,151.0,1
+Norwalk,Unique private room,1.0,1,138.0,1
+Norwalk,Unique private room,1.0,2,124.75,2
+Pacific Palisades,Entire guest suite,1.0,2,365.33,1
+Pacific Palisades,Entire guest suite,2.0,4,346.8,1
+Pacific Palisades,Entire home,1.0,3,438.0,1
+Pacific Palisades,Entire home,2.0,4,948.35,2
+Pacific Palisades,Entire home,2.0,5,576.5,1
+Pacific Palisades,Entire home,3.0,6,844.33,1
+Pacific Palisades,Private room in home,1.0,2,305.0,1
+Pacific Palisades,Private room in home,1.0,3,311.0,1
+Pacoima,Entire home,3.0,6,360.0,2
+Pacoima,Entire home,6.0,14,867.0,1
+Pacoima,Private room in home,1.0,2,86.0,1
+Palmdale,Entire guest suite,1.0,2,102.96,1
+Palmdale,Entire guesthouse,0.0,2,84.7,1
+Palmdale,Entire guesthouse,1.0,2,188.975,2
+Palmdale,Entire guesthouse,1.0,3,160.0,1
+Palmdale,Entire guesthouse,1.0,4,126.0,1
+Palmdale,Entire home,1.0,1,166.5,1
+Palmdale,Entire home,1.0,2,98.5,1
+Palmdale,Entire home,2.0,4,126.0,1
+Palmdale,Entire home,2.0,5,138.2,1
+Palmdale,Entire home,3.0,6,327.75,4
+Palmdale,Entire home,3.0,8,272.0,1
+Palmdale,Entire home,3.0,10,356.0,1
+Palmdale,Entire home,4.0,5,222.6,1
+Palmdale,Entire home,4.0,8,377.5,3
+Palmdale,Entire home,4.0,10,361.0,1
+Palmdale,Entire home,5.0,9,631.33,1
+Palmdale,Entire home,5.0,10,390.59,1
+Palmdale,Entire home,5.0,12,410.85,1
+Palmdale,Entire home,6.0,15,543.0,1
+Palmdale,Entire rental unit,1.0,2,134.0,1
+Palmdale,Entire rental unit,1.0,3,108.5,1
+Palmdale,Entire rental unit,1.0,4,118.0,1
+Palmdale,Entire rental unit,2.0,6,230.0,1
+Palmdale,Private room in home,1.0,1,78.0,7
+Palmdale,Private room in home,1.0,2,63.0,9
+Palmdale,Private room in home,2.0,1,65.0,1
+Palmdale,Room in hotel,0.0,4,144.0,1
+Palmdale,Room in hotel,1.0,3,180.0,1
+Palmdale,Room in hotel,1.0,4,126.0,1
+Palmdale,Unique entire place,5.0,12,712.0,1
+Palmdale,Unique private room,1.0,2,86.0,1
+Palms,Entire guesthouse,1.0,2,145.75,2
+Palms,Entire home,2.0,5,394.0,2
+Palms,Entire home,2.0,6,296.0,1
+Palms,Entire home,3.0,6,677.75,2
+Palms,Entire home,3.0,8,386.86,1
+Palms,Entire home,5.0,12,581.28,1
+Palms,Entire rental unit,1.0,2,215.5,1
+Palms,Entire rental unit,1.0,3,188.5,1
+Palms,Private room in home,1.0,2,176.0,1
+Palos Verdes Estates,Unique private room,1.0,2,258.0,1
+Panorama City,Entire home,4.0,6,682.0,1
+Panorama City,Entire home,4.0,10,426.5,1
+Panorama City,Private room in home,1.0,1,65.4,1
+Paramount,Entire condo,2.0,6,276.0,1
+Paramount,Entire guesthouse,1.0,2,150.0,1
+Paramount,Entire guesthouse,1.0,4,154.5,1
+Paramount,Entire rental unit,2.0,4,204.52,1
+Paramount,Entire townhouse,2.0,5,345.0,1
+Pasadena,Entire bungalow,1.0,2,165.2,2
+Pasadena,Entire bungalow,1.0,3,257.0,1
+Pasadena,Entire bungalow,1.0,4,134.0,1
+Pasadena,Entire bungalow,2.0,6,385.1,1
+Pasadena,Entire bungalow,3.0,6,411.84,1
+Pasadena,Entire condo,1.0,2,282.0,1
+Pasadena,Entire condo,1.0,4,326.0,1
+Pasadena,Entire condo,2.0,5,180.57,1
+Pasadena,Entire condo,3.0,6,436.8,1
+Pasadena,Entire cottage,1.0,2,378.0,1
+Pasadena,Entire cottage,2.0,4,609.0,1
+Pasadena,Entire cottage,2.0,6,262.33,1
+Pasadena,Entire guest suite,1.0,2,183.5,1
+Pasadena,Entire guest suite,2.0,4,328.67,1
+Pasadena,Entire guesthouse,0.0,1,161.82,1
+Pasadena,Entire guesthouse,0.0,2,213.83499999999998,6
+Pasadena,Entire guesthouse,0.0,3,177.0,3
+Pasadena,Entire guesthouse,0.0,4,215.5,1
+Pasadena,Entire guesthouse,1.0,2,221.13,11
+Pasadena,Entire guesthouse,1.0,3,164.5,4
+Pasadena,Entire guesthouse,1.0,4,180.88,3
+Pasadena,Entire guesthouse,2.0,3,336.0,1
+Pasadena,Entire guesthouse,2.0,4,888.03,1
+Pasadena,Entire guesthouse,2.0,6,234.915,2
+Pasadena,Entire home,0.0,2,161.83499999999998,2
+Pasadena,Entire home,1.0,2,178.08499999999998,6
+Pasadena,Entire home,1.0,3,198.67,5
+Pasadena,Entire home,1.0,4,514.0,1
+Pasadena,Entire home,2.0,3,347.5,3
+Pasadena,Entire home,2.0,4,227.575,14
+Pasadena,Entire home,2.0,5,307.5,3
+Pasadena,Entire home,2.0,6,294.5,3
+Pasadena,Entire home,3.0,5,612.39,2
+Pasadena,Entire home,3.0,6,503.125,8
+Pasadena,Entire home,3.0,7,976.0,1
+Pasadena,Entire home,3.0,8,421.62,6
+Pasadena,Entire home,3.0,9,363.47,1
+Pasadena,Entire home,3.0,10,570.67,1
+Pasadena,Entire home,4.0,6,860.71,1
+Pasadena,Entire home,4.0,7,867.14,1
+Pasadena,Entire home,4.0,8,941.33,3
+Pasadena,Entire home,4.0,9,723.0,1
+Pasadena,Entire home,4.0,10,746.1,2
+Pasadena,Entire home,5.0,12,660.625,2
+Pasadena,Entire rental unit,0.0,2,178.5,2
+Pasadena,Entire rental unit,0.0,3,278.21500000000003,2
+Pasadena,Entire rental unit,1.0,2,181.1,2
+Pasadena,Entire rental unit,1.0,3,239.85,3
+Pasadena,Entire rental unit,1.0,4,244.0,1
+Pasadena,Entire rental unit,2.0,3,196.67,1
+Pasadena,Entire rental unit,2.0,5,343.0,2
+Pasadena,Entire rental unit,2.0,6,252.19,2
+Pasadena,Entire townhouse,2.0,4,297.5,3
+Pasadena,Private room in condo,1.0,1,126.2,1
+Pasadena,Private room in guest suite,1.0,2,139.05,2
+Pasadena,Private room in home,1.0,1,196.0,3
+Pasadena,Private room in home,1.0,2,150.0,16
+Pasadena,Private room in home,1.0,3,148.4,1
+Pasadena,Private room in home,1.0,4,111.15,1
+Pasadena,Private room in home,2.0,4,373.0,1
+Pasadena,Private room in rental unit,1.0,2,176.25,2
+Pasadena,Private room in townhouse,1.0,1,186.0,1
+Pasadena,Private room in townhouse,1.0,2,140.0,1
+Pasadena,Room in hotel,1.0,2,129.7,2
+Pasadena,Room in hotel,1.0,4,176.0,1
+Pasadena,Unique private room,1.0,2,187.33,1
+Pico Rivera,Entire guest suite,1.0,2,147.4,1
+Pico Rivera,Entire guesthouse,0.0,2,115.0,1
+Pico Rivera,Entire guesthouse,1.0,2,233.0,1
+Pico Rivera,Entire guesthouse,1.0,3,232.79,1
+Pico Rivera,Entire guesthouse,1.0,4,199.91,2
+Pico Rivera,Entire home,1.0,2,119.0,1
+Pico Rivera,Entire home,2.0,4,252.0,1
+Pico Rivera,Entire home,2.0,5,233.0,1
+Pico Rivera,Entire home,2.0,6,410.5,1
+Pico Rivera,Entire home,3.0,6,435.0,3
+Pico Rivera,Entire home,3.0,10,473.5,1
+Pico Rivera,Entire home,4.0,8,435.83500000000004,2
+Pico Rivera,Entire home,4.0,10,681.36,1
+Pico Rivera,Entire rental unit,1.0,4,137.0,1
+Pico Rivera,Entire townhouse,3.0,6,258.29,1
+Pico Rivera,Private room in home,1.0,1,84.5,1
+Pico Rivera,Private room in home,1.0,2,64.0,3
+Pico Rivera,Room in hotel,1.0,2,228.0,1
+Pico Rivera,Tiny home,1.0,2,155.0,1
+Pico Rivera,Unique entire place,1.0,4,264.0,1
+Pico-Robertson,Entire bungalow,2.0,3,358.33,1
+Pico-Robertson,Entire guesthouse,1.0,3,347.0,1
+Pico-Robertson,Entire home,2.0,6,342.5,1
+Pico-Robertson,Entire home,3.0,7,432.28,1
+Pico-Robertson,Entire home,5.0,10,674.0,1
+Pico-Robertson,Entire home,5.0,12,508.0,1
+Pico-Robertson,Entire rental unit,1.0,3,248.5,1
+Pico-Robertson,Private room in condo,1.0,2,207.5,1
+Pico-Robertson,Room in hotel,1.0,2,213.0,1
+Pico-Union,Entire condo,3.0,8,490.0,1
+Pico-Union,Entire home,3.0,6,492.0,1
+Playa Vista,Entire condo,2.0,3,393.0,1
+Playa Vista,Entire guest suite,1.0,2,157.0,1
+Playa Vista,Entire guesthouse,0.0,2,189.0,1
+Playa Vista,Entire home,2.0,4,281.46,1
+Playa Vista,Entire home,2.0,5,407.0,1
+Playa Vista,Entire home,2.0,6,382.06,1
+Playa Vista,Entire home,3.0,6,685.4,1
+Playa Vista,Entire home,3.0,8,453.67,1
+Playa Vista,Entire home,4.0,6,958.59,1
+Playa Vista,Entire rental unit,1.0,2,319.0,1
+Playa Vista,Private room in home,1.0,2,210.0,1
+Playa del Rey,Entire condo,2.0,4,463.0,1
+Playa del Rey,Entire condo,2.0,5,491.0,1
+Playa del Rey,Entire condo,2.0,6,325.0,1
+Playa del Rey,Entire guest suite,1.0,2,174.5,1
+Playa del Rey,Entire guesthouse,1.0,2,204.0,1
+Playa del Rey,Entire home,2.0,5,477.67,1
+Playa del Rey,Entire home,3.0,8,875.5,2
+Playa del Rey,Entire rental unit,1.0,2,356.7,1
+Playa del Rey,Entire rental unit,1.0,4,354.0,1
+Playa del Rey,Private room in home,1.0,2,170.0,1
+Playa del Rey,Private room in home,1.0,4,152.0,1
+Pomona,Entire guesthouse,0.0,2,206.0,1
+Pomona,Entire guesthouse,1.0,4,289.73,2
+Pomona,Entire home,1.0,3,215.0,1
+Pomona,Entire home,2.0,4,250.0,1
+Pomona,Entire home,2.0,5,596.0,1
+Pomona,Entire home,2.0,6,197.0,1
+Pomona,Entire home,3.0,6,279.5,3
+Pomona,Entire home,3.0,8,349.0,2
+Pomona,Entire home,3.0,14,349.0,1
+Pomona,Entire home,4.0,8,392.33,1
+Pomona,Entire home,4.0,10,683.33,1
+Pomona,Entire home,5.0,10,531.9,1
+Pomona,Private room in home,1.0,2,75.0,6
+Pomona,Room in hotel,1.0,2,100.0,1
+Pomona,Unique private room,1.0,2,112.5,1
+Porter Ranch,Entire guesthouse,1.0,2,238.4,1
+Porter Ranch,Entire home,1.0,2,224.0,1
+Porter Ranch,Entire home,3.0,6,514.1,1
+Porter Ranch,Entire home,4.0,8,1004.13,1
+Quartz Hill,Camper/RV,1.0,4,160.0,1
+Quartz Hill,Entire cottage,1.0,5,188.0,1
+Quartz Hill,Entire guesthouse,1.0,2,136.8,1
+Quartz Hill,Entire guesthouse,2.0,6,245.0,1
+Quartz Hill,Entire home,1.0,3,150.0,1
+Quartz Hill,Entire home,3.0,4,195.6,1
+Quartz Hill,Entire home,3.0,6,271.33,3
+Quartz Hill,Entire home,4.0,10,482.0,1
+Quartz Hill,Unique entire place,4.0,9,209.1,1
+Rancho Palos Verdes,Entire guesthouse,0.0,4,390.0,1
+Rancho Palos Verdes,Entire guesthouse,1.0,2,245.0,1
+Rancho Palos Verdes,Entire villa,2.0,6,1130.0,1
+Rancho Palos Verdes,Entire villa,3.0,6,1591.69,2
+Rancho Park,Entire guesthouse,2.0,4,279.27,1
+Rancho Park,Entire guesthouse,2.0,6,451.0,1
+Rancho Park,Entire home,2.0,5,337.0,1
+Rancho Park,Entire home,3.0,6,470.0,1
+Rancho Park,Private room in home,1.0,2,146.5,1
+Redondo Beach,Entire bungalow,1.0,2,241.115,2
+Redondo Beach,Entire condo,1.0,2,288.83,1
+Redondo Beach,Entire condo,1.0,4,143.6,1
+Redondo Beach,Entire condo,2.0,4,282.21,1
+Redondo Beach,Entire condo,2.0,6,367.0,1
+Redondo Beach,Entire condo,3.0,5,557.0,1
+Redondo Beach,Entire condo,4.0,5,545.4,1
+Redondo Beach,Entire cottage,2.0,3,306.0,1
+Redondo Beach,Entire guest suite,0.0,2,128.64,1
+Redondo Beach,Entire guest suite,1.0,2,235.5,1
+Redondo Beach,Entire guesthouse,0.0,2,207.67,1
+Redondo Beach,Entire guesthouse,1.0,2,256.55,2
+Redondo Beach,Entire guesthouse,1.0,3,265.0,3
+Redondo Beach,Entire guesthouse,1.0,4,254.0,4
+Redondo Beach,Entire guesthouse,2.0,4,347.86,1
+Redondo Beach,Entire guesthouse,3.0,6,310.1,1
+Redondo Beach,Entire home,0.0,1,196.6,1
+Redondo Beach,Entire home,1.0,1,193.6,1
+Redondo Beach,Entire home,1.0,2,191.55,2
+Redondo Beach,Entire home,1.0,4,237.5,1
+Redondo Beach,Entire home,2.0,2,325.25,2
+Redondo Beach,Entire home,2.0,3,388.57,1
+Redondo Beach,Entire home,2.0,4,281.0,3
+Redondo Beach,Entire home,2.0,5,470.33500000000004,2
+Redondo Beach,Entire home,3.0,4,175.0,1
+Redondo Beach,Entire home,3.0,5,520.0699999999999,2
+Redondo Beach,Entire home,3.0,6,570.085,8
+Redondo Beach,Entire home,3.0,8,542.0,1
+Redondo Beach,Entire home,6.0,12,1416.67,1
+Redondo Beach,Entire rental unit,1.0,2,145.0,3
+Redondo Beach,Entire rental unit,1.0,4,349.0,5
+Redondo Beach,Entire rental unit,2.0,4,437.29,3
+Redondo Beach,Entire rental unit,2.0,5,363.5,1
+Redondo Beach,Entire rental unit,2.0,6,197.33,1
+Redondo Beach,Entire townhouse,2.0,8,245.0,1
+Redondo Beach,Entire townhouse,3.0,5,225.22,1
+Redondo Beach,Entire townhouse,3.0,6,571.0,1
+Redondo Beach,Entire townhouse,3.0,7,381.0,1
+Redondo Beach,Private room in guest suite,1.0,2,192.5,1
+Redondo Beach,Private room in home,0.0,2,158.0,1
+Redondo Beach,Private room in home,1.0,1,129.0,1
+Redondo Beach,Private room in home,1.0,2,151.0,6
+Redondo Beach,Private room in rental unit,1.0,2,238.25,2
+Redondo Beach,Private room in townhouse,1.0,1,105.35,2
+Redondo Beach,Private room in townhouse,1.0,2,124.0,3
+Redondo Beach,Room in hotel,1.0,2,266.0,1
+Redondo Beach,Room in hotel,1.0,4,307.0,1
+Redondo Beach,Tiny home,1.0,2,179.0,1
+Redondo Beach,Unique entire place,1.0,3,279.0,1
+Redondo Beach,Unique entire place,2.0,5,363.5,1
+Redondo Beach,Unique private room,1.0,1,142.0,1
+Redondo Beach,Unique private room,1.0,4,749.0,1
+Reseda,Entire guest suite,1.0,2,179.0,1
+Reseda,Entire guest suite,1.0,3,227.0,1
+Reseda,Entire guesthouse,0.0,2,178.0,1
+Reseda,Entire guesthouse,1.0,2,537.0,1
+Reseda,Entire home,3.0,6,408.0,3
+Reseda,Entire home,4.0,8,475.0,2
+Reseda,Private room in guest suite,0.0,2,80.59,1
+Reseda,Private room in guest suite,1.0,2,155.0,1
+Reseda,Unique private room,1.0,3,147.0,1
+Rolling Hills Estates,Entire guest suite,1.0,2,182.67,1
+Rolling Hills Estates,Entire guesthouse,1.0,2,217.0,1
+Rolling Hills Estates,Entire guesthouse,1.0,4,316.0,1
+Rolling Hills Estates,Entire guesthouse,1.0,5,277.81,2
+Rolling Hills Estates,Entire guesthouse,2.0,6,209.5,1
+Rolling Hills Estates,Entire home,2.0,3,412.79,1
+Rolling Hills Estates,Entire home,3.0,6,635.0,1
+Rolling Hills Estates,Private room in home,1.0,2,211.0,1
+Rosemead,Entire guesthouse,1.0,2,162.25,2
+Rosemead,Entire home,2.0,4,302.5,2
+Rosemead,Entire home,3.0,8,338.5,1
+Rosemead,Entire home,5.0,12,1290.0,1
+Rosemead,Private room in home,1.0,2,59.625,2
+Rosemead,Private room in home,1.0,3,102.0,1
+Rowland Heights,Camper/RV,1.0,2,118.0,1
+Rowland Heights,Entire condo,2.0,5,207.5,1
+Rowland Heights,Entire cottage,1.0,2,123.5,1
+Rowland Heights,Entire guest suite,1.0,2,185.0,1
+Rowland Heights,Entire guest suite,1.0,4,166.25,2
+Rowland Heights,Entire guest suite,1.0,5,146.0,1
+Rowland Heights,Entire guesthouse,0.0,2,80.2,1
+Rowland Heights,Entire guesthouse,1.0,3,101.4,1
+Rowland Heights,Entire guesthouse,1.0,4,190.8,3
+Rowland Heights,Entire guesthouse,2.0,4,174.5,1
+Rowland Heights,Entire guesthouse,2.0,5,355.67,1
+Rowland Heights,Entire home,1.0,2,98.095,2
+Rowland Heights,Entire home,1.0,3,163.0,1
+Rowland Heights,Entire home,1.0,4,425.4,1
+Rowland Heights,Entire home,2.0,4,290.0,1
+Rowland Heights,Entire home,2.0,5,188.0,1
+Rowland Heights,Entire home,3.0,5,259.0,1
+Rowland Heights,Entire home,3.0,6,235.6,1
+Rowland Heights,Entire home,3.0,7,281.405,2
+Rowland Heights,Entire home,4.0,6,543.0,3
+Rowland Heights,Entire home,4.0,8,299.5,2
+Rowland Heights,Entire home,4.0,9,444.5,2
+Rowland Heights,Entire home,4.0,10,422.24,5
+Rowland Heights,Entire home,4.0,12,444.5,3
+Rowland Heights,Entire home,5.0,10,571.915,2
+Rowland Heights,Entire home,5.0,12,394.64,1
+Rowland Heights,Entire home,5.0,14,438.5,1
+Rowland Heights,Entire home,5.0,16,680.9,2
+Rowland Heights,Entire home,7.0,16,789.3299999999999,2
+Rowland Heights,Entire home,8.0,16,676.0,1
+Rowland Heights,Entire rental unit,2.0,4,166.0,1
+Rowland Heights,Entire villa,3.0,5,244.0,1
+Rowland Heights,Private room in guest suite,1.0,2,72.0,1
+Rowland Heights,Private room in home,1.0,1,71.05,2
+Rowland Heights,Private room in home,1.0,2,71.2,13
+Rowland Heights,Private room in home,1.0,3,145.0,1
+Rowland Heights,Private room in home,2.0,2,65.27,1
+Rowland Heights,Private room in home,2.0,5,101.5,1
+Rowland Heights,Unique private room,1.0,4,125.33,1
+San Dimas,Entire home,1.0,4,160.5,1
+San Dimas,Entire home,3.0,6,198.0,1
+San Dimas,Entire home,4.0,8,454.67,1
+San Dimas,Entire loft,1.0,2,153.67,1
+San Dimas,Entire rental unit,0.0,2,142.89,1
+San Dimas,Entire townhouse,3.0,6,289.86,1
+San Dimas,Private room in home,1.0,1,550.5,2
+San Dimas,Private room in home,1.0,2,68.57,1
+San Dimas,Private room in home,1.0,3,150.0,1
+San Dimas,Private room in townhouse,1.0,1,62.8,1
+San Dimas,Tiny home,1.0,2,160.5,1
+San Fernando,Entire guesthouse,1.0,2,177.0,1
+San Fernando,Entire guesthouse,1.0,4,174.25,2
+San Fernando,Entire home,2.0,5,275.5,1
+San Fernando,Entire home,2.0,6,325.0,2
+San Fernando,Entire home,2.0,8,475.0,1
+San Fernando,Entire home,3.0,8,497.0,1
+San Fernando,Entire home,3.0,12,456.5,1
+San Fernando,Entire loft,0.0,2,140.0,1
+San Fernando,Entire rental unit,1.0,2,258.0,1
+San Fernando,Private room in home,1.0,2,128.66500000000002,2
+San Gabriel,Entire guest suite,1.0,2,161.33,1
+San Gabriel,Entire guest suite,1.0,3,142.0,1
+San Gabriel,Entire guesthouse,1.0,2,143.0,1
+San Gabriel,Entire guesthouse,1.0,4,274.0,1
+San Gabriel,Entire guesthouse,2.0,4,215.0,3
+San Gabriel,Entire home,1.0,3,210.0,1
+San Gabriel,Entire home,2.0,4,170.365,2
+San Gabriel,Entire home,2.0,5,244.0,1
+San Gabriel,Entire home,2.0,8,413.5,1
+San Gabriel,Entire home,3.0,5,203.7,1
+San Gabriel,Entire home,3.0,6,306.75,6
+San Gabriel,Entire home,3.0,7,330.0,1
+San Gabriel,Entire home,3.0,8,421.0,1
+San Gabriel,Entire townhouse,2.0,4,250.0,1
+San Gabriel,Entire townhouse,3.0,5,195.2,1
+San Gabriel,Private room in home,1.0,1,100.44,2
+San Gabriel,Private room in home,1.0,2,106.25,2
+San Gabriel,Private room in home,1.0,3,147.0,1
+San Gabriel,Private room in townhouse,1.0,2,123.0,1
+San Gabriel,Unique private room,1.0,2,113.5,2
+San Pasqual,Entire guesthouse,0.0,1,240.4,1
+San Pasqual,Entire guesthouse,1.0,2,178.0,1
+San Pasqual,Entire home,2.0,5,405.5,1
+San Pasqual,Entire home,4.0,7,444.75,1
+San Pasqual,Entire home,4.0,10,439.0,1
+San Pasqual,Unique private room,1.0,1,202.5,1
+San Pedro,Entire condo,1.0,2,292.5,1
+San Pedro,Entire guest suite,1.0,2,159.03,3
+San Pedro,Entire guest suite,2.0,4,674.0,1
+San Pedro,Entire home,2.0,4,423.16499999999996,2
+San Pedro,Entire home,2.0,6,254.67,1
+San Pedro,Entire home,3.0,4,659.0,1
+San Pedro,Entire home,3.0,6,596.5,5
+San Pedro,Entire home,3.0,8,639.5,1
+San Pedro,Entire home,3.0,9,749.37,1
+San Pedro,Entire home,4.0,8,628.0,1
+San Pedro,Entire home,5.0,12,805.76,1
+San Pedro,Entire rental unit,1.0,2,124.0,1
+San Pedro,Entire villa,6.0,16,921.0,1
+San Pedro,Private room in home,1.0,2,138.75,2
+San Pedro,Private room in home,2.0,4,244.0,1
+Santa Clarita,Camper/RV,2.0,6,224.0,1
+Santa Clarita,Entire condo,1.0,3,301.33,1
+Santa Clarita,Entire condo,1.0,4,337.0,1
+Santa Clarita,Entire condo,2.0,4,400.5,2
+Santa Clarita,Entire condo,2.0,6,352.5,4
+Santa Clarita,Entire condo,3.0,6,384.0,2
+Santa Clarita,Entire condo,3.0,8,225.5,1
+Santa Clarita,Entire guest suite,0.0,2,229.0,1
+Santa Clarita,Entire guest suite,0.0,3,153.0,1
+Santa Clarita,Entire guest suite,1.0,2,170.0,3
+Santa Clarita,Entire guest suite,1.0,3,163.67,1
+Santa Clarita,Entire guesthouse,0.0,3,131.6,1
+Santa Clarita,Entire guesthouse,1.0,2,200.0,5
+Santa Clarita,Entire guesthouse,1.0,3,244.5,2
+Santa Clarita,Entire guesthouse,1.0,4,155.0,3
+Santa Clarita,Entire home,1.0,2,215.7,1
+Santa Clarita,Entire home,1.0,3,152.0,1
+Santa Clarita,Entire home,1.0,4,229.5,1
+Santa Clarita,Entire home,2.0,4,373.16499999999996,2
+Santa Clarita,Entire home,2.0,5,270.0,1
+Santa Clarita,Entire home,2.0,6,539.0,2
+Santa Clarita,Entire home,3.0,6,406.6,3
+Santa Clarita,Entire home,3.0,7,385.0,1
+Santa Clarita,Entire home,3.0,8,332.0,1
+Santa Clarita,Entire home,3.0,9,1437.0,1
+Santa Clarita,Entire home,3.0,10,460.625,2
+Santa Clarita,Entire home,4.0,4,468.5,1
+Santa Clarita,Entire home,4.0,8,483.0,2
+Santa Clarita,Entire home,4.0,10,604.0,3
+Santa Clarita,Entire home,4.0,12,273.88,1
+Santa Clarita,Entire home,5.0,9,385.67,1
+Santa Clarita,Entire home,5.0,10,451.21,1
+Santa Clarita,Entire rental unit,1.0,3,213.25,2
+Santa Clarita,Entire rental unit,1.0,4,158.6,1
+Santa Clarita,Entire rental unit,2.0,4,213.33,1
+Santa Clarita,Entire rental unit,2.0,5,336.0,1
+Santa Clarita,Entire rental unit,3.0,8,443.0,1
+Santa Clarita,Entire townhouse,2.0,8,473.0,1
+Santa Clarita,Entire villa,4.0,8,295.0,1
+Santa Clarita,Entire villa,4.0,12,607.0,1
+Santa Clarita,Entire villa,5.0,11,1063.4,1
+Santa Clarita,Private room in condo,1.0,1,102.0,1
+Santa Clarita,Private room in guest suite,1.0,2,190.0,1
+Santa Clarita,Private room in home,1.0,1,121.16499999999999,4
+Santa Clarita,Private room in home,1.0,2,98.0,5
+Santa Clarita,Private room in home,1.0,3,82.0,1
+Santa Clarita,Private room in rental unit,1.0,2,68.79,1
+Santa Clarita,Room in hotel,0.0,4,164.0,1
+Santa Clarita,Room in hotel,1.0,2,167.0,1
+Santa Clarita,Room in hotel,1.0,4,167.0,1
+Santa Clarita,Room in hotel,1.0,6,183.0,1
+Santa Clarita,Unique entire place,1.0,2,257.8,2
+Santa Monica,Entire bungalow,1.0,2,272.33,3
+Santa Monica,Entire bungalow,2.0,4,434.67,1
+Santa Monica,Entire condo,1.0,2,566.8,1
+Santa Monica,Entire condo,1.0,3,380.75,1
+Santa Monica,Entire condo,1.0,4,346.0,1
+Santa Monica,Entire condo,2.0,4,450.0,3
+Santa Monica,Entire condo,2.0,6,404.0,1
+Santa Monica,Entire condo,3.0,7,557.0,1
+Santa Monica,Entire guest suite,0.0,2,189.0,3
+Santa Monica,Entire guest suite,0.0,3,293.0,1
+Santa Monica,Entire guest suite,1.0,2,223.83499999999998,8
+Santa Monica,Entire guest suite,1.0,3,388.5,3
+Santa Monica,Entire guest suite,2.0,4,455.67,1
+Santa Monica,Entire guest suite,2.0,6,460.6,2
+Santa Monica,Entire guest suite,3.0,6,446.75,1
+Santa Monica,Entire guesthouse,0.0,1,317.9,1
+Santa Monica,Entire guesthouse,0.0,2,253.0,7
+Santa Monica,Entire guesthouse,0.0,3,493.0,1
+Santa Monica,Entire guesthouse,1.0,1,277.835,2
+Santa Monica,Entire guesthouse,1.0,2,280.0,10
+Santa Monica,Entire guesthouse,1.0,3,305.5,2
+Santa Monica,Entire guesthouse,1.0,4,379.325,2
+Santa Monica,Entire guesthouse,2.0,4,604.0,1
+Santa Monica,Entire home,1.0,2,250.55,2
+Santa Monica,Entire home,1.0,3,296.0,1
+Santa Monica,Entire home,1.0,4,335.0,1
+Santa Monica,Entire home,2.0,3,421.5,1
+Santa Monica,Entire home,2.0,4,424.61,4
+Santa Monica,Entire home,2.0,5,410.8,1
+Santa Monica,Entire home,2.0,6,376.0,1
+Santa Monica,Entire home,3.0,4,503.16999999999996,2
+Santa Monica,Entire home,3.0,6,818.75,6
+Santa Monica,Entire home,3.0,7,691.335,2
+Santa Monica,Entire home,3.0,8,1220.0,1
+Santa Monica,Entire home,4.0,8,804.0,1
+Santa Monica,Entire loft,0.0,2,241.4,1
+Santa Monica,Entire loft,1.0,2,267.125,2
+Santa Monica,Entire rental unit,0.0,2,289.5,1
+Santa Monica,Entire rental unit,1.0,2,303.015,16
+Santa Monica,Entire rental unit,1.0,3,270.4,7
+Santa Monica,Entire rental unit,1.0,4,277.5,10
+Santa Monica,Entire rental unit,2.0,3,412.0,1
+Santa Monica,Entire rental unit,2.0,4,436.0,7
+Santa Monica,Entire rental unit,2.0,5,507.25,2
+Santa Monica,Entire rental unit,2.0,6,388.25,4
+Santa Monica,Entire rental unit,2.0,7,479.12,2
+Santa Monica,Entire rental unit,3.0,4,602.0,1
+Santa Monica,Entire townhouse,1.0,4,160.0,1
+Santa Monica,Entire townhouse,2.0,6,400.0,1
+Santa Monica,Entire townhouse,3.0,6,513.0,1
+Santa Monica,Private room in condo,1.0,1,152.35,5
+Santa Monica,Private room in condo,1.0,2,177.15,7
+Santa Monica,Private room in condo,1.0,4,315.5,1
+Santa Monica,Private room in guest suite,0.0,2,253.75,1
+Santa Monica,Private room in guest suite,1.0,1,153.0,1
+Santa Monica,Private room in home,1.0,1,125.0,1
+Santa Monica,Private room in home,1.0,2,195.0,9
+Santa Monica,Private room in home,1.0,3,183.0,1
+Santa Monica,Private room in home,1.0,4,209.0,1
+Santa Monica,Private room in rental unit,1.0,1,168.935,8
+Santa Monica,Private room in rental unit,1.0,2,164.5,8
+Santa Monica,Private room in townhouse,1.0,2,156.25,6
+Santa Monica,Room in hotel,1.0,2,619.0,5
+Santa Monica,Room in hotel,1.0,4,433.15,3
+Santa Monica,Tiny home,1.0,2,201.33,1
+Santa Monica,Tiny home,2.0,4,442.56,1
+Santa Monica,Unique entire place,1.0,2,253.6,1
+Santa Monica,Unique entire place,6.0,16,1192.0,1
+Santa Monica,Unique private room,1.0,1,165.0,2
+Sawtelle,Entire condo,3.0,6,437.67,1
+Sawtelle,Entire guesthouse,1.0,2,231.23000000000002,2
+Sawtelle,Entire guesthouse,2.0,4,558.0,1
+Sawtelle,Entire home,2.0,4,379.0,1
+Sawtelle,Entire home,2.0,6,651.67,1
+Sawtelle,Entire home,3.0,6,510.605,2
+Sawtelle,Entire home,3.0,7,440.33,1
+Sawtelle,Entire home,4.0,8,785.54,1
+Sawtelle,Entire home,6.0,10,530.04,1
+Sawtelle,Entire loft,1.0,3,409.0,1
+Sawtelle,Entire rental unit,1.0,2,192.0,1
+Sawtelle,Entire rental unit,2.0,4,320.15,2
+Sawtelle,Entire rental unit,3.0,6,687.0,1
+Sawtelle,Entire townhouse,2.0,4,461.5,1
+Sawtelle,Entire townhouse,3.0,6,495.83,1
+Sawtelle,Private room in condo,1.0,2,207.0,1
+Sawtelle,Private room in guest suite,1.0,2,311.0,1
+Sawtelle,Private room in home,1.0,2,231.3,1
+Sawtelle,Unique private room,1.0,2,184.0,1
+Shadow Hills,Entire guesthouse,0.0,2,169.5,1
+Shadow Hills,Private room in home,1.0,1,113.0,1
+Shadow Hills,Private room in home,1.0,2,205.08,1
+Shadow Hills,Private room in home,2.0,4,180.0,1
+Sherman Oaks,Entire bungalow,1.0,2,222.5,1
+Sherman Oaks,Entire condo,1.0,3,316.5,1
+Sherman Oaks,Entire cottage,1.0,2,207.5,1
+Sherman Oaks,Entire guest suite,0.0,3,168.0,1
+Sherman Oaks,Entire guest suite,0.0,4,209.56,1
+Sherman Oaks,Entire guest suite,1.0,2,199.0,5
+Sherman Oaks,Entire guest suite,2.0,5,386.0,1
+Sherman Oaks,Entire guesthouse,0.0,2,229.1,2
+Sherman Oaks,Entire guesthouse,1.0,1,202.75,1
+Sherman Oaks,Entire guesthouse,1.0,2,224.25,2
+Sherman Oaks,Entire guesthouse,1.0,4,276.67,1
+Sherman Oaks,Entire guesthouse,1.0,5,185.0,1
+Sherman Oaks,Entire home,0.0,2,167.75,1
+Sherman Oaks,Entire home,1.0,2,335.21,2
+Sherman Oaks,Entire home,1.0,3,256.9,2
+Sherman Oaks,Entire home,2.0,4,309.375,2
+Sherman Oaks,Entire home,2.0,5,463.66499999999996,2
+Sherman Oaks,Entire home,2.0,6,683.5,2
+Sherman Oaks,Entire home,3.0,5,703.57,1
+Sherman Oaks,Entire home,3.0,6,759.4649999999999,2
+Sherman Oaks,Entire home,3.0,7,544.8,1
+Sherman Oaks,Entire home,3.0,8,611.585,4
+Sherman Oaks,Entire home,3.0,10,877.0,1
+Sherman Oaks,Entire home,4.0,6,973.33,1
+Sherman Oaks,Entire home,4.0,7,644.4,1
+Sherman Oaks,Entire home,4.0,8,735.5,6
+Sherman Oaks,Entire home,4.0,10,720.0,1
+Sherman Oaks,Entire home,5.0,10,638.5,1
+Sherman Oaks,Entire home,5.0,14,968.86,1
+Sherman Oaks,Entire rental unit,2.0,7,470.1,1
+Sherman Oaks,Entire villa,2.0,6,376.0,1
+Sherman Oaks,Entire villa,3.0,5,628.0,1
+Sherman Oaks,Entire villa,5.0,10,1330.4,1
+Sherman Oaks,Private room in home,1.0,2,169.25,4
+Sherman Oaks,Unique private room,1.0,2,236.0,1
+Sierra Madre,Camper/RV,1.0,2,221.5,1
+Sierra Madre,Entire bungalow,2.0,4,331.9,1
+Sierra Madre,Entire cottage,3.0,6,484.0,1
+Sierra Madre,Entire guest suite,1.0,3,157.5,1
+Sierra Madre,Entire guest suite,1.0,4,299.5,1
+Sierra Madre,Entire guesthouse,0.0,2,204.0,2
+Sierra Madre,Entire guesthouse,0.0,4,149.96,1
+Sierra Madre,Entire guesthouse,1.0,2,173.0,1
+Sierra Madre,Entire guesthouse,1.0,4,316.5,1
+Sierra Madre,Entire guesthouse,2.0,6,218.0,1
+Sierra Madre,Entire home,1.0,3,290.0,1
+Sierra Madre,Entire home,2.0,5,282.5,1
+Sierra Madre,Entire home,2.0,6,252.33,2
+Sierra Madre,Entire home,3.0,8,414.8,1
+Sierra Madre,Entire home,4.0,8,618.0,1
+Sierra Madre,Entire rental unit,0.0,1,78.33,1
+Sierra Madre,Entire rental unit,2.0,4,412.0,1
+Sierra Madre,Tiny home,1.0,2,184.0,1
+Sierra Madre,Unique entire place,1.0,3,178.81,1
+Sierra Madre,Unique entire place,5.0,16,373.0,1
+Sierra Madre,Unique private room,1.0,2,163.5,1
+Signal Hill,Entire bungalow,2.0,4,297.5,1
+Signal Hill,Entire guesthouse,1.0,3,150.0,1
+Signal Hill,Entire guesthouse,2.0,6,399.0,1
+Signal Hill,Entire home,2.0,5,282.52,1
+Signal Hill,Entire rental unit,2.0,6,202.5,1
+Signal Hill,Private room in home,1.0,1,174.0,1
+Signal Hill,Private room in home,1.0,2,173.85,2
+Signal Hill,Private room in townhouse,1.0,1,74.17,1
+Silver Lake,Entire bungalow,2.0,4,801.75,1
+Silver Lake,Entire guest suite,0.0,1,169.83499999999998,2
+Silver Lake,Entire guest suite,0.0,2,150.0,1
+Silver Lake,Entire guest suite,1.0,2,249.97500000000002,6
+Silver Lake,Entire guest suite,1.0,3,255.0,1
+Silver Lake,Entire guest suite,1.0,4,365.0,1
+Silver Lake,Entire guest suite,2.0,4,338.475,2
+Silver Lake,Entire guesthouse,0.0,2,381.0,1
+Silver Lake,Entire guesthouse,1.0,2,207.5,3
+Silver Lake,Entire home,1.0,2,269.25,4
+Silver Lake,Entire home,1.0,3,378.33,3
+Silver Lake,Entire home,2.0,4,613.75,8
+Silver Lake,Entire home,2.0,5,804.0,1
+Silver Lake,Entire home,2.0,6,573.0,2
+Silver Lake,Entire home,2.0,7,390.0,1
+Silver Lake,Entire home,3.0,5,686.8,2
+Silver Lake,Entire home,3.0,6,636.0,5
+Silver Lake,Entire home,3.0,8,545.5,1
+Silver Lake,Entire home,3.0,9,265.0,1
+Silver Lake,Entire home,4.0,5,795.0,1
+Silver Lake,Entire home,4.0,6,756.33,1
+Silver Lake,Entire rental unit,0.0,2,153.065,2
+Silver Lake,Entire rental unit,0.0,3,199.0,1
+Silver Lake,Entire rental unit,1.0,2,268.75,6
+Silver Lake,Entire rental unit,2.0,5,394.5,1
+Silver Lake,Entire villa,5.0,12,1199.5,1
+Silver Lake,Private room in home,1.0,2,188.25,5
+Silver Lake,Private room in home,2.0,4,238.25,2
+Silver Lake,Private room in townhouse,1.0,2,255.0,1
+Silver Lake,Unique entire place,1.0,2,246.5,1
+South El Monte,Entire home,1.0,3,170.0,1
+South El Monte,Entire home,3.0,6,328.0,1
+South El Monte,Entire home,3.0,7,243.0,1
+South El Monte,Entire home,4.0,14,366.0,2
+South El Monte,Entire rental unit,1.0,2,185.0,1
+South El Monte,Entire rental unit,2.0,4,270.0,1
+South El Monte,Private room in home,1.0,2,82.60499999999999,2
+South Gate,Entire guesthouse,0.0,1,133.67,1
+South Gate,Entire guesthouse,1.0,1,110.67,1
+South Gate,Entire guesthouse,1.0,2,121.0,1
+South Gate,Entire guesthouse,1.0,4,202.0,1
+South Gate,Entire guesthouse,2.0,4,266.0,1
+South Gate,Entire guesthouse,2.0,6,177.4,2
+South Gate,Entire guesthouse,2.0,8,225.0,1
+South Gate,Entire guesthouse,2.0,9,362.0,1
+South Gate,Entire guesthouse,2.0,10,409.0,1
+South Gate,Entire home,0.0,4,243.0,1
+South Gate,Entire home,1.0,2,132.695,2
+South Gate,Entire home,1.0,3,87.74,1
+South Gate,Entire home,2.0,4,286.18,1
+South Gate,Entire home,2.0,7,354.0,1
+South Gate,Entire home,2.0,9,260.0,1
+South Gate,Entire home,3.0,6,277.06,2
+South Gate,Entire home,3.0,7,327.0,1
+South Gate,Entire home,3.0,10,459.5,1
+South Gate,Entire home,3.0,16,408.0,1
+South Gate,Entire rental unit,0.0,4,161.5,1
+South Gate,Entire rental unit,1.0,2,195.28,1
+South Gate,Entire rental unit,1.0,4,171.0,1
+South Gate,Entire rental unit,2.0,4,225.0,1
+South Gate,Entire rental unit,2.0,6,342.35,1
+South Gate,Entire townhouse,1.0,2,141.0,1
+South Gate,Private room in home,1.0,2,120.0,1
+South Pasadena,Entire cottage,2.0,5,223.0,1
+South Pasadena,Entire guest suite,0.0,2,126.0,1
+South Pasadena,Entire guest suite,0.0,3,264.0,1
+South Pasadena,Entire guest suite,0.0,4,224.5,1
+South Pasadena,Entire guest suite,1.0,2,178.5,1
+South Pasadena,Entire guest suite,1.0,4,164.5,1
+South Pasadena,Entire guesthouse,0.0,2,182.40499999999997,2
+South Pasadena,Entire guesthouse,0.0,4,290.75,2
+South Pasadena,Entire guesthouse,1.0,2,191.5,5
+South Pasadena,Entire guesthouse,1.0,3,239.0,3
+South Pasadena,Entire guesthouse,1.0,4,235.0,2
+South Pasadena,Entire guesthouse,1.0,5,162.33,1
+South Pasadena,Entire guesthouse,1.0,6,206.5,1
+South Pasadena,Entire guesthouse,2.0,4,415.0,1
+South Pasadena,Entire home,1.0,3,207.0,1
+South Pasadena,Entire home,1.0,4,342.5,1
+South Pasadena,Entire home,2.0,4,377.335,2
+South Pasadena,Entire home,2.0,6,469.0,3
+South Pasadena,Entire home,3.0,6,407.6,1
+South Pasadena,Entire home,3.0,10,363.67,1
+South Pasadena,Entire rental unit,2.0,5,360.0,1
+South Pasadena,Room in hotel,1.0,2,194.0,1
+South Pasadena,Tiny home,1.0,2,98.8,1
+South Pasadena,Unique entire place,1.0,4,302.0,1
+South Pasadena,Unique entire place,2.0,4,364.0,1
+South Pasadena,Unique private room,1.0,4,158.6,1
+South San Gabriel,Entire guesthouse,1.0,2,131.0,1
+South San Gabriel,Entire home,0.0,2,89.5,1
+South San Gabriel,Entire home,2.0,4,222.1,1
+South San Gabriel,Entire home,3.0,6,235.5,2
+South San Gabriel,Entire home,3.0,8,296.0,1
+South San Gabriel,Entire home,6.0,16,526.9,1
+South San Gabriel,Private room in home,1.0,2,102.0,1
+South San Gabriel,Private room in home,1.0,3,91.0,1
+South San Gabriel,Private room in home,1.0,4,98.0,1
+South Whittier,Entire bungalow,3.0,6,457.67,1
+South Whittier,Entire guest suite,2.0,5,254.5,1
+South Whittier,Entire guesthouse,0.0,2,151.0,1
+South Whittier,Entire guesthouse,1.0,2,124.5,2
+South Whittier,Entire guesthouse,1.0,3,189.5,2
+South Whittier,Entire guesthouse,1.0,4,170.75,2
+South Whittier,Entire home,2.0,4,227.0,2
+South Whittier,Entire home,3.0,6,375.25,4
+South Whittier,Entire home,3.0,7,428.0,1
+South Whittier,Entire home,4.0,8,354.82,1
+South Whittier,Entire home,4.0,10,611.0,1
+South Whittier,Entire rental unit,1.0,3,212.0,1
+South Whittier,Private room in guest suite,0.0,2,126.0,1
+South Whittier,Private room in home,1.0,1,160.0,1
+South Whittier,Private room in home,1.0,3,100.0,1
+Southeast Antelope Valley,Camper/RV,1.0,3,82.16,1
+Southeast Antelope Valley,Entire guesthouse,1.0,3,225.0,1
+Southeast Antelope Valley,Entire home,3.0,6,382.58,1
+Southeast Antelope Valley,Entire home,3.0,8,251.0,1
+Southeast Antelope Valley,Entire home,4.0,8,1216.03,1
+Southeast Antelope Valley,Entire home,5.0,12,442.0,1
+Southeast Antelope Valley,Entire rental unit,1.0,2,128.42,1
+Southeast Antelope Valley,Tiny home,1.0,2,130.0,1
+Southeast Antelope Valley,Unique entire place,1.0,7,321.0,1
+Southeast Antelope Valley,Unique entire place,2.0,6,128.0,1
+Southeast Antelope Valley,Unique entire place,3.0,5,247.67,1
+Southeast Antelope Valley,Unique entire place,3.0,10,274.0,1
+Stevenson Ranch,Entire townhouse,2.0,4,200.67,1
+Stevenson Ranch,Private room in townhouse,1.0,1,72.73,1
+Stevenson Ranch,Private room in townhouse,2.0,1,102.6,1
+Studio City,Entire guest suite,0.0,2,197.25,1
+Studio City,Entire guest suite,1.0,2,282.5,5
+Studio City,Entire guest suite,1.0,4,226.57,2
+Studio City,Entire guesthouse,0.0,2,199.0,1
+Studio City,Entire guesthouse,1.0,2,304.0,1
+Studio City,Entire guesthouse,1.0,3,379.5,1
+Studio City,Entire guesthouse,2.0,6,415.65999999999997,2
+Studio City,Entire home,0.0,2,266.0,1
+Studio City,Entire home,0.0,3,210.0,1
+Studio City,Entire home,1.0,2,196.3,2
+Studio City,Entire home,1.0,6,399.9,1
+Studio City,Entire home,2.0,5,395.5,1
+Studio City,Entire home,2.0,6,450.5,4
+Studio City,Entire home,3.0,6,652.0,7
+Studio City,Entire home,3.0,8,449.0,1
+Studio City,Entire home,4.0,8,908.01,1
+Studio City,Entire home,4.0,10,780.0,1
+Studio City,Entire home,4.0,12,617.3,1
+Studio City,Entire home,5.0,10,1340.0,1
+Studio City,Entire home,5.0,12,1645.0,1
+Studio City,Entire home,6.0,14,1081.0,1
+Studio City,Entire loft,1.0,2,588.0,1
+Studio City,Private room in home,1.0,2,226.0,4
+Sun Valley,Entire home,2.0,4,282.26,1
+Sun Valley,Entire home,3.0,6,520.86,1
+Sun Valley,Entire home,3.0,8,428.05,2
+Sun Valley,Entire home,4.0,10,829.33,1
+Sun Valley,Entire home,5.0,14,623.0,1
+Sun Valley,Entire home,6.0,12,550.0,1
+Sun Valley,Entire rental unit,2.0,7,485.5,1
+Sun Valley,Private room in home,1.0,2,192.0,1
+Sylmar,Entire guesthouse,1.0,2,185.0,1
+Sylmar,Entire guesthouse,1.0,4,212.0,1
+Sylmar,Entire guesthouse,1.0,6,264.0,1
+Sylmar,Entire home,3.0,3,199.5,1
+Sylmar,Entire home,3.0,8,409.0,1
+Sylmar,Entire home,4.0,8,543.33,1
+Sylmar,Entire home,5.0,12,666.67,1
+Sylmar,Entire home,6.0,15,666.6,1
+Sylmar,Private room in home,1.0,1,59.5,1
+Tarzana,Entire guest suite,0.0,2,177.5,1
+Tarzana,Entire guesthouse,0.0,3,151.1,1
+Tarzana,Entire guesthouse,1.0,2,260.5,1
+Tarzana,Entire guesthouse,2.0,4,525.0,1
+Tarzana,Entire home,1.0,3,231.0,1
+Tarzana,Entire home,2.0,4,402.0,1
+Tarzana,Entire home,2.0,5,385.0,1
+Tarzana,Entire home,3.0,5,609.4,1
+Tarzana,Entire home,3.0,6,380.67,1
+Tarzana,Entire home,3.0,7,361.0,1
+Tarzana,Entire home,3.0,8,482.33,1
+Tarzana,Entire home,4.0,8,429.975,2
+Tarzana,Entire home,4.0,10,548.25,2
+Tarzana,Entire home,5.0,10,1006.5,3
+Tarzana,Entire home,6.0,12,851.22,1
+Tarzana,Entire rental unit,1.0,3,288.67,1
+Tarzana,Entire townhouse,3.0,6,338.5,1
+Tarzana,Private room in home,1.0,2,221.0,2
+Temple City,Entire guesthouse,1.0,2,194.0,2
+Temple City,Entire guesthouse,2.0,4,194.0,1
+Temple City,Entire home,1.0,1,115.0,1
+Temple City,Entire home,1.0,2,181.5,2
+Temple City,Entire home,2.0,4,231.75,2
+Temple City,Entire home,2.0,6,276.0,1
+Temple City,Entire home,3.0,10,320.9,1
+Temple City,Private room in home,1.0,2,101.33,3
+Temple City,Private room in home,2.0,4,135.0,1
+Temple City,Unique entire place,1.0,1,95.0,1
+Toluca Lake,Entire guesthouse,0.0,2,287.0,1
+Toluca Lake,Entire guesthouse,1.0,3,394.32,1
+Toluca Lake,Entire home,1.0,2,235.0,1
+Toluca Lake,Entire home,1.0,4,261.0,1
+Toluca Lake,Entire home,2.0,4,485.2,1
+Toluca Lake,Entire home,3.0,6,512.5,3
+Toluca Lake,Entire home,4.0,7,1055.0,1
+Toluca Lake,Entire home,4.0,8,636.0,1
+Toluca Lake,Entire rental unit,2.0,4,428.0,1
+Topanga,Camper/RV,1.0,2,278.35,2
+Topanga,Entire bungalow,1.0,2,407.5,1
+Topanga,Entire cottage,1.0,2,345.5,4
+Topanga,Entire cottage,2.0,4,375.0,2
+Topanga,Entire cottage,3.0,6,802.0,2
+Topanga,Entire guest suite,0.0,2,155.78,4
+Topanga,Entire guest suite,0.0,3,250.21,1
+Topanga,Entire guest suite,1.0,2,214.3,6
+Topanga,Entire guest suite,2.0,4,342.0,2
+Topanga,Entire guest suite,2.0,5,221.5,1
+Topanga,Entire guesthouse,0.0,2,228.0,3
+Topanga,Entire guesthouse,1.0,2,257.335,8
+Topanga,Entire guesthouse,1.0,3,273.0,3
+Topanga,Entire guesthouse,1.0,4,185.67,3
+Topanga,Entire guesthouse,1.0,5,312.5,1
+Topanga,Entire guesthouse,2.0,3,388.75,2
+Topanga,Entire guesthouse,2.0,4,306.0,1
+Topanga,Entire guesthouse,2.0,6,465.0,1
+Topanga,Entire guesthouse,3.0,4,407.32,1
+Topanga,Entire home,1.0,2,316.005,6
+Topanga,Entire home,1.0,4,350.5,1
+Topanga,Entire home,2.0,4,383.43,7
+Topanga,Entire home,2.0,5,443.915,2
+Topanga,Entire home,3.0,4,670.5,1
+Topanga,Entire home,3.0,5,835.5,2
+Topanga,Entire home,3.0,6,719.335,12
+Topanga,Entire home,3.0,7,819.25,2
+Topanga,Entire home,3.0,8,630.0,3
+Topanga,Entire home,3.0,9,970.0,1
+Topanga,Entire home,3.0,10,1027.33,1
+Topanga,Entire home,4.0,6,748.17,1
+Topanga,Entire home,4.0,7,739.0,1
+Topanga,Entire home,4.0,8,737.5,5
+Topanga,Entire home,4.0,10,816.67,1
+Topanga,Entire home,5.0,10,1413.33,1
+Topanga,Entire rental unit,1.0,2,227.0,5
+Topanga,Entire rental unit,2.0,4,607.0,1
+Topanga,Entire townhouse,2.0,4,673.0,1
+Topanga,Private room in home,1.0,2,176.0,1
+Topanga,Private room in rental unit,1.0,3,229.5,1
+Topanga,Tiny home,1.0,2,210.47,5
+Topanga,Tiny home,1.0,4,122.64,1
+Topanga,Unique entire place,0.0,2,335.85,1
+Topanga,Unique entire place,0.0,4,126.12,1
+Topanga,Unique entire place,1.0,2,283.0,4
+Topanga,Unique entire place,1.0,3,292.75,4
+Topanga,Unique entire place,2.0,6,1196.91,1
+Topanga,Unique entire place,3.0,6,891.0,2
+Topanga,Unique private room,1.0,16,631.0,1
+Torrance,Camper/RV,1.0,2,85.2,1
+Torrance,Entire guest suite,1.0,2,208.5,4
+Torrance,Entire guest suite,2.0,3,193.0,1
+Torrance,Entire guesthouse,0.0,2,169.5,3
+Torrance,Entire guesthouse,0.0,3,158.0,1
+Torrance,Entire guesthouse,1.0,2,149.66500000000002,6
+Torrance,Entire guesthouse,1.0,4,154.475,2
+Torrance,Entire guesthouse,2.0,4,265.0,2
+Torrance,Entire home,1.0,2,232.4,5
+Torrance,Entire home,1.0,4,238.98,1
+Torrance,Entire home,2.0,2,320.0,1
+Torrance,Entire home,2.0,4,276.595,2
+Torrance,Entire home,2.0,5,444.275,2
+Torrance,Entire home,3.0,6,413.67,5
+Torrance,Entire home,3.0,7,732.905,2
+Torrance,Entire home,3.0,8,509.0,3
+Torrance,Entire home,3.0,10,639.5,1
+Torrance,Entire home,4.0,6,394.0,1
+Torrance,Entire home,4.0,8,796.165,2
+Torrance,Entire home,4.0,10,445.3,1
+Torrance,Entire home,4.0,12,355.2,1
+Torrance,Entire home,5.0,10,560.05,2
+Torrance,Entire home,5.0,12,557.67,1
+Torrance,Entire rental unit,0.0,2,162.5,1
+Torrance,Entire rental unit,1.0,2,232.0,3
+Torrance,Entire rental unit,1.0,4,210.75,2
+Torrance,Entire rental unit,2.0,4,186.11,1
+Torrance,Private room in condo,1.0,1,55.0,1
+Torrance,Private room in condo,1.0,2,179.0,1
+Torrance,Private room in guest suite,1.0,2,93.6,2
+Torrance,Private room in home,1.0,1,107.25,8
+Torrance,Private room in home,1.0,2,127.75,6
+Torrance,Private room in home,1.0,4,159.33,1
+Torrance,Private room in rental unit,1.0,1,120.0,1
+Torrance,Private room in rental unit,1.0,2,103.6,1
+Torrance,Room in hotel,1.0,2,200.0,1
+Torrance,Room in hotel,1.0,4,283.0,1
+Tujunga,Entire home,3.0,6,445.0,1
+Tujunga,Private room in home,1.0,2,149.0,1
+Tujunga Canyons,Camper/RV,1.0,2,122.0,1
+Tujunga Canyons,Unique entire place,1.0,5,229.0,1
+Unincorporated Santa Monica Mountains,Camper/RV,1.0,2,228.05,4
+Unincorporated Santa Monica Mountains,Camper/RV,1.0,3,190.0,1
+Unincorporated Santa Monica Mountains,Camper/RV,3.0,8,563.0,1
+Unincorporated Santa Monica Mountains,Entire cottage,1.0,2,273.12,2
+Unincorporated Santa Monica Mountains,Entire guest suite,1.0,2,305.66499999999996,2
+Unincorporated Santa Monica Mountains,Entire guest suite,1.0,4,334.5,2
+Unincorporated Santa Monica Mountains,Entire guest suite,1.0,6,412.5,1
+Unincorporated Santa Monica Mountains,Entire guest suite,2.0,4,480.0,1
+Unincorporated Santa Monica Mountains,Entire guesthouse,0.0,2,312.41499999999996,2
+Unincorporated Santa Monica Mountains,Entire guesthouse,1.0,2,376.5,5
+Unincorporated Santa Monica Mountains,Entire guesthouse,1.0,3,335.95,1
+Unincorporated Santa Monica Mountains,Entire guesthouse,1.0,6,162.0,1
+Unincorporated Santa Monica Mountains,Entire guesthouse,2.0,3,230.5,1
+Unincorporated Santa Monica Mountains,Entire guesthouse,2.0,4,649.0,2
+Unincorporated Santa Monica Mountains,Entire home,1.0,2,368.5,2
+Unincorporated Santa Monica Mountains,Entire home,1.0,4,732.0,1
+Unincorporated Santa Monica Mountains,Entire home,2.0,4,614.5,4
+Unincorporated Santa Monica Mountains,Entire home,2.0,5,538.21,1
+Unincorporated Santa Monica Mountains,Entire home,2.0,6,1265.67,1
+Unincorporated Santa Monica Mountains,Entire home,3.0,6,918.1,4
+Unincorporated Santa Monica Mountains,Entire home,3.0,7,663.0,1
+Unincorporated Santa Monica Mountains,Entire home,3.0,8,511.5,1
+Unincorporated Santa Monica Mountains,Entire home,3.0,9,641.0,1
+Unincorporated Santa Monica Mountains,Entire home,4.0,8,1721.5,1
+Unincorporated Santa Monica Mountains,Entire home,4.0,12,1557.0,1
+Unincorporated Santa Monica Mountains,Entire home,5.0,10,1534.3,1
+Unincorporated Santa Monica Mountains,Entire home,5.0,12,1221.5,1
+Unincorporated Santa Monica Mountains,Entire home,5.0,14,1082.2,1
+Unincorporated Santa Monica Mountains,Entire rental unit,1.0,2,315.5,1
+Unincorporated Santa Monica Mountains,Entire rental unit,1.0,3,317.0,1
+Unincorporated Santa Monica Mountains,Entire villa,1.0,5,297.9,2
+Unincorporated Santa Monica Mountains,Entire villa,2.0,4,460.0,1
+Unincorporated Santa Monica Mountains,Entire villa,4.0,10,1002.5,2
+Unincorporated Santa Monica Mountains,Entire villa,5.0,8,1056.5,1
+Unincorporated Santa Monica Mountains,Entire villa,5.0,16,1334.0,1
+Unincorporated Santa Monica Mountains,Private room in guest suite,1.0,2,423.67,1
+Unincorporated Santa Monica Mountains,Private room in home,1.0,1,84.0,1
+Unincorporated Santa Monica Mountains,Private room in home,1.0,4,227.25,2
+Unincorporated Santa Monica Mountains,Tiny home,1.0,2,482.0,1
+Unincorporated Santa Monica Mountains,Unique entire place,1.0,3,476.5,1
+Unincorporated Santa Monica Mountains,Unique entire place,2.0,5,711.5,1
+Unincorporated Santa Monica Mountains,Unique entire place,5.0,10,855.0,1
+Unincorporated Santa Susana Mountains,Entire guesthouse,1.0,2,151.37,1
+Unincorporated Santa Susana Mountains,Entire home,2.0,6,345.0,1
+Unincorporated Santa Susana Mountains,Entire home,6.0,16,1638.92,1
+Unincorporated Santa Susana Mountains,Entire rental unit,1.0,2,201.17,1
+Unincorporated Santa Susana Mountains,Entire townhouse,2.0,5,391.45,1
+Unincorporated Santa Susana Mountains,Private room in home,1.0,2,148.935,2
+University Park,Entire home,3.0,8,409.5,1
+Valinda,Camper/RV,1.0,2,67.64,1
+Valinda,Entire guesthouse,2.0,4,237.0,1
+Valinda,Entire home,1.0,2,108.62,1
+Valinda,Entire home,3.0,6,245.65,1
+Valinda,Entire home,3.0,7,353.5,1
+Valinda,Private room in home,1.0,3,76.6,1
+Valinda,Private room in home,2.0,4,229.0,1
+Valley Glen,Entire bungalow,2.0,4,239.14,1
+Valley Glen,Entire guest suite,1.0,2,183.0,1
+Valley Glen,Entire guesthouse,1.0,2,276.0,1
+Valley Glen,Entire guesthouse,1.0,3,252.5,1
+Valley Glen,Entire guesthouse,1.0,5,237.0,1
+Valley Glen,Entire guesthouse,2.0,4,238.5,1
+Valley Glen,Entire guesthouse,3.0,8,351.2,1
+Valley Glen,Entire home,1.0,3,152.6,1
+Valley Glen,Entire home,2.0,4,408.5,1
+Valley Glen,Entire home,2.0,5,340.0,1
+Valley Glen,Entire home,2.0,6,464.0,1
+Valley Glen,Entire home,3.0,5,480.0,1
+Valley Glen,Entire home,3.0,6,350.67,1
+Valley Glen,Entire home,3.0,10,427.0,1
+Valley Glen,Entire home,4.0,10,663.36,1
+Valley Glen,Entire home,4.0,12,432.67,1
+Valley Glen,Entire home,5.0,10,584.0,1
+Valley Glen,Entire townhouse,4.0,12,640.0,1
+Valley Village,Entire guesthouse,0.0,3,208.5,1
+Valley Village,Entire guesthouse,0.0,4,293.0,1
+Valley Village,Entire guesthouse,1.0,2,297.0,2
+Valley Village,Entire guesthouse,1.0,3,231.14,1
+Valley Village,Entire guesthouse,2.0,4,453.33,1
+Valley Village,Entire home,3.0,6,668.12,2
+Valley Village,Entire home,3.0,7,636.0,1
+Valley Village,Entire home,3.0,8,814.31,1
+Valley Village,Entire home,4.0,8,661.5,1
+Valley Village,Entire home,5.0,10,832.05,2
+Valley Village,Private room in home,1.0,2,126.11500000000001,2
+Valley Village,Unique entire place,2.0,6,878.0,1
+Van Nuys,Entire bungalow,2.0,4,410.76,2
+Van Nuys,Entire guest suite,0.0,2,173.5,1
+Van Nuys,Entire guest suite,0.0,4,203.13,1
+Van Nuys,Entire guesthouse,1.0,2,179.0,2
+Van Nuys,Entire guesthouse,1.0,4,238.14,1
+Van Nuys,Entire home,1.0,2,189.5,1
+Van Nuys,Entire home,1.0,3,422.67,1
+Van Nuys,Entire home,1.0,4,252.25,2
+Van Nuys,Entire home,2.0,4,389.06,2
+Van Nuys,Entire home,2.0,6,357.0,3
+Van Nuys,Entire home,3.0,5,299.0,1
+Van Nuys,Entire home,3.0,6,456.67,1
+Van Nuys,Entire home,3.0,7,324.5,1
+Van Nuys,Entire home,4.0,8,520.25,1
+Van Nuys,Entire home,5.0,10,435.5,1
+Van Nuys,Private room in home,1.0,1,120.0,2
+Van Nuys,Private room in home,1.0,2,141.81,1
+Van Nuys,Unique private room,1.0,2,63.0,1
+Venice,Entire bungalow,1.0,2,400.5,3
+Venice,Entire bungalow,2.0,4,520.0,1
+Venice,Entire condo,1.0,2,228.5,1
+Venice,Entire condo,2.0,3,508.67,1
+Venice,Entire condo,2.0,4,558.75,2
+Venice,Entire condo,2.0,5,615.0,1
+Venice,Entire condo,3.0,10,755.0,1
+Venice,Entire cottage,1.0,2,292.5,1
+Venice,Entire guest suite,0.0,2,237.5,2
+Venice,Entire guest suite,0.0,3,300.0,1
+Venice,Entire guest suite,1.0,2,235.33,5
+Venice,Entire guesthouse,0.0,2,251.5,6
+Venice,Entire guesthouse,0.0,3,336.0,1
+Venice,Entire guesthouse,0.0,4,326.0,1
+Venice,Entire guesthouse,1.0,2,304.75,8
+Venice,Entire guesthouse,1.0,3,216.5,4
+Venice,Entire guesthouse,1.0,4,210.0,1
+Venice,Entire home,0.0,2,304.165,2
+Venice,Entire home,1.0,2,460.5,8
+Venice,Entire home,1.0,3,394.75,4
+Venice,Entire home,1.0,4,407.5,3
+Venice,Entire home,2.0,3,352.5,1
+Venice,Entire home,2.0,4,533.085,18
+Venice,Entire home,2.0,5,428.0,9
+Venice,Entire home,2.0,6,610.19,6
+Venice,Entire home,3.0,5,656.11,3
+Venice,Entire home,3.0,6,660.0,13
+Venice,Entire home,3.0,7,894.0,3
+Venice,Entire home,3.0,8,746.295,6
+Venice,Entire home,3.0,9,641.63,4
+Venice,Entire home,3.0,10,949.0,1
+Venice,Entire home,4.0,6,658.085,2
+Venice,Entire home,4.0,8,889.65,5
+Venice,Entire home,4.0,10,876.0,3
+Venice,Entire home,4.0,12,1129.88,2
+Venice,Entire home,5.0,9,609.5,1
+Venice,Entire home,5.0,10,1359.68,1
+Venice,Entire loft,1.0,2,344.6,1
+Venice,Entire loft,1.0,4,423.96,1
+Venice,Entire loft,2.0,3,488.0,1
+Venice,Entire loft,2.0,6,524.0,1
+Venice,Entire rental unit,0.0,1,130.33,1
+Venice,Entire rental unit,0.0,2,287.5,3
+Venice,Entire rental unit,0.0,3,355.0,1
+Venice,Entire rental unit,1.0,2,328.5,5
+Venice,Entire rental unit,1.0,3,315.0,7
+Venice,Entire rental unit,1.0,4,402.66499999999996,2
+Venice,Entire rental unit,2.0,2,568.0,1
+Venice,Entire rental unit,2.0,5,346.5,1
+Venice,Entire rental unit,3.0,6,726.67,1
+Venice,Entire rental unit,3.0,8,426.0,1
+Venice,Entire rental unit,3.0,9,700.0,1
+Venice,Entire rental unit,4.0,8,477.0,1
+Venice,Entire rental unit,5.0,10,567.6,1
+Venice,Entire townhouse,2.0,4,537.085,2
+Venice,Entire townhouse,3.0,6,587.5,1
+Venice,Entire townhouse,3.0,8,1236.33,1
+Venice,Entire townhouse,3.0,9,598.33,1
+Venice,Entire villa,2.0,5,755.0,1
+Venice,Entire villa,3.0,8,821.5,1
+Venice,Private room in home,1.0,1,383.0,1
+Venice,Private room in home,1.0,2,293.5,1
+Venice,Private room in home,1.0,3,197.0,1
+Venice,Private room in home,1.0,4,306.67,1
+Venice,Private room in home,2.0,2,289.33,1
+Venice,Private room in home,2.0,4,160.0,1
+Venice,Private room in rental unit,1.0,1,191.5,1
+Venice,Private room in rental unit,1.0,2,199.4,2
+Venice,Room in hotel,0.0,3,199.5,1
+Venice,Room in hotel,1.0,1,50.0,1
+Venice,Room in hotel,1.0,2,286.655,4
+Venice,Tiny home,1.0,2,206.0,1
+Venice,Unique entire place,1.0,1,212.0,1
+Venice,Unique entire place,1.0,2,326.0,3
+Venice,Unique entire place,1.0,3,216.0,1
+Venice,Unique private room,1.0,2,309.35,2
+Vermont Knolls,Entire guest suite,0.0,2,184.0,1
+Vermont Knolls,Entire home,2.0,7,730.0,1
+Vermont Knolls,Entire home,4.0,7,339.67,1
+Vermont Knolls,Entire rental unit,1.0,2,101.0,1
+Vermont Square,Entire cottage,3.0,8,399.0,1
+Vermont Square,Entire guest suite,0.0,2,201.0,1
+Vermont Square,Entire guesthouse,1.0,2,277.58,1
+Vermont Square,Entire guesthouse,2.0,6,222.5,1
+Vermont Square,Entire home,1.0,2,141.0,2
+Vermont Square,Entire home,2.0,5,211.8,1
+Vermont Square,Entire home,3.0,8,380.0,1
+Vermont Square,Entire home,3.0,10,355.0,1
+Vermont Square,Entire home,4.0,8,443.33500000000004,2
+Vermont Square,Entire rental unit,1.0,2,165.5,1
+Vermont Square,Private room in home,0.0,2,194.0,1
+Vermont Square,Private room in home,1.0,2,153.0,2
+Vermont Square,Unique private room,2.0,4,160.0,1
+Vermont Vista,Entire home,1.0,2,337.0,1
+Vermont Vista,Entire home,2.0,4,305.33,1
+Vermont Vista,Entire home,3.0,6,525.0,1
+Vermont Vista,Entire home,4.0,10,665.0,1
+Vermont-Slauson,Entire guest suite,1.0,4,179.67,1
+Vermont-Slauson,Entire home,2.0,5,489.4,1
+Vermont-Slauson,Entire home,3.0,6,356.4,1
+Vermont-Slauson,Entire home,4.0,10,437.0,1
+Vernon,Entire home,0.0,2,229.0,1
+Vernon,Entire home,3.0,6,265.0,1
+Vernon,Entire loft,2.0,6,365.0,1
+Vernon,Entire rental unit,1.0,2,213.125,2
+Vernon,Entire rental unit,1.0,3,232.5,5
+Vernon,Entire rental unit,1.0,4,199.0,5
+Vernon,Entire rental unit,2.0,4,408.75,3
+Vernon,Entire rental unit,2.0,6,603.8,1
+Vernon,Entire rental unit,3.0,7,496.5,1
+Vernon,Private room in home,1.0,4,68.0,1
+Vernon,Private room in rental unit,1.0,2,138.67,1
+Veterans Administration,Entire home,1.0,2,307.75,2
+Veterans Administration,Entire home,3.0,8,660.62,1
+Veterans Administration,Entire rental unit,1.0,2,209.5,1
+Veterans Administration,Entire rental unit,1.0,5,253.4,1
+Veterans Administration,Entire rental unit,2.0,4,303.0,1
+Veterans Administration,Entire rental unit,2.0,6,357.5,1
+Veterans Administration,Entire rental unit,3.0,6,576.0,1
+View Park-Windsor Hills,Entire bungalow,1.0,3,313.8,1
+View Park-Windsor Hills,Entire guest suite,1.0,2,169.67,3
+View Park-Windsor Hills,Entire guest suite,1.0,4,125.0,1
+View Park-Windsor Hills,Entire guest suite,2.0,5,200.0,1
+View Park-Windsor Hills,Entire guesthouse,0.0,2,194.0,1
+View Park-Windsor Hills,Entire guesthouse,0.0,3,183.075,2
+View Park-Windsor Hills,Entire guesthouse,1.0,2,171.16500000000002,6
+View Park-Windsor Hills,Entire guesthouse,1.0,4,178.0,1
+View Park-Windsor Hills,Entire home,1.0,2,277.0,1
+View Park-Windsor Hills,Entire home,1.0,3,241.5,1
+View Park-Windsor Hills,Entire home,1.0,4,321.97,2
+View Park-Windsor Hills,Entire home,2.0,4,258.03999999999996,4
+View Park-Windsor Hills,Entire home,2.0,5,401.5,1
+View Park-Windsor Hills,Entire home,2.0,6,349.5,2
+View Park-Windsor Hills,Entire home,2.0,7,390.5,1
+View Park-Windsor Hills,Entire home,2.0,8,468.0,1
+View Park-Windsor Hills,Entire home,3.0,6,388.5,5
+View Park-Windsor Hills,Entire home,3.0,9,960.0,1
+View Park-Windsor Hills,Entire home,4.0,7,531.0,1
+View Park-Windsor Hills,Entire home,4.0,8,833.5,2
+View Park-Windsor Hills,Entire home,5.0,10,678.0,1
+View Park-Windsor Hills,Entire rental unit,0.0,2,269.55,2
+View Park-Windsor Hills,Entire rental unit,1.0,2,174.5,1
+View Park-Windsor Hills,Entire rental unit,1.0,3,269.77,1
+View Park-Windsor Hills,Entire rental unit,1.0,4,146.0,1
+View Park-Windsor Hills,Entire rental unit,2.0,4,251.67,1
+View Park-Windsor Hills,Entire rental unit,2.0,6,265.0,1
+View Park-Windsor Hills,Entire rental unit,3.0,6,271.0,1
+View Park-Windsor Hills,Private room in guest suite,1.0,2,120.33,1
+View Park-Windsor Hills,Private room in home,1.0,1,115.02,4
+View Park-Windsor Hills,Private room in home,1.0,2,102.0,3
+View Park-Windsor Hills,Private room in home,1.0,4,132.0,1
+View Park-Windsor Hills,Private room in home,2.0,4,181.33,1
+View Park-Windsor Hills,Unique entire place,1.0,4,176.37,1
+Walnut,Camper/RV,1.0,2,84.29,1
+Walnut,Entire condo,3.0,6,252.57,1
+Walnut,Entire guesthouse,1.0,2,136.165,2
+Walnut,Entire home,1.0,2,114.36,1
+Walnut,Entire home,2.0,5,675.0,1
+Walnut,Entire home,3.0,9,314.33,1
+Walnut,Entire home,4.0,8,308.0,1
+Walnut,Entire home,4.0,9,585.0,1
+Walnut,Private room in home,0.0,2,85.0,2
+Walnut,Private room in home,1.0,2,89.07,2
+Walnut,Private room in home,1.0,3,84.5,2
+Walnut,Private room in rental unit,1.0,2,108.5,1
+Walnut,Private room in townhouse,1.0,2,92.5,1
+West Adams,Entire guest suite,0.0,2,182.0,1
+West Adams,Entire guesthouse,1.0,2,220.0,1
+West Adams,Entire guesthouse,2.0,4,288.33,1
+West Adams,Entire home,1.0,4,201.0,1
+West Adams,Entire home,2.0,4,359.75,4
+West Adams,Entire home,2.0,6,335.0,3
+West Adams,Entire home,3.0,6,473.0,6
+West Adams,Entire home,3.0,7,368.5,1
+West Adams,Entire home,4.0,10,340.0,1
+West Adams,Entire rental unit,4.0,9,355.32,1
+West Adams,Unique entire place,1.0,1,136.0,1
+West Carson,Entire condo,1.0,2,125.5,1
+West Carson,Entire condo,1.0,3,215.0,1
+West Carson,Entire guesthouse,1.0,2,175.5,1
+West Carson,Entire guesthouse,1.0,4,276.0,1
+West Carson,Entire home,2.0,5,190.0,1
+West Carson,Entire home,2.0,6,261.8,2
+West Carson,Entire home,2.0,10,703.54,1
+West Carson,Entire home,2.0,16,341.0,1
+West Carson,Entire home,3.0,6,415.8,3
+West Carson,Entire home,4.0,10,366.1,1
+West Carson,Private room in home,1.0,1,139.75,2
+West Carson,Private room in home,1.0,2,150.0,1
+West Carson,Private room in townhouse,1.0,2,97.0,1
+West Carson,Tiny home,1.0,2,169.0,1
+West Carson,Unique private room,1.0,2,237.0,1
+West Covina,Camper/RV,1.0,4,92.96,1
+West Covina,Entire guest suite,1.0,2,132.0,3
+West Covina,Entire guest suite,2.0,4,241.0,1
+West Covina,Entire guesthouse,0.0,2,197.0,1
+West Covina,Entire guesthouse,1.0,2,229.0,1
+West Covina,Entire guesthouse,1.0,4,301.84,1
+West Covina,Entire guesthouse,2.0,4,178.5,1
+West Covina,Entire guesthouse,2.0,5,681.895,2
+West Covina,Entire guesthouse,2.0,6,233.94,1
+West Covina,Entire home,2.0,4,260.0,1
+West Covina,Entire home,2.0,6,276.75,1
+West Covina,Entire home,3.0,6,259.1,2
+West Covina,Entire home,3.0,8,337.05,3
+West Covina,Entire home,4.0,8,340.53499999999997,2
+West Covina,Entire home,5.0,12,1321.0,1
+West Covina,Entire townhouse,3.0,6,191.0,1
+West Covina,Private room in condo,1.0,2,97.0,1
+West Covina,Private room in home,0.0,1,55.0,1
+West Covina,Private room in home,1.0,1,80.5,2
+West Covina,Private room in home,1.0,2,74.55,4
+West Covina,Private room in home,1.0,3,120.0,1
+West Covina,Private room in rental unit,1.0,2,60.52,1
+West Hills,Entire guest suite,1.0,2,350.0,1
+West Hills,Entire guest suite,1.0,4,246.0,1
+West Hills,Entire home,2.0,6,399.0,1
+West Hills,Entire home,3.0,6,400.435,2
+West Hills,Entire home,3.0,8,434.0,2
+West Hills,Entire home,3.0,9,396.0,1
+West Hills,Entire home,4.0,8,532.5,2
+West Hills,Entire home,4.0,10,308.63,1
+West Hills,Entire home,4.0,14,339.81,1
+West Hills,Entire villa,6.0,16,984.0,1
+West Hollywood,Entire condo,1.0,2,240.03,1
+West Hollywood,Entire condo,1.0,4,284.25,2
+West Hollywood,Entire condo,2.0,4,225.0,1
+West Hollywood,Entire guest suite,0.0,2,299.0,1
+West Hollywood,Entire guest suite,1.0,2,341.6,1
+West Hollywood,Entire guest suite,1.0,3,252.0,1
+West Hollywood,Entire guesthouse,0.0,2,272.66499999999996,2
+West Hollywood,Entire guesthouse,1.0,2,221.0,1
+West Hollywood,Entire home,1.0,2,204.0,1
+West Hollywood,Entire home,1.0,3,243.18,2
+West Hollywood,Entire home,1.0,4,380.67,1
+West Hollywood,Entire home,2.0,3,445.67,1
+West Hollywood,Entire home,2.0,4,542.5,1
+West Hollywood,Entire home,2.0,5,415.665,2
+West Hollywood,Entire home,2.0,6,435.0,1
+West Hollywood,Entire home,3.0,6,692.67,3
+West Hollywood,Entire home,3.0,8,926.0,1
+West Hollywood,Entire home,4.0,8,353.0,1
+West Hollywood,Entire home,4.0,9,687.5,1
+West Hollywood,Entire home,4.0,14,1045.0,1
+West Hollywood,Entire home,5.0,9,790.0,1
+West Hollywood,Entire rental unit,0.0,2,265.91499999999996,6
+West Hollywood,Entire rental unit,0.0,3,200.0,1
+West Hollywood,Entire rental unit,1.0,2,265.0,18
+West Hollywood,Entire rental unit,1.0,3,268.2,6
+West Hollywood,Entire rental unit,1.0,4,261.38,8
+West Hollywood,Entire rental unit,2.0,4,390.275,2
+West Hollywood,Entire rental unit,2.0,5,355.12,4
+West Hollywood,Entire rental unit,2.0,6,286.77,4
+West Hollywood,Entire rental unit,3.0,6,410.0,1
+West Hollywood,Entire townhouse,3.0,6,1000.0,1
+West Hollywood,Entire villa,5.0,12,1391.94,1
+West Hollywood,Private room in condo,1.0,2,178.0,5
+West Hollywood,Private room in home,1.0,2,131.0,1
+West Hollywood,Private room in home,2.0,4,467.5,1
+West Hollywood,Private room in rental unit,1.0,1,128.375,2
+West Hollywood,Private room in rental unit,1.0,2,171.5,4
+West Hollywood,Private room in townhouse,1.0,1,184.0,1
+West Hollywood,Room in hotel,1.0,2,365.75,1
+West Hollywood,Room in hotel,1.0,4,300.0,1
+West Hollywood,Room in hotel,1.0,5,300.0,1
+West Los Angeles,Entire guest suite,1.0,2,269.17,3
+West Los Angeles,Entire guesthouse,1.0,1,285.0,1
+West Los Angeles,Entire guesthouse,1.0,2,337.32,1
+West Los Angeles,Entire home,0.0,2,264.67,1
+West Los Angeles,Entire home,1.0,2,313.0,1
+West Los Angeles,Entire home,3.0,6,638.25,1
+West Los Angeles,Entire rental unit,0.0,3,166.0,1
+West Los Angeles,Private room in condo,1.0,1,146.0,1
+West Los Angeles,Private room in condo,1.0,2,166.0,1
+West Los Angeles,Private room in home,1.0,2,92.25,1
+West Whittier-Los Nietos,Camper/RV,1.0,4,86.0,1
+West Whittier-Los Nietos,Entire guesthouse,0.0,2,191.0,1
+West Whittier-Los Nietos,Entire guesthouse,1.0,2,140.25,4
+West Whittier-Los Nietos,Entire home,2.0,4,242.73,2
+West Whittier-Los Nietos,Entire home,2.0,5,249.76,1
+West Whittier-Los Nietos,Entire home,3.0,5,242.27,1
+West Whittier-Los Nietos,Entire home,3.0,8,411.0,1
+West Whittier-Los Nietos,Entire home,4.0,10,730.0,1
+West Whittier-Los Nietos,Entire rental unit,2.0,4,243.0,1
+West Whittier-Los Nietos,Entire villa,3.0,8,542.67,1
+West Whittier-Los Nietos,Private room in home,1.0,1,117.0,1
+Westchester,Entire condo,2.0,4,302.67,1
+Westchester,Entire guest suite,1.0,2,228.57,1
+Westchester,Entire guest suite,1.0,3,198.5,1
+Westchester,Entire guest suite,3.0,3,228.0,1
+Westchester,Entire guesthouse,0.0,1,254.8,1
+Westchester,Entire guesthouse,0.0,2,262.0,1
+Westchester,Entire guesthouse,1.0,2,228.20499999999998,2
+Westchester,Entire guesthouse,1.0,3,232.88,1
+Westchester,Entire guesthouse,2.0,4,293.5,1
+Westchester,Entire home,1.0,2,239.5,1
+Westchester,Entire home,1.0,3,209.5,2
+Westchester,Entire home,1.0,4,185.0,1
+Westchester,Entire home,2.0,4,322.0,2
+Westchester,Entire home,2.0,5,800.25,2
+Westchester,Entire home,3.0,5,314.0,1
+Westchester,Entire home,3.0,6,581.98,5
+Westchester,Entire home,3.0,7,555.5,1
+Westchester,Entire home,3.0,8,1005.0,1
+Westchester,Entire home,3.0,10,530.2,1
+Westchester,Entire home,4.0,8,611.625,2
+Westchester,Entire home,5.0,16,940.0,1
+Westchester,Entire home,6.0,14,788.25,1
+Westchester,Entire rental unit,1.0,2,145.0,1
+Westchester,Private room in home,1.0,2,178.25,2
+Westchester,Private room in home,2.0,3,172.0,1
+Westchester,Room in hotel,1.0,2,230.9,3
+Westchester,Room in hotel,1.0,4,187.655,2
+Westlake,Entire bungalow,2.0,7,494.0,1
+Westlake,Entire guest suite,1.0,4,211.0,1
+Westlake,Entire home,3.0,6,421.0,1
+Westlake,Entire rental unit,1.0,3,395.67,1
+Westlake,Entire rental unit,4.0,14,633.33,1
+Westmont,Entire guest suite,1.0,2,170.375,2
+Westmont,Entire guest suite,1.0,3,219.0,1
+Westmont,Entire guesthouse,1.0,2,140.5,2
+Westmont,Entire guesthouse,1.0,3,213.73000000000002,2
+Westmont,Entire guesthouse,1.0,4,278.0,1
+Westmont,Entire home,0.0,3,201.0,1
+Westmont,Entire home,1.0,2,190.25,2
+Westmont,Entire home,2.0,4,286.0,3
+Westmont,Entire home,2.0,5,272.25,2
+Westmont,Entire home,2.0,6,197.5,1
+Westmont,Entire home,3.0,5,273.5,1
+Westmont,Entire home,3.0,6,402.0,3
+Westmont,Entire home,3.0,7,189.74,1
+Westmont,Entire home,4.0,10,566.97,1
+Westmont,Entire home,5.0,10,538.0,1
+Westmont,Entire rental unit,1.0,4,195.0,1
+Westmont,Entire rental unit,2.0,3,176.2,1
+Westmont,Entire rental unit,2.0,4,232.0,3
+Westmont,Private room in home,1.0,2,212.0,1
+Westmont,Private room in home,2.0,2,120.5,2
+Westmont,Private room in home,3.0,6,413.0,1
+Westwood,Entire condo,2.0,4,344.5,1
+Westwood,Entire guesthouse,0.0,2,280.6,1
+Westwood,Entire home,3.0,4,699.67,1
+Westwood,Entire rental unit,1.0,4,374.96000000000004,2
+Westwood,Private room in condo,1.0,2,194.0,1
+Westwood,Private room in home,1.0,2,237.0,1
+Whittier,Entire cottage,2.0,4,216.5,2
+Whittier,Entire guest suite,0.0,4,183.0,1
+Whittier,Entire guesthouse,0.0,4,159.0,1
+Whittier,Entire guesthouse,1.0,2,166.0,1
+Whittier,Entire guesthouse,1.0,4,225.25,2
+Whittier,Entire guesthouse,1.0,5,221.0,1
+Whittier,Entire guesthouse,2.0,4,191.33,1
+Whittier,Entire home,0.0,1,104.73,1
+Whittier,Entire home,1.0,2,136.33,1
+Whittier,Entire home,1.0,3,190.28,1
+Whittier,Entire home,1.0,6,163.0,1
+Whittier,Entire home,2.0,6,219.0,5
+Whittier,Entire home,2.0,7,696.0,1
+Whittier,Entire home,3.0,6,322.645,4
+Whittier,Entire home,3.0,8,516.0,4
+Whittier,Entire home,4.0,8,468.105,2
+Whittier,Entire rental unit,0.0,2,171.1,3
+Whittier,Entire rental unit,2.0,4,235.33,1
+Whittier,Entire rental unit,2.0,5,203.0,1
+Whittier,Private room in home,1.0,1,98.5,2
+Whittier,Private room in home,1.0,2,118.59,1
+Whittier,Private room in home,1.0,4,200.0,1
+Whittier,Tiny home,1.0,2,160.0,1
+Whittier,Unique entire place,1.0,2,138.75,2
+Whittier,Unique private room,1.0,2,65.0,1
+Willowbrook,Entire guesthouse,1.0,4,247.8,1
+Willowbrook,Entire home,2.0,6,294.0,1
+Willowbrook,Entire home,3.0,6,395.0,1
+Willowbrook,Entire home,3.0,8,364.0,1
+Willowbrook,Entire home,4.0,8,464.83500000000004,2
+Willowbrook,Entire rental unit,1.0,4,208.01,2
+Willowbrook,Private room in home,1.0,2,96.7,1
+Wilmington,Entire home,3.0,6,459.0,1
+Wilmington,Entire home,4.0,10,324.15,1
+Windsor Square,Entire guesthouse,0.0,2,483.0,1
+Windsor Square,Entire guesthouse,1.0,2,304.0,1
+Windsor Square,Entire home,3.0,6,882.0,1
+Windsor Square,Private room in home,1.0,2,270.0,1
+Winnetka,Entire guest suite,1.0,3,306.0,1
+Winnetka,Entire guesthouse,2.0,4,260.5,1
+Winnetka,Entire home,1.0,4,187.0,1
+Winnetka,Entire home,2.0,6,309.8,1
+Winnetka,Entire home,3.0,6,374.5,2
+Winnetka,Entire home,3.0,8,522.0,1
+Winnetka,Entire home,3.0,9,333.52,1
+Winnetka,Entire home,4.0,8,553.67,1
+Winnetka,Entire home,4.0,10,613.0,1
+Winnetka,Entire home,4.0,16,674.35,1
+Winnetka,Private room in home,1.0,2,103.0,1
+Winnetka,Unique private room,1.0,1,79.5,1
+Woodland Hills,Entire condo,2.0,4,216.6,1
+Woodland Hills,Entire guest suite,0.0,3,154.5,1
+Woodland Hills,Entire guest suite,1.0,2,180.0,4
+Woodland Hills,Entire guest suite,1.0,4,319.0,1
+Woodland Hills,Entire guest suite,2.0,6,295.4,1
+Woodland Hills,Entire guesthouse,1.0,2,190.75,2
+Woodland Hills,Entire guesthouse,1.0,4,265.0,1
+Woodland Hills,Entire guesthouse,2.0,6,458.75,1
+Woodland Hills,Entire home,0.0,4,268.5,1
+Woodland Hills,Entire home,1.0,2,143.0,1
+Woodland Hills,Entire home,1.0,4,181.75,2
+Woodland Hills,Entire home,2.0,6,270.0,1
+Woodland Hills,Entire home,3.0,4,927.54,1
+Woodland Hills,Entire home,3.0,6,540.665,2
+Woodland Hills,Entire home,3.0,8,670.0,3
+Woodland Hills,Entire home,3.0,9,422.0,1
+Woodland Hills,Entire home,3.0,12,411.0,1
+Woodland Hills,Entire home,4.0,7,647.4,1
+Woodland Hills,Entire home,4.0,8,556.0,7
+Woodland Hills,Entire home,4.0,10,618.5,4
+Woodland Hills,Entire home,4.0,12,458.5,1
+Woodland Hills,Entire home,4.0,13,953.0,1
+Woodland Hills,Entire home,5.0,8,379.33,1
+Woodland Hills,Entire home,5.0,10,1189.0,1
+Woodland Hills,Entire home,5.0,12,1190.0,1
+Woodland Hills,Entire home,5.0,15,1540.3,1
+Woodland Hills,Entire home,6.0,10,1114.5,1
+Woodland Hills,Entire townhouse,3.0,6,412.78,1
+Woodland Hills,Entire villa,3.0,12,525.0,1
+Woodland Hills,Entire villa,5.0,12,590.0,1
+Woodland Hills,Private room in guest suite,1.0,2,133.67,1
+Woodland Hills,Private room in home,1.0,1,116.0,1
+Woodland Hills,Private room in home,1.0,2,172.75,2
+Woodland Hills,Private room in townhouse,2.0,4,370.0,1
+Woodland Hills,Unique entire place,1.0,3,160.25,1

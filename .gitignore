@@ -11,3 +11,7 @@ venv/
 
 # Jupyter
 .ipynb_checkpoints/
+
+# Archivos grandes de Inside Airbnb (se descargan aparte; ver data/README)
+data/raw/calendar.csv.gz
+data/raw/reviews.csv.gz
