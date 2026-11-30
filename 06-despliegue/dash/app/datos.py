@@ -1,4 +1,5 @@
 """Datos resumidos del tablero (los genera la sección 10 del notebook) y constantes de presentación."""
+import re
 from functools import lru_cache
 from pathlib import Path
 
@@ -49,8 +50,17 @@ VECINDARIOS = sorted(anuncios["neighbourhood_model"].unique())
 TIPOS = sorted(anuncios["property_type_model"].unique())
 SEGMENTOS = list(SEGMENTOS_ES.values())
 ZONAS = sorted(anuncios["zona"].unique())
-NOMBRE_ZONA = {z: f"Zona {z} · " + ", ".join(anuncios.loc[anuncios["zona"] == z, "neighbourhood_model"].value_counts().index[:2])
-               for z in ZONAS}
+def _nombre_zona(z, largo_max=34):
+    """Etiqueta corta de una zona: sus vecindarios más frecuentes, recortados para que quepan en una línea."""
+    top = [re.sub(r"^Unincorporated\s+", "", v) for v in anuncios.loc[anuncios["zona"] == z, "neighbourhood_model"].value_counts().index[:2]]
+    base = f"Zona {z} · "
+    etiqueta = base + ", ".join(top)
+    if len(etiqueta) > largo_max:                      # con dos vecindarios no cabe: se deja el principal
+        etiqueta = base + top[0]
+    return etiqueta if len(etiqueta) <= largo_max else etiqueta[:largo_max - 1] + "…"
+
+
+NOMBRE_ZONA = {z: _nombre_zona(z) for z in ZONAS}
 CENTROS_ZONA = anuncios.groupby("zona")[["latitude", "longitude"]].median()
 
 

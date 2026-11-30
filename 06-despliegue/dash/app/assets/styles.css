@@ -78,10 +78,14 @@ html, body { margin: 0; }
                                color: var(--texto) !important; border-radius: 6px !important; }
 .Select--multi .Select-value-icon { border-right-color: var(--primario) !important; }
 .Select-menu-outer { background: var(--superficie) !important; border: 1px solid var(--linea) !important; border-radius: 8px !important;
-                     box-shadow: var(--sombra) !important; z-index: 50 !important; }
-.VirtualizedSelectOption, .Select-option { background: var(--superficie) !important; color: var(--texto-sec) !important; }
+                     box-shadow: var(--sombra) !important; z-index: 50 !important; overflow: hidden; animation: desplegar 0.14s ease-out; }
+@keyframes desplegar { from { opacity: 0; transform: translateY(-5px); } to { opacity: 1; transform: none; } }
+/* Una sola línea por opción: react-virtualized fija la altura de la fila, así que al partirse el texto las opciones se montaban */
+.VirtualizedSelectOption, .Select-option { background: var(--superficie) !important; color: var(--texto-sec) !important;
+  display: flex !important; align-items: center; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+  padding: 0 12px !important; transition: background-color 0.12s ease, color 0.12s ease; }
 .VirtualizedSelectFocusedOption, .Select-option.is-focused { background: var(--superficie-2) !important; color: var(--texto) !important; }
-.Select-arrow { border-top-color: var(--texto-ter) !important; }
+.Select-arrow { border-top-color: var(--texto-ter) !important; transition: border-top-color 0.18s ease; }
 
 /* Barras de rango */
 .rc-slider-rail { background: var(--linea) !important; height: 4px !important; }
@@ -155,6 +159,8 @@ html, body { margin: 0; }
 .detalle-alerta { font-size: 0.84rem; color: var(--texto-sec); margin: 4px 0 0; line-height: 1.45; }
 .nota { margin: 12px 0 0; color: var(--texto-sec); }
 .aviso { font-size: 0.76rem; color: var(--texto-ter); margin: 12px 0 0; line-height: 1.45; }
+.aviso-fuerte { color: var(--texto-sec); background: var(--contexto-suave); border-left: 3px solid var(--bajar);
+  border-radius: 0 6px 6px 0; padding: 10px 12px; }
 .error { color: var(--bajar); font-weight: 600; }
 .resultado { min-height: 200px; }
 .dash-spreadsheet-container .dash-spreadsheet-inner th, .dash-spreadsheet-container .dash-spreadsheet-inner td {
@@ -171,3 +177,23 @@ html, body { margin: 0; }
 .fila-kpi .kpi { min-width: 0; }
 @media (max-width: 1050px) { .fila-kpi { grid-template-columns: repeat(2, 1fr); } }
 .fila-kpi-4 { grid-template-columns: repeat(4, 1fr); }
+
+
+/* ------------------------------------------------------------------ Transiciones */
+.Select-control, .boton-tema, .numero, .kpi, .tarjeta, .segmentado label, .alerta-caja {
+  transition: border-color 0.18s ease, background-color 0.18s ease, color 0.18s ease, box-shadow 0.18s ease; }
+.pestana { transition: color 0.18s ease, border-bottom-color 0.18s ease; }
+.rc-slider-handle, .rc-slider-track { transition: box-shadow 0.15s ease, border-color 0.15s ease; }
+.rc-slider-handle:hover { box-shadow: 0 0 0 5px color-mix(in srgb, var(--primario) 22%, transparent) !important; }
+.Select--multi .Select-value { animation: aparecer 0.16s ease-out; }
+/* El contenido de cada pestaña y cada resultado del simulador entran con un fundido corto */
+.tab-content > div, #s-resultado > div { animation: aparecer 0.22s ease-out both; }
+#s-resultado > div:nth-child(2) { animation-delay: 0.04s; }
+#s-resultado > div:nth-child(3) { animation-delay: 0.08s; }
+#s-resultado > div:nth-child(4) { animation-delay: 0.12s; }
+@keyframes aparecer { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+/* Mientras una gráfica se recalcula se atenúa en vez de parpadear */
+.dash-graph { transition: opacity 0.2s ease; }
+.dash-graph.dash-loading { opacity: 0.45; }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; } }

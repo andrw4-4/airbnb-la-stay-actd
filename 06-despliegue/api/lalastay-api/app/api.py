@@ -41,7 +41,8 @@ def _top(m, frame, precio, alerta):
 
 
 def _camino(m, frame, precio, alerta):
-    inicio, pasos, llega = m.camino_a_top(frame, precio, alerta.ratio, alerta.zona)
+    # El ratio se recalcula para el precio que se evalúa: la red usa log(precio) y log(ratio) como entradas
+    inicio, pasos, llega = m.camino_a_top(frame, precio, precio / alerta.referencia, alerta.zona)
     return schemas.RespuestaCamino(
         precio=precio,
         inicio=schemas.RespuestaTop(precio=precio, es_top=inicio["probabilidad_top"] >= m.info["top"]["umbral"], **inicio),
@@ -104,7 +105,9 @@ def camino_top(solicitud: schemas.SolicitudConPrecio):
 def evaluar(solicitud: schemas.SolicitudConPrecio):
     """Todo en una llamada: precio con los dos modelos, alerta con las dos reglas y camino a TOP.
 
-    Sin `precio` (apto nuevo) se evalúa con el precio recomendado (red); con `precio` (apto en el mercado) se evalúa con su precio actual."""
+    Sin `precio` (apto nuevo) la alerta se evalúa con el precio recomendado (red); con `precio` (apto en el mercado) se evalúa con su
+    precio actual. El camino a TOP siempre se evalúa con el precio recomendado: la red aprendió que los anuncios caros tienden a estar
+    mejor calificados, así que evaluarlo con un precio muy por encima del mercado devolvería una probabilidad alta que no es causal."""
     m = modelos()
     frame = m.armar_frame(solicitud.apto)
     precios = _precios(m, frame)
@@ -115,4 +118,4 @@ def evaluar(solicitud: schemas.SolicitudConPrecio):
     logger.info(f"Evaluación · {solicitud.apto.tipo_propiedad} en {solicitud.apto.vecindario} · precio {precio_usado:.0f} · "
                 f"K-means {al.alerta} · TEC {al_tec.alerta}")
     return schemas.RespuestaEvaluacion(precios=precios, precio_recomendado=recomendado, alerta=al, alerta_tec=al_tec,
-                                       camino=_camino(m, frame, precio_usado, al))
+                                       camino=_camino(m, frame, recomendado, al))

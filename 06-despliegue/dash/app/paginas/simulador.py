@@ -183,13 +183,23 @@ def bloque_alerta(datos, regla, tema):
                   "Las reglas no coinciden: la de zonas K-means compara con anuncios de su mismo tipo y tamaño, por eso la recomendamos")
     else:
         titulo = "Alerta de precio"
-    return tarjeta(html.H3(titulo, className="titulo-hallazgo"), html.Div(cajas, className="kpis"),
-                   html.P("Regla: menos de 0,90 × mediana → puede cobrar más · entre 0,90 y 1,10 → competitivo · más de 1,10 → alto.", className="aviso"))
+    partes = [html.H3(titulo, className="titulo-hallazgo"), html.Div(cajas, className="kpis"),
+              html.P("Regla: menos de 0,90 × mediana → puede cobrar más · entre 0,90 y 1,10 → competitivo · más de 1,10 → alto.", className="aviso")]
+    # Fuera de este rango quedan los extremos del mercado (2 % abajo, 4,5 % arriba): los modelos casi no tienen casos así
+    if k["ratio"] > 2 or k["ratio"] < 0.5:
+        lado = "por encima" if k["ratio"] > 2 else "por debajo"
+        cuantos = "4,5 %" if k["ratio"] > 2 else "2 %"
+        partes.append(html.P(f"Atención: su precio está muy {lado} de lo normal en el mercado. Solo el {cuantos} de los anuncios se aleja "
+                             f"tanto de la mediana de sus parecidos, así que los modelos tienen pocos casos como el suyo y sus estimaciones "
+                             f"de nota, noches y TOP en este rango son poco confiables.", className="aviso aviso-fuerte"))
+    return tarjeta(*partes)
 
 
 def bloque_top(camino):
     inicio = camino["inicio"]
-    titulo = "Con este precio su apto sería TOP" if inicio["es_top"] else f"Todavía no sería TOP: {inicio['probabilidad_top']:.0%} de probabilidad"
+    precio = camino["precio"]
+    titulo = (f"Con un precio de mercado ({usd(precio)}) su apto sería TOP" if inicio["es_top"] else
+              f"Al precio de mercado ({usd(precio)}) todavía no sería TOP: {inicio['probabilidad_top']:.0%} de probabilidad")
     hijos = [html.H3(titulo, className="titulo-hallazgo"),
              html.P("TOP = nota ≥ 4,95 con al menos 5 reseñas (38 % de los anuncios). Nota y noches son estimaciones internas de las redes.",
                     className="subtitulo"),
@@ -208,8 +218,13 @@ def bloque_top(camino):
                          className="nota")]
     elif not inicio["es_top"]:
         hijos.append(html.P("Ningún servicio adicional sube su probabilidad: el margen está en la calidad del servicio.", className="nota"))
-    hijos.append(html.P("Orientativo: la red acierta en ~2 de cada 3 anuncios (AUC 0,69). Los servicios son asociaciones aprendidas de los datos, "
-                        "no garantizan una mejor calificación.", className="aviso"))
+    hijos.append(html.P("Orientativo: la red acierta en ~2 de cada 3 anuncios (AUC 0,69). Los servicios son asociaciones aprendidas de los "
+                        "datos, no garantizan una mejor calificación.", className="aviso"))
+    hijos.append(html.P("Por qué se evalúa al precio de mercado y no al suyo: en los datos los anuncios caros están mejor calificados "
+                        "(52 % son TOP entre los que cobran más de 1,3 veces la mediana de sus parecidos, contra 24 % entre los que cobran "
+                        "menos de 0,7 veces). La red aprendió esa asociación, así que si subiera el precio le devolvería una probabilidad "
+                        "mayor. Sería engañoso: los anuncios caros no están mejor calificados por ser caros, sino porque son mejores. "
+                        "Ser TOP depende de la calidad del apto y del servicio, no del precio que usted ponga.", className="aviso"))
     return tarjeta(*hijos)
 
 
